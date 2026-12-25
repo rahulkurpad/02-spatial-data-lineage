@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\caption{Effect of workflow structure on mean latency and result size at the base store size (SQLite/graph ratio with 95\% CI).}
+\label{tab:sweeps}
+\centering\footnotesize
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Sweep & Value & Up. size & Up. graph & Up. SQLite & Up. ratio & Down. graph & Down. SQLite & Path ratio \\
+\midrule
+depth & 4 & 5 & 11\,$\mu$s & 57\,$\mu$s & 5.0$\times$ (4.9--5.2) & 11\,$\mu$s & 56\,$\mu$s & 9.7 \\
+ & 8 & 20 & 37\,$\mu$s & 136\,$\mu$s & 3.7$\times$ (3.6--4.0) & 55\,$\mu$s & 188\,$\mu$s & 6.4 \\
+ & 16 & 108 & 213\,$\mu$s & 606\,$\mu$s & 2.9$\times$ (2.7--3.0) & 313\,$\mu$s & 834\,$\mu$s & 4.1 \\
+ & 32 & 575 & 1{,}835\,$\mu$s & 3{,}945\,$\mu$s & 2.1$\times$ (1.9--2.4) & 2{,}256\,$\mu$s & 4{,}954\,$\mu$s & 2.7 \\
+\midrule
+fan-in & 1 & 4 & 10\,$\mu$s & 65\,$\mu$s & 6.3$\times$ (5.6--8.1) & 16\,$\mu$s & 90\,$\mu$s & 10.7 \\
+ & 2 & 18 & 40\,$\mu$s & 159\,$\mu$s & 4.1$\times$ (3.6--4.6) & 39\,$\mu$s & 142\,$\mu$s & 7.2 \\
+ & 4 & 100 & 283\,$\mu$s & 753\,$\mu$s & 2.8$\times$ (2.4--4.0) & 432\,$\mu$s & 1{,}253\,$\mu$s & 4.8 \\
+ & 8 & 506 & 1{,}833\,$\mu$s & 3{,}338\,$\mu$s & 1.8$\times$ (1.8--1.9) & 1{,}927\,$\mu$s & 4{,}079\,$\mu$s & 3.4 \\
+\midrule
+versions/asset & 1 & 41 & 79\,$\mu$s & 233\,$\mu$s & 3.0$\times$ (2.8--3.2) & 121\,$\mu$s & 301\,$\mu$s & 4.8 \\
+ & 2 & 53 & 120\,$\mu$s & 325\,$\mu$s & 2.7$\times$ (2.6--2.9) & 167\,$\mu$s & 424\,$\mu$s & 4.5 \\
+ & 4 & 51 & 119\,$\mu$s & 314\,$\mu$s & 2.7$\times$ (2.5--2.9) & 123\,$\mu$s & 324\,$\mu$s & 4.5 \\
+ & 8 & 64 & 138\,$\mu$s & 370\,$\mu$s & 2.7$\times$ (2.5--2.9) & 133\,$\mu$s & 334\,$\mu$s & 4.6 \\
+\midrule
+overlap & 0 & 55 & 119\,$\mu$s & 321\,$\mu$s & 2.8$\times$ (2.6--3.0) & 119\,$\mu$s & 324\,$\mu$s & 4.5 \\
+ & 0.25 & 55 & 124\,$\mu$s & 330\,$\mu$s & 2.8$\times$ (2.6--3.0) & 125\,$\mu$s & 325\,$\mu$s & 4.7 \\
+ & 0.5 & 55 & 138\,$\mu$s & 350\,$\mu$s & 2.7$\times$ (2.4--2.9) & 133\,$\mu$s & 343\,$\mu$s & 4.8 \\
+\bottomrule
+\end{tabular}
+\end{table*}

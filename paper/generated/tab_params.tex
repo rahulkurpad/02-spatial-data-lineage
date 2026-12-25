@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Generator parameters: benchmark base value and swept values.}
+\label{tab:params}
+\centering\footnotesize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}llll@{}}
+\toprule
+Parameter & Controls & Base & Swept values \\
+\midrule
+\texttt{n\_versions} & target version nodes & 8{,}000 & 1{,}000, 4{,}000, 16{,}000, 64{,}000 \\
+\texttt{depth} & processing layers & 12 & 4, 8, 16, 32 \\
+\texttt{fan\_in} & max inputs per activity & 3 & 1, 2, 4, 8 \\
+\texttt{versions\_per\_asset} & mean versions per asset & 3 & 1, 2, 4, 8 \\
+\texttt{overlap} & source tile overlap & 0.25 & 0, 0.25, 0.5 \\
+\texttt{p\_restricted} & restricted sources & 0.03 & 0, 0.03, 0.1, 0.3 \\
+\texttt{p\_declass} & declassified products & 0.3 & -- \\
+\texttt{p\_miss} & lost events & 0 & 0, 0.01, 0.02, 0.05, 0.1, 0.2 \\
+\texttt{p\_partial} & truncated inputs & 0 & 0, 0.05, 0.1, 0.2 \\
+\texttt{p\_dup} & duplicate delivery & 0 & 0, 0.1, 0.3, 0.5 \\
+\texttt{p\_delay} & delayed delivery & 0 & 0, 0.25, 0.5, 0.75 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\caption{Query latency by store size (mean over seeds with 95\% bootstrap CI; p99 pooled over all queries). Ratio is SQLite / graph, mean of per-seed ratios.}
+\label{tab:scale}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{1{,}000 versions} & \multicolumn{4}{c}{64{,}000 versions} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Query & Graph & SQLite & p99 G / S & Ratio & Graph & SQLite & p99 G / S & Ratio \\
+\midrule
+Upstream & 74\,$\mu$s & 230\,$\mu$s & 414\,$\mu$s / 1{,}071\,$\mu$s & 3.1 & 112\,$\mu$s & 381\,$\mu$s & 1{,}000\,$\mu$s / 2{,}687\,$\mu$s & 3.4 \\
+Downstream & 81\,$\mu$s & 259\,$\mu$s & 548\,$\mu$s / 1{,}690\,$\mu$s & 3.2 & 348\,$\mu$s & 1{,}400\,$\mu$s & 6{,}833\,$\mu$s / 22.7\,ms & 3.9 \\
+Path & 31\,$\mu$s & 149\,$\mu$s & 171\,$\mu$s / 654\,$\mu$s & 4.9 & 50\,$\mu$s & 242\,$\mu$s & 370\,$\mu$s / 1{,}678\,$\mu$s & 5.2 \\
+Version cmp. & 150\,$\mu$s & 514\,$\mu$s & 627\,$\mu$s / 1{,}943\,$\mu$s & 3.4 & 221\,$\mu$s & 831\,$\mu$s & 1{,}205\,$\mu$s / 3{,}926\,$\mu$s & 3.9 \\
+Spatial & 83\,$\mu$s & 210\,$\mu$s & 361\,$\mu$s / 684\,$\mu$s & 2.5 & 133\,$\mu$s & 333\,$\mu$s & 1{,}219\,$\mu$s / 2{,}007\,$\mu$s & 2.5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

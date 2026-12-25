@@ -1,0 +1,15 @@
+\begin{table}[t]
+\caption{Naive policy strategies on the synthetic workload at the benchmark label settings (upstream queries). Visible: share of versions the principal may see. Exposed: the unrestricted answer contains a version the principal may not see. Output filter differs: filtering the unrestricted answer afterwards gives a different set than enforcement during traversal. The enforced answers matched the reference implementation in every cell; latencies are in the supplement.}
+\label{tab:policy}
+\centering\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Principal & Visible & Exposed & Output filter differs \\
+\midrule
+L0 & 21\% & 73\% & 54\% \\
+L1 & 61\% & 71\% & 65\% \\
+L2 & 80\% & 59\% & 43\% \\
+L3 & 100\% & 0\% & 0\% \\
+\bottomrule
+\end{tabular}
+\end{table}

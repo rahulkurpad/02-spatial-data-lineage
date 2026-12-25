@@ -1,0 +1,114 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xspace}
+\usepackage{url}
+\usepackage{textcomp}
+\input{generated/macros.tex}
+\makeatletter\newlabel{sec:eo}{{V}{}}\makeatother
+
+\begin{document}
+\providecommand{\anonmode}{0}
+\title{Supplement: Version-Aware, CRS-Aware and Policy-Filtered Lineage for Earth-Observation Products}
+\ifnum\anonmode=1
+\author{Anonymous author(s)}
+\else
+\author{Rahul~Kurpad,~\IEEEmembership{Independent Researcher}}
+\fi
+\maketitle
+
+This supplement holds material moved out of the main text: model figures, generator parameters, scaling and structure sweeps, hop-limited queries, ingestion and storage, and completeness under faulty delivery. All numbers are generated from the raw files, and intervals are indicative because they rest on 5 or 10 seeds. Experiments ran from a \envCodeDirty{} tree with code tree hash \texttt{\envCodeHash}\ldots{} (full digest in \texttt{results/environment.json}).
+
+\section{Model and pipeline}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_model.pdf}
+\caption{Entity and relation model.}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_arch.pdf}
+\caption{Experimental pipeline.}
+\end{figure}
+
+\section{Standards mapping and PROV checks}
+\input{generated/tab_mapping.tex}
+\input{generated/tab_checks.tex}
+
+\section{Catalogue workload}
+\input{generated/tab_eo.tex}
+\input{generated/tab_eoq.tex}
+
+\section{Regions and years}
+Table~\ref{tab:regions} gives the identifier audit, the reprocessing count, the box excess for 50~km windows and the traceability coverage per region-year. Each area spans 1.6$^\circ$ by 0.8$^\circ$ across a UTM zone boundary. Window centres sit at the same relative positions in every area, and the restricted zone at the relative position it has in Bavaria. One footprint per 2019 snapshot, a tile split at the antimeridian that the catalogue search returned for every area, is dropped. Landsat items are restricted to OLI/TIRS, as in the first snapshot. Identifiers whose sensing time the two Sentinel-2 collections write at different precisions (\texttt{.024Z} and \texttt{.024000Z}) are compared at millisecond precision; without that, no 2019 L2A item would have been linked to its L1C item. The pooled interval resamples regions, then region-years in a region, then (centre, map) pairs in a region-year; the per-region-year interval resamples pairs only.
+{\setlength{\tabcolsep}{2.5pt}\renewcommand{\footnotesize}{\scriptsize}\input{generated/tab_regions.tex}}
+
+\section{Embedded RDF stores}
+The SPARQL engines answer upstream queries in two statements: a DISTINCT subquery evaluates the property path \texttt{(prov:wasGeneratedBy/prov:used)+} inside the principal's named graph and placeholders are removed with FILTER NOT EXISTS, and an ASK joins the same subquery with the placeholder class for the incomplete flag. The naive form puts the class test inside the path pattern; it returns the same answers. Neither form can express hop limits or shortest paths, so those queries are not compared. Durable stores were queried after loading and a flush or commit, so their reads come from the page or block cache. Root-principal latencies, the downstream queries and the catalogue workload are in \texttt{results/summary/stores\_summary.csv}; loading times are in \texttt{results/raw/stores\_load.csv}. Building both views took \stLoadView{} and serializing their triples \stLoadTriples{}; loading took \stLoadRdflib{} for rdflib and \stLoadOxMem{} for Oxigraph in memory.
+
+\section{Hypothetical baseline change}
+This scenario is defined by the author and is not an observed reprocessing: all \baseChangedTiles{} L2A tiles of baseline 05.11 are treated as needing reprocessing.
+\input{generated/tab_baseline.tex}
+
+\section{Policy latency}
+\input{generated/tab_policylat.tex}
+
+\section{Planar spatial index}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_spatial.pdf}
+\caption{Planar synthetic windows anchored on an ancestor: mean latency by window size.}
+\end{figure}
+
+\section{Generator parameters}
+\input{generated/tab_params.tex}
+\input{generated/tab_realized.tex}
+
+\section{Scaling and structure (synthetic workloads)}
+Table~\ref{tab:scale} gives latency by store size for the fair SQL baseline. At \scaleBig{} versions mean upstream latency was \scaleUpGraphBig{} for the graph and \scaleUpSqlBig{} for SQLite (ratio \scaleUpRatioBig); the path ratio was \scalePathRatioBig. Growing the store \scaleNodeGrowth-fold grew mean graph upstream latency \scaleUpGrowth-fold, but result sizes nearly stay flat by construction of the generator, and downstream closures grow with store size. A least-squares fit over \fitN{} upstream and downstream queries gives \fitGraphSlope{} $\mu$s per returned version for the graph and \fitSqlSlope{} for SQLite; the fit is descriptive and pools queries nested in seeds.
+\input{generated/tab_scale.tex}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_scale.pdf}
+\caption{Mean latency versus store size; BCa 95\% intervals over seeds (indicative at 10 seeds).}
+\end{figure*}
+\input{generated/tab_sweeps.tex}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_params.pdf}
+\caption{Latency versus depth, fan-in and versions per asset.}
+\end{figure*}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_hops.pdf}
+\caption{Effect of the hop limit. SQL bounded-hop queries carry a depth column and revisit nodes, which inflates their ratio at shallow limits.}
+\end{figure}
+
+\section{Policy figure}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_policy.pdf}
+\caption{Policy evaluation at the base labeling. (a) Share of queries whose naive answer differs from the enforced answer. (b) Extra ancestors returned by each naive strategy. (c) Enforced upstream latency by principal, with a materialized per-principal view.}
+\end{figure*}
+
+\section{Ingestion and storage}
+In memory, the graph applied \ingGraphLo{} events/s at \ingLoN{} versions and \ingGraphHi{} at \ingHiN{}; with the cyclic garbage collector disabled \ingNogcHi{} at \ingHiN. For SQLite, commit granularity dominated: at \ingMidN{} versions a file-backed database ingested \ingFileMidOne{} events/s per event, \ingFileMidThousand{} per 1000 events. The in-memory graph is volatile and the file is durable, so the comparison is not like for like. The graph is measured by Python heap allocation after tracing starts and SQLite by database pages, so the storage ratio (\stoGraphOverSql) is illustrative.
+\input{generated/tab_ingest.tex}
+\input{generated/tab_storage.tex}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_ingest.pdf}
+\caption{Ingestion throughput and storage relative to the raw event log.}
+\end{figure*}
+
+\section{Completeness under faulty delivery}
+With 5\% of events lost, recall was \missZPZFRecallAll{} for all sampled versions and \missZPZFRecallPresent{} for those that arrived. Every incomplete result was flagged (true-positive rate \missMinTpr), and no complete result was flagged (maximum false-positive rate \missMaxFpr). At 10\% truncation the flag fired for \partZPITpr{} of incomplete results and \partZPISilent{} of versions had silent gaps. Deduplication restored the ground-truth edge set (deviation \dupEdgesVsTruth); without it, 30\% duplicates inflated edges \dupZPHInfl-fold. Delay alone never lost information (identical final graph in \delayParity{} of runs) but produced transient incompleteness (at most \delayPeakIncomplete{} of arrived versions mid-stream, \delayFinalIncomplete{} after the last arrival). Combined faults: recall \mixedRecallAll{} (all) and \mixedRecallPresent{} (present), silent gaps \mixedSilent. The silent-gap measure counts versions that inherit a gap from an upstream truncation as well as local truncation.
+\input{generated/tab_faults.tex}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_faults.pdf}
+\caption{Completeness under injected faults.}
+\end{figure*}
+
+\end{document}

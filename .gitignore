@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+results/tmp/
+results-quick/

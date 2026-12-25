@@ -1,0 +1,103 @@
+{
+  "endpoint": "https://trace.dataspace.copernicus.eu/api/v1",
+  "fields_kept": "product name, hash, size, input component names, number of contents, event, obsolescence reason, timestamp, hash algorithm",
+  "files": {
+    "bavaria_2019.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 84,
+      "products_with_traces": 84,
+      "requests": 112,
+      "retrieved_utc": "2026-12-24T20:29:41Z",
+      "sha256": "e9812ce8ee95c8287d6c2a1e534316d3351706c6e0c6672df6fd55cdd98a7c84"
+    },
+    "bavaria_2022.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 72,
+      "products_with_traces": 1,
+      "requests": 96,
+      "retrieved_utc": "2026-12-24T20:31:01Z",
+      "sha256": "165168231481ba6b60f2b830354c95e444bf13e23c63586953fd97cb821fcd68"
+    },
+    "bavaria_2024.json.gz": {
+      "obsolete_records": 10,
+      "products_looked_up": 150,
+      "products_with_traces": 137,
+      "requests": 209,
+      "retrieved_utc": "2026-12-24T20:16:00Z",
+      "sha256": "522f3a5b26b1532821974c55687137aca6b918df1f1a73558f566a4c7ee3ff0b"
+    },
+    "central_valley_2019.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 104,
+      "products_with_traces": 104,
+      "requests": 134,
+      "retrieved_utc": "2026-12-24T20:30:07Z",
+      "sha256": "5955c41e9304cdb2515a3b0c5de6dfcbfc224ee54c8fac9e9011cf3b24dba7a1"
+    },
+    "central_valley_2022.json.gz": {
+      "obsolete_records": 16,
+      "products_looked_up": 88,
+      "products_with_traces": 17,
+      "requests": 122,
+      "retrieved_utc": "2026-12-24T20:31:49Z",
+      "sha256": "45250c55856be737323a6629af827ed12f4b98976a158771143c51f816ed1e89"
+    },
+    "central_valley_2024.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 140,
+      "products_with_traces": 103,
+      "requests": 174,
+      "retrieved_utc": "2026-12-24T20:30:29Z",
+      "sha256": "ec871bda63ee85609165697bb2115c3952f9589d1cb11e24e5bd703ad2bd95a3"
+    },
+    "kenya_equator_2019.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 68,
+      "products_with_traces": 68,
+      "requests": 94,
+      "retrieved_utc": "2026-12-24T20:29:20Z",
+      "sha256": "24ebdeeee45834517310134508e41d932fdafba5eccbb0f9de369e6bfa800365"
+    },
+    "kenya_equator_2022.json.gz": {
+      "obsolete_records": 8,
+      "products_looked_up": 68,
+      "products_with_traces": 8,
+      "requests": 142,
+      "retrieved_utc": "2026-12-24T20:31:34Z",
+      "sha256": "761657b7aa43777b866aa13aed85eb29145203503e9c8e0a6baa4b8c8de6ce81"
+    },
+    "kenya_equator_2024.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 100,
+      "products_with_traces": 74,
+      "requests": 130,
+      "retrieved_utc": "2026-12-24T20:34:04Z",
+      "sha256": "71e8eb39232595d0f7e6d215e36ec21ca9e94fe7be9cf12f41218c0b80a661c5"
+    },
+    "victoria_2019.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 64,
+      "products_with_traces": 64,
+      "requests": 90,
+      "retrieved_utc": "2026-12-24T20:29:15Z",
+      "sha256": "5209edd28bd30e359395eacfd1a319c952ccb253d52a7645c859be5ab934e983"
+    },
+    "victoria_2022.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 140,
+      "products_with_traces": 1,
+      "requests": 200,
+      "retrieved_utc": "2026-12-24T20:31:58Z",
+      "sha256": "99dd21d326ebabaaa7021adc8bf709fe1bd5eaa47309be9cb07a42231c6cfcab"
+    },
+    "victoria_2024.json.gz": {
+      "obsolete_records": 0,
+      "products_looked_up": 140,
+      "products_with_traces": 137,
+      "requests": 180,
+      "retrieved_utc": "2026-12-24T20:30:39Z",
+      "sha256": "660bb8a9310e4bafa50fa56b143289e8e09d3ca5a198f7c3cad4d275a7e4c126"
+    }
+  },
+  "terms": "https://dataspace.copernicus.eu/terms-and-conditions"
+}

@@ -1,0 +1,27 @@
+\begin{table}[t]
+\caption{Mapping of model elements to W3C PROV-DM and PROV-O terms and to ISO 19115-3 lineage schema elements. ``(none)'' means no element of the lineage schema covers it. The ISO column is read from the public XML implementation schema (\texttt{mrl} 1.0), not from the standard text.}
+\label{tab:mapping}
+\centering\scriptsize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}llll@{}}
+\toprule
+Model & PROV-DM & PROV-O / vocabulary & ISO 19115-3 \\
+\midrule
+Asset & Entity & \texttt{prov:Entity} & (none) \\
+AssetVersion & Entity & \texttt{prov:Entity} & LI\_Source \\
+Processing level & Attribute & \texttt{lin:processingLevel} & LE\_Source.processedLevel \\
+Activity & Activity & \texttt{prov:Activity} & LI\_ProcessStep \\
+Agent & Agent & \texttt{prov:Agent} & LI\_ProcessStep.processor \\
+used & Usage & \texttt{prov:used} & LI\_ProcessStep.source \\
+wasGeneratedBy & Generation & \texttt{prov:wasGeneratedBy} & LE\_ProcessStep.output; LI\_Source.sourceStep \\
+wasAssociatedWith & Association & \texttt{prov:wasAssociatedWith} & LI\_ProcessStep.processor \\
+wasAttributedTo & Attribution & \texttt{prov:wasAttributedTo} & (none) \\
+wasStoredAt & Location & \texttt{prov:atLocation} & (none) \\
+specializationOf & Specialization & \texttt{prov:specializationOf} & (none) \\
+supersedes & Revision & \texttt{prov:wasRevisionOf} & (none) \\
+used + wasGeneratedBy & Derivation & \texttt{prov:wasDerivedFrom} & LI\_Lineage.source / sourceStep \\
+Footprint & Location & \texttt{geo:hasGeometry / geo:asWKT} & LI\_Source.scope \\
+Confidence, inferred flag & Attribute & \texttt{lin:confidence, lin:inferred} & (none) \\
+Access label & Attribute & \texttt{lin:level, lin:compartment} & (none) \\
+\bottomrule
+\end{tabular}}
+\end{table}

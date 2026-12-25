@@ -1,0 +1,21 @@
+\begin{table}[t]
+\caption{Impact of the reprocessing observed in the snapshot: the datastrip tile products that the catalogue lists twice (same tile, sensing time and datastrip, different processing time). Stale: versions downstream of the earlier run but not of the later one. Asset-level: versions downstream of any version of an affected asset. Counts are unions over the affected assets. The L1C-to-L2A links are inferred; composites, land-cover maps and delivered maps are modeled. The second pair of columns lifts the 30\% cloud limit of the composite rule.}
+\label{tab:repro}
+\centering\footnotesize
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Cloud $\le$ 30\%} & \multicolumn{2}{c}{No cloud limit} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Reprocessed & Counted & Stale & Asset-level & Stale & Asset-level \\
+\midrule
+L1C tile products & L2A tile & \eoCaseLOneCStaleLTwoA{} & \eoCaseLOneCAssetLTwoA{} & \eoCaseFullLOneCStaleLTwoA{} & \eoCaseFullLOneCAssetLTwoA{} \\
+ & composite & \eoCaseLOneCStaleComp{} & \eoCaseLOneCAssetComp{} & \eoCaseFullLOneCStaleComp{} & \eoCaseFullLOneCAssetComp{} \\
+ & land cover & \eoCaseLOneCStaleClass{} & \eoCaseLOneCAssetClass{} & \eoCaseFullLOneCStaleClass{} & \eoCaseFullLOneCAssetClass{} \\
+ & delivered map & \eoCaseLOneCStaleMap{} & \eoCaseLOneCAssetMap{} & \eoCaseFullLOneCStaleMap{} & \eoCaseFullLOneCAssetMap{} \\
+\midrule
+L2A tile products & composite & \eoCaseLTwoAStaleComp{} & \eoCaseLTwoAAssetComp{} & \eoCaseFullLTwoAStaleComp{} & \eoCaseFullLTwoAAssetComp{} \\
+ & land cover & \eoCaseLTwoAStaleClass{} & \eoCaseLTwoAAssetClass{} & \eoCaseFullLTwoAStaleClass{} & \eoCaseFullLTwoAAssetClass{} \\
+ & delivered map & \eoCaseLTwoAStaleMap{} & \eoCaseLTwoAAssetMap{} & \eoCaseFullLTwoAStaleMap{} & \eoCaseFullLTwoAAssetMap{} \\
+\bottomrule
+\end{tabular}
+\end{table}

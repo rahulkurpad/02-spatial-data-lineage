@@ -1,0 +1,32 @@
+{
+  "python": "3.13.13",
+  "implementation": "CPython",
+  "platform": "macOS-26.7.5-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu_model": "Apple M1 Pro",
+  "cpu_count": 10,
+  "memory_bytes": 34359738368,
+  "sqlite_version": "3.51.0",
+  "sqlite_has_rtree": true,
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "git_head_at_run": "cee5373f4b362688ab44060fb80747201d63b581",
+  "code_tree_sha256": "3f0305c08ba365834dc15a2312559c14f9771bc0086ce6d8cc70c21e317d34ae",
+  "code_paths": [
+    "src",
+    "tests",
+    "data",
+    "scripts",
+    "pyproject.toml",
+    "uv.lock",
+    "requirements.lock.txt"
+  ],
+  "code_dirty": false,
+  "uv_lock_sha256": "f0ad89bda84f2ec602ec057a420461b2e0323fbdf09c90d95e0df171119267b7",
+  "eo_snapshot_sha256": "f20f55226a7c3bd4fa2bcd71555bb0751a9f46e0c666ffe8bfbea2bac82d73d5",
+  "rdflib": "7.6.0",
+  "prov": "3.3.1",
+  "pyoxigraph": "0.5.14",
+  "eo_regions_manifest_sha256": "74258a73cfa6f5613ed04e7ee9c8b9deb1f09fab6de0045c26c91b6a07d524d4",
+  "eo_traces_manifest_sha256": "b55b8bca30a2ba9c317e3bd5c190d6bf3118d3aa77c87056eddb497320fba496"
+}

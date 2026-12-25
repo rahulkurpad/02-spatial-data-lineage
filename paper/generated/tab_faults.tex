@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\caption{Completeness under stream faults (benchmark base store, mean over seeds with 95\% CI). Recall is the share of true ancestors recovered; nodes that never arrived count as zero in the first column.}
+\label{tab:faults}
+\centering\footnotesize
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Fault & Rate & Node recall & Recall (all) & Recall (present) & Flag TPR & Silent gaps & Edges / truth \\
+\midrule
+lost & 0.01 & 98.9\% & 95.7\% & 96.7\% & 100.0\% & 0.0\% & 0.99 \\
+ & 0.05 & 95.0\% & 80.6\% & 85.4\% & 100.0\% & 0.0\% & 0.95 \\
+ & 0.2 & 80.4\% & 42.3\% & 53.2\% & 100.0\% & 0.0\% & 0.80 \\
+\midrule
+truncated & 0.05 & 100.0\% & 90.1\% & 90.1\% & 0.0\% & 50.3\% & 0.99 \\
+ & 0.1 & 100.0\% & 81.6\% & 81.6\% & 0.0\% & 63.9\% & 0.98 \\
+ & 0.2 & 100.0\% & 64.8\% & 64.8\% & 0.0\% & 77.3\% & 0.97 \\
+\midrule
+duplicated & 0.3 & 100.0\% & 100.0\% & 100.0\% & n/a & 0.0\% & 1.00 \\
+ & 0.5 & 100.0\% & 100.0\% & 100.0\% & n/a & 0.0\% & 1.00 \\
+\midrule
+delayed & 0.5 & 100.0\% & 100.0\% & 100.0\% & n/a & 0.0\% & 1.00 \\
+ & 0.75 & 100.0\% & 100.0\% & 100.0\% & n/a & 0.0\% & 1.00 \\
+\midrule
+mixed & 5/5/30/50\% & 95.2\% & 74.4\% & 78.3\% & 85.2\% & 10.0\% & 0.94 \\
+\bottomrule
+\end{tabular}
+\end{table*}

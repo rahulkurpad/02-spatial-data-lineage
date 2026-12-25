@@ -1,0 +1,274 @@
+{
+  "existing": {
+    "bavaria_2024": "data/eo_snapshot.json"
+  },
+  "files": {
+    "bavaria_2019.json.gz": {
+      "aoi_bbox_lonlat": [
+        11.0,
+        47.7,
+        12.6,
+        48.5
+      ],
+      "by_collection": {
+        "landsat-c2l1": 152,
+        "landsat-c2l2-sr": 136,
+        "sentinel-2-l1c": 792,
+        "sentinel-2-l2a": 793
+      },
+      "geometry_type_corrected": 1,
+      "interval": "2019-01-01T00:00:00Z/2019-12-31T23:59:59Z",
+      "items": 1873,
+      "landsat_dropped": 250,
+      "retrieved_utc": "2026-12-24T20:11:23Z",
+      "sha256": "68019e3112e09bea7aef061652f028e09592d2b5fe8e3b87b51650fcbdd74d56"
+    },
+    "bavaria_2022.json.gz": {
+      "aoi_bbox_lonlat": [
+        11.0,
+        47.7,
+        12.6,
+        48.5
+      ],
+      "by_collection": {
+        "landsat-c2l1": 266,
+        "landsat-c2l2-sr": 266,
+        "sentinel-2-l1c": 796,
+        "sentinel-2-l2a": 796
+      },
+      "geometry_type_corrected": 0,
+      "interval": "2022-01-01T00:00:00Z/2022-12-31T23:59:59Z",
+      "items": 2124,
+      "landsat_dropped": 176,
+      "retrieved_utc": "2026-12-24T20:17:42Z",
+      "sha256": "f036f68196d556cb8fc607b64baf9e286d903e9d299e8924a3939faf78baa658"
+    },
+    "central_valley_2019.json.gz": {
+      "aoi_bbox_lonlat": [
+        -120.8,
+        36.6,
+        -119.2,
+        37.4
+      ],
+      "by_collection": {
+        "landsat-c2l1": 182,
+        "landsat-c2l2-sr": 90,
+        "sentinel-2-l1c": 1033,
+        "sentinel-2-l2a": 1034
+      },
+      "geometry_type_corrected": 1,
+      "interval": "2019-01-01T00:00:00Z/2019-12-31T23:59:59Z",
+      "items": 2339,
+      "landsat_dropped": 184,
+      "retrieved_utc": "2026-12-24T20:13:12Z",
+      "sha256": "865400de2d9fe2b45c4b23c54ceb47df8fbc6bba9744fa6139fb3af40b2297e8"
+    },
+    "central_valley_2022.json.gz": {
+      "aoi_bbox_lonlat": [
+        -120.8,
+        36.6,
+        -119.2,
+        37.4
+      ],
+      "by_collection": {
+        "landsat-c2l1": 282,
+        "landsat-c2l2-sr": 180,
+        "sentinel-2-l1c": 994,
+        "sentinel-2-l2a": 994
+      },
+      "geometry_type_corrected": 0,
+      "interval": "2022-01-01T00:00:00Z/2022-12-31T23:59:59Z",
+      "items": 2450,
+      "landsat_dropped": 273,
+      "retrieved_utc": "2026-12-24T20:20:34Z",
+      "sha256": "a14550348c7bd4f283f3ca480557eaee40d35d67951bec782acffb79fa1d1c0f"
+    },
+    "central_valley_2024.json.gz": {
+      "aoi_bbox_lonlat": [
+        -120.8,
+        36.6,
+        -119.2,
+        37.4
+      ],
+      "by_collection": {
+        "landsat-c2l1": 244,
+        "landsat-c2l2-sr": 184,
+        "sentinel-2-l1c": 1068,
+        "sentinel-2-l2a": 1074
+      },
+      "geometry_type_corrected": 0,
+      "interval": "2024-01-01T00:00:00Z/2024-12-31T23:59:59Z",
+      "items": 2570,
+      "landsat_dropped": 6,
+      "retrieved_utc": "2026-12-24T20:13:33Z",
+      "sha256": "5a0bcec43d74d1c9ca9c1529c322d2933ae27cfdff87f5b327390458fc2d0dc8"
+    },
+    "kenya_equator_2019.json.gz": {
+      "aoi_bbox_lonlat": [
+        35.2,
+        -0.4,
+        36.8,
+        0.4
+      ],
+      "by_collection": {
+        "landsat-c2l1": 75,
+        "landsat-c2l2-sr": 75,
+        "sentinel-2-l1c": 728,
+        "sentinel-2-l2a": 729
+      },
+      "geometry_type_corrected": 1,
+      "interval": "2019-01-01T00:00:00Z/2019-12-31T23:59:59Z",
+      "items": 1607,
+      "landsat_dropped": 132,
+      "retrieved_utc": "2026-12-24T20:11:21Z",
+      "sha256": "291aa025d50d17f0060f161c4f835f0cbc40e0ea0417067b7a420d2feaabd814"
+    },
+    "kenya_equator_2022.json.gz": {
+      "aoi_bbox_lonlat": [
+        35.2,
+        -0.4,
+        36.8,
+        0.4
+      ],
+      "by_collection": {
+        "landsat-c2l1": 195,
+        "landsat-c2l2-sr": 196,
+        "sentinel-2-l1c": 722,
+        "sentinel-2-l2a": 722
+      },
+      "geometry_type_corrected": 0,
+      "interval": "2022-01-01T00:00:00Z/2022-12-31T23:59:59Z",
+      "items": 1835,
+      "landsat_dropped": 114,
+      "retrieved_utc": "2026-12-24T20:16:47Z",
+      "sha256": "8ac5365ac66cb66c6c7d957c90d19478c94b3004f57f8ce1dff31aa33ddcb528"
+    },
+    "kenya_equator_2024.json.gz": {
+      "aoi_bbox_lonlat": [
+        35.2,
+        -0.4,
+        36.8,
+        0.4
+      ],
+      "by_collection": {
+        "landsat-c2l1": 207,
+        "landsat-c2l2-sr": 207,
+        "sentinel-2-l1c": 776,
+        "sentinel-2-l2a": 776
+      },
+      "geometry_type_corrected": 0,
+      "interval": "2024-01-01T00:00:00Z/2024-12-31T23:59:59Z",
+      "items": 1966,
+      "landsat_dropped": 8,
+      "retrieved_utc": "2026-12-24T20:19:03Z",
+      "sha256": "d289e191bdfcd3b23d13e364c3ba52bad24f8cb279910746d9944267cca184d4"
+    },
+    "victoria_2019.json.gz": {
+      "aoi_bbox_lonlat": [
+        143.2,
+        -38.0,
+        144.8,
+        -37.2
+      ],
+      "by_collection": {
+        "landsat-c2l1": 113,
+        "landsat-c2l2-sr": 113,
+        "sentinel-2-l1c": 1031,
+        "sentinel-2-l2a": 1013
+      },
+      "geometry_type_corrected": 1,
+      "interval": "2019-01-01T00:00:00Z/2019-12-31T23:59:59Z",
+      "items": 2270,
+      "landsat_dropped": 228,
+      "retrieved_utc": "2026-12-24T20:13:18Z",
+      "sha256": "914f6d0e6bcefca8ff631ceec15ea445507aafb2384f4c2c8e86b02468402f2e"
+    },
+    "victoria_2022.json.gz": {
+      "aoi_bbox_lonlat": [
+        143.2,
+        -38.0,
+        144.8,
+        -37.2
+      ],
+      "by_collection": {
+        "landsat-c2l1": 222,
+        "landsat-c2l2-sr": 223,
+        "sentinel-2-l1c": 1055,
+        "sentinel-2-l2a": 1055
+      },
+      "geometry_type_corrected": 0,
+      "interval": "2022-01-01T00:00:00Z/2022-12-31T23:59:59Z",
+      "items": 2555,
+      "landsat_dropped": 142,
+      "retrieved_utc": "2026-12-24T20:21:21Z",
+      "sha256": "dba7de7220757b6aeb908b8c53a8ff4f2980513837fec44f95df6a64d9d44601"
+    },
+    "victoria_2024.json.gz": {
+      "aoi_bbox_lonlat": [
+        143.2,
+        -38.0,
+        144.8,
+        -37.2
+      ],
+      "by_collection": {
+        "landsat-c2l1": 229,
+        "landsat-c2l2-sr": 229,
+        "sentinel-2-l1c": 1053,
+        "sentinel-2-l2a": 1053
+      },
+      "geometry_type_corrected": 0,
+      "interval": "2024-01-01T00:00:00Z/2024-12-31T23:59:59Z",
+      "items": 2564,
+      "landsat_dropped": 8,
+      "retrieved_utc": "2026-12-24T20:13:25Z",
+      "sha256": "b35cdb312cd83baeaa3b7f989e0e564e2ef80598ff8cd47ef6e2679e2ceb39b5"
+    }
+  },
+  "regions": {
+    "bavaria": {
+      "aoi": [
+        11.0,
+        47.7,
+        12.6,
+        48.5
+      ],
+      "country": "Germany",
+      "utm": "32/33"
+    },
+    "central_valley": {
+      "aoi": [
+        -120.8,
+        36.6,
+        -119.2,
+        37.4
+      ],
+      "country": "United States",
+      "utm": "10/11"
+    },
+    "kenya_equator": {
+      "aoi": [
+        35.2,
+        -0.4,
+        36.8,
+        0.4
+      ],
+      "country": "Kenya",
+      "utm": "36/37"
+    },
+    "victoria": {
+      "aoi": [
+        143.2,
+        -38.0,
+        144.8,
+        -37.2
+      ],
+      "country": "Australia",
+      "utm": "54/55"
+    }
+  },
+  "years": [
+    2019,
+    2022,
+    2024
+  ]
+}

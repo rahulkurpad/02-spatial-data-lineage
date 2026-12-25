@@ -1,0 +1,43 @@
+[project]
+name = "spatial-lineage"
+version = "0.1.0"
+description = "Version-aware spatial data lineage graph, relational baseline, synthetic workflow generator and benchmark"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+    "rdflib>=7.1",
+    "prov>=2.0",
+    "pyoxigraph>=0.4",
+]
+license = { text = "Apache-2.0" }
+
+[dependency-groups]
+dev = [
+    "pypdf>=7.4.2",
+    "pyproj>=3.6",
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "shapely>=2.0",
+]
+
+[project.scripts]
+lineage-bench = "spatial_lineage.bench.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spatial_lineage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501", "E731", "E741"]

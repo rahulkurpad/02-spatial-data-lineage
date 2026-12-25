@@ -1,0 +1,23 @@
+\begin{table}[t]
+\caption{PROV-CONSTRAINTS subset checked on the exported Earth-observation graph (instances checked; every check passed unless a violation count is shown).}
+\label{tab:checks}
+\centering\scriptsize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}llr@{}}
+\toprule
+Check & Constraint & Instances \\
+\midrule
+typing & Constraint 50 & 19{,}902 \\
+key-object & Constraint 22 & 8{,}420 \\
+unique-generation & Constraint 24 & 2{,}957 \\
+start-precedes-end & Constraint 30 & 2{,}957 \\
+usage-within-activity & Constraint 33 & 3{,}810 \\
+generation-within-activity & Constraint 34 & 2{,}957 \\
+generation-precedes-usage & Constraint 37 & 3{,}810 \\
+derivation-usage-generation-ordering & Constraint 41 & 3{,}810 \\
+derivation-generation-generation-ordering & Constraint 42 & 3{,}810 \\
+specialization-acyclic & Constraint 52 with transitivity & 2{,}957 \\
+impossible-specialization-reflexive & Constraint 52 & 2{,}957 \\
+entity-activity-disjoint & Constraint 55 & 5{,}460 \\
+\bottomrule
+\end{tabular}}
+\end{table}

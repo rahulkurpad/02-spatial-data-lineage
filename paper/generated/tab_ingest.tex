@@ -1,0 +1,18 @@
+\begin{table}[t]
+\caption{Ingestion throughput in events/s (mean over seeds, 95\% CI): bulk load of a full stream and incremental append of the last events into a populated store. A dash means the run was omitted (per-event commits at the largest size).}
+\label{tab:ingest}
+\centering\scriptsize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Store & \multicolumn{2}{c}{4{,}000} & \multicolumn{2}{c}{16{,}000} & \multicolumn{2}{c}{64{,}000} \\
+ & bulk & incr. & bulk & incr. & bulk & incr. \\
+\midrule
+Graph (GC on) & 112{,}388 & 102{,}695 & 58{,}402 & 88{,}079 & 41{,}967 & 81{,}620 \\
+Graph (GC off) & 148{,}985 & 127{,}578 & 122{,}543 & 111{,}638 & 112{,}980 & 104{,}527 \\
+SQLite mem, batch 1000 & 31{,}396 & 28{,}970 & 29{,}355 & 26{,}120 & 25{,}437 & 23{,}283 \\
+SQLite file, batch 1 & 4{,}621 & 4{,}176 & 4{,}459 & 3{,}243 & -- & -- \\
+SQLite file, batch 100 & 20{,}967 & 16{,}973 & 13{,}817 & 10{,}531 & 7{,}059 & 4{,}983 \\
+SQLite file, batch 1000 & 27{,}930 & 23{,}482 & 23{,}955 & 21{,}876 & 15{,}507 & 13{,}493 \\
+\bottomrule
+\end{tabular}}
+\end{table}

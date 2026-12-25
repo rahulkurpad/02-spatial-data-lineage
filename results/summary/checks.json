@@ -1,0 +1,30 @@
+{
+  "engine_agreement_rate": {
+    "scale": 1.0,
+    "depth": 1.0,
+    "fanin": 1.0,
+    "versions": 1.0,
+    "overlap": 1.0,
+    "hops": 1.0,
+    "spatial": 1.0,
+    "fairness": 1.0,
+    "eo_queries": 1.0,
+    "eo_spatial": 1.0
+  },
+  "policy_oracle": {
+    "queries": 12000,
+    "oracle_ok": 12000,
+    "upstream_queries": 2400,
+    "hidden_nonempty": 1206,
+    "view_ok": 12000,
+    "nontrivial": 9000,
+    "nontrivial_ok": 9000,
+    "upstream_nontrivial": 1800,
+    "hidden_nonempty_nontrivial": 1206
+  },
+  "rtree_window_first_plan": [
+    "SCAN t VIRTUAL TABLE INDEX 2:B0D1B2D3"
+  ],
+  "eo_oracle_ok_rate": 1.0,
+  "eo_provenance_violations": 0.0
+}

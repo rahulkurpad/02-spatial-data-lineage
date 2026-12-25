@@ -1,0 +1,20 @@
+\begin{table}[t]
+\caption{Realized structure of generated workflows (means over seeds 0--4). The last column is the share of versions at level 2 or higher, which is larger than the source restriction probability because labels propagate as the maximum over inputs.}
+\label{tab:realized}
+\centering\footnotesize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Config. & Versions & Fan-in & Fan-out & Max fan-out & Max depth & Level $\geq 2$ \\
+\midrule
+base & 7{,}970 & 1.99 & 2.76 & 38 & 11 & 21\% \\
+depth 4 & 7{,}984 & 1.98 & 2.55 & 51 & 3 & 5\% \\
+depth 32 & 7{,}970 & 1.99 & 2.82 & 31 & 31 & 36\% \\
+fan-in 1 & 7{,}985 & 1.00 & 1.85 & 24 & 11 & 2\% \\
+fan-in 8 & 7{,}953 & 4.50 & 5.07 & 69 & 11 & 48\% \\
+1k versions & 1{,}000 & 1.97 & 2.72 & 18 & 11 & 12\% \\
+64k versions & 63{,}922 & 2.00 & 2.85 & 198 & 11 & 14\% \\
+$p_r{=}0$ & 7{,}969 & 1.99 & 2.78 & 39 & 11 & 0\% \\
+$p_r{=}0.3$ & 7{,}972 & 1.99 & 2.77 & 38 & 11 & 54\% \\
+\bottomrule
+\end{tabular}}
+\end{table}

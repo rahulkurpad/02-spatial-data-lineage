@@ -1,0 +1,18 @@
+\begin{table}[t]
+\caption{The same upstream query (result set and incomplete flag) on seven engines, synthetic base workflow, mean latency and ratio to the label-checking graph store, 95\% BCa intervals over seeds. Every engine returned the same answers. Durable: data on a local file; reads come from the page or block cache. The SPARQL engines and the view run on a per-principal materialized view, whose build cost is not in these numbers (Section~\ref{sec:stores}).}
+\label{tab:stores}
+\centering\footnotesize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}llrrr@{}}
+\toprule
+Engine & Runtime, durability & Root & L1 & Ratio (L1) \\
+\midrule
+graph (label check per step) & Python, memory & 126\,$\mu$s & 19\,$\mu$s & 1.0 (1.0--1.0) \\
+graph over view & Python, memory & 87\,$\mu$s & 14\,$\mu$s & 0.76 (0.72--0.84) \\
+SQLite, memory & C, memory & 298\,$\mu$s & 83\,$\mu$s & 4.7 (3.9--5.9) \\
+SQLite, file & C, durable & 376\,$\mu$s & 111\,$\mu$s & 6.2 (5.0--7.1) \\
+rdflib SPARQL & Python, memory & 10.7\,ms & 6{,}769\,$\mu$s & 411.0 (299.5--567.6) \\
+Oxigraph, memory & Rust, memory & 248\,$\mu$s & 114\,$\mu$s & 6.8 (5.0--9.2) \\
+Oxigraph, disk & Rust, durable & 661\,$\mu$s & 204\,$\mu$s & 11.5 (9.3--13.8) \\
+\bottomrule
+\end{tabular}}
+\end{table}

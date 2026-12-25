@@ -1,0 +1,13 @@
+{
+  "engine": "tectonic 0.17.0",
+  "pdfs": {
+    "paper.pdf": {
+      "pages": 9,
+      "sha256": "e3fe77a27849109a94aa15bdf6747caf989453909fd2a509dda04f5bfaee85ba"
+    },
+    "supplement.pdf": {
+      "pages": 6,
+      "sha256": "ab6866ba2c89b70f3ca370d5f762a3894c238eb8b8649ce6a6d81249726f6466"
+    }
+  }
+}

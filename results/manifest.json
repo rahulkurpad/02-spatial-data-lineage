@@ -1,0 +1,189 @@
+{
+  "profile": "full",
+  "parameters": {
+    "seeds": 10,
+    "queries": 20,
+    "base_n": 8000,
+    "scale": [
+      1000,
+      4000,
+      16000,
+      64000
+    ],
+    "depth": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "fan_in": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "versions": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "hops": [
+      1,
+      2,
+      4,
+      8,
+      null
+    ],
+    "windows": [
+      0.001,
+      0.01,
+      0.05,
+      0.2,
+      0.5
+    ],
+    "restricted": [
+      0.0,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "policy_queries": 15,
+    "overlap": [
+      0.0,
+      0.25,
+      0.5
+    ],
+    "miss": [
+      0.0,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "partial": [
+      0.0,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "dup": [
+      0.0,
+      0.1,
+      0.3,
+      0.5
+    ],
+    "delay": [
+      0.0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "fault_sample": 300,
+    "ckpt_sample": 100,
+    "ingest_sizes": [
+      4000,
+      16000,
+      64000
+    ],
+    "ingest_seeds": 5,
+    "batches": [
+      1,
+      100,
+      1000
+    ],
+    "reps": 5,
+    "declass": [
+      0.0,
+      0.15,
+      0.3,
+      0.6,
+      0.9
+    ],
+    "declass_restricted": [
+      0.03,
+      0.1
+    ],
+    "a1": [
+      0.0,
+      0.01,
+      0.05,
+      0.2
+    ],
+    "a1_seeds": 5,
+    "a1_queries": 40,
+    "eo_queries": 24,
+    "eo_windows_km": [
+      5,
+      25,
+      100
+    ],
+    "spatial_deep": {
+      "depth": 32,
+      "fan_in": 8
+    },
+    "fairness_cfgs": [
+      "base",
+      "deep",
+      "wide"
+    ],
+    "store_queries": 12
+  },
+  "experiment_seconds": {
+    "generator": 45.8,
+    "scale": 1285.0,
+    "depth": 324.6,
+    "fanin": 610.4,
+    "versions": 312.4,
+    "overlap": 249.1,
+    "hops": 148.3,
+    "fairness": 178.8,
+    "spatial": 752.2,
+    "policy": 991.5,
+    "declass": 42.7,
+    "a1": 26.1,
+    "eo": 118.7,
+    "faults": 301.4,
+    "ingest": 414.8,
+    "callcost": 10.1,
+    "eo_reprocessing": 0.6,
+    "eo_regions": 485.2,
+    "stores": 79.2
+  },
+  "total_seconds": 6377.5,
+  "raw_files": {
+    "a1.csv": "474f94ba306ddcbc313bf3470e04b2a64f9409c09ac4841ca65f079c08d81e1f",
+    "callcost.csv": "8228523408863560cff81116ae4252168b4ac9487b57eaac14aeb2d12f84746d",
+    "declass.csv": "bbb6223f4b273366b1faba2e7a4fcd5560d377379adbfae7e89a75f0f8eb2859",
+    "depth.csv": "8af355d6ff0325c2660ab783ca5c7c0197f6154a0418800538e0174334c638ff",
+    "eo_baseline.csv": "88958239df30587cc47472e9870410853c90da203391664a85a6eab45bf73751",
+    "eo_policy.csv": "d8aafa878c4d041f19f4ebb37808245360b03d6bdac352210d418b9927d7686f",
+    "eo_prov.csv": "6dcb210d08469a3d6926d4218a49aee70913ea11c027a2e222e6e8a778c030c8",
+    "eo_queries.csv": "e2e1608eaf2be7827f07cdae1e4ce5e2bac4fb2f8b7faab8433bcf8ac3eebe32",
+    "eo_regions.csv": "59cfbd2d6a3a6acc6a62eff7d6ddb1b8a7c75c68c6beda5c105421957a9fed8d",
+    "eo_regions_cases.csv": "3fd79490bcb5dbb2badc9f74f2b224de70fcddae57b425f1e9062744b9e26abc",
+    "eo_regions_spatial.csv": "4ebd6c5a2f6e36e0f38096af4d7157b548c085894faf7255a9260e9840e17189",
+    "eo_regions_traces.csv": "f10141145fe9fb49d6b462ac76e92642a59b11aa53c1e0fe98df6ee24c8dea89",
+    "eo_reprocessing.csv": "b621c08421e40040b4dd27c9bcf488f86abdf610bce522dec44a190805840d38",
+    "eo_reprocessing_cases.csv": "c18c0c7cd469fa95eb061f4907c176edbe568170b76032aca6efef9e364b26d5",
+    "eo_spatial.csv": "ea9b0abf1e749d39fcebcc1f2f4ec1e8fbe6a16785cbdb770c189f419486db71",
+    "eo_workload.csv": "260768e6b5ac9ba5c6ff3e9235b73bfd2f577f21a88d3f3354e18e7bab632875",
+    "fairness.csv": "d5144f51b9e7c491ddb71e2ef797c99eb1eaa92952c71104ede7c9e7a408b88d",
+    "fanin.csv": "cce1f376b6809242e4f69d9cc24e64badca1ed8eb3c855e86b29624132ef6173",
+    "faults.csv": "62574d89cf101251822bf6134ec5a303b23d25bb37c0d2d5f7124d77931335e6",
+    "faults_checkpoints.csv": "8719a5da7cd64e7be1f9e1fab28877e11e016f4c283f333bdb927acc6018aa2e",
+    "generator.csv": "824c587966dea16bb1dd3527f7e2c0a5d514a1fdbb76bf5f0ca0cfea7a16e3c9",
+    "hops.csv": "6a51c7d8e633c52e9fa0576800c2d5577beac6f11860e066fd435f2233c28d64",
+    "ingest.csv": "90a105f45454413f7177b46f73e729c007061448275189621bf8716bf7efc89e",
+    "overlap.csv": "0e590200f52c909dabcd21b6125b7028b349af23d35525daf1524824962da5d3",
+    "policy.csv": "ccd85849df883ac5189231f85edf10c9eaaef08ff6f5cec6cce6cb95677ac7ce",
+    "policy_predicate_cost.csv": "0af3ec7ceffbf5ddb76bc7a8a1cccaa2dcb1d3d47db94b10af9251c5f87276c1",
+    "scale.csv": "687a7a4981bc8452faedee564e8f46b26c617df03ee3812785e365bf6e74caa5",
+    "spatial.csv": "33ad17574d5d5856d9a41f10c892a658cdb7dea013b56eeb01ed2b1673d115e1",
+    "storage.csv": "a3b07b210f90d920e13ea57e9b5f1e8f34a30625f561cb258184ec79edbdc0d8",
+    "stores.csv": "a0a5c73a759f312906be259b2608178ca4ffcb190665ba5077d0755eca17ae8e",
+    "stores_load.csv": "8476a4a1f98f4de23fadf0b441f1f87f062958afea104afc2f7f550261bde057",
+    "versions.csv": "0e4842a61426a7cadf4fc3c2af78b091aad84819aac8fe99a0a81e5cf98f7af0"
+  }
+}

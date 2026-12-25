@@ -1,0 +1,20 @@
+\begin{table}[t]
+\caption{Earth-observation workload: versions per processing level, mean footprint area and mean closure sizes (30 sampled versions per level). Records marked catalogue come from the STAC snapshot; modeled steps are defined in Section~\ref{sec:eo}.}
+\label{tab:eo}
+\centering\scriptsize
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Level & Product & Versions & Footprint (km$^2$) & Upstream & Downstream \\
+\midrule
+\texttt{L0} & datatake (catalogue id) & 149 & 46{,}450 & 0.0 & 19.9 \\
+\texttt{L1C} & Sentinel-2 L1C tile (catalogue) & 840 & 8{,}886 & 1.0 & 3.5 \\
+\texttt{L2A} & Sentinel-2 L2A tile (catalogue) & 840 & 8{,}886 & 2.0 & 2.0 \\
+\texttt{L1TP} & Landsat L1 (TP) (catalogue) & 211 & 36{,}635 & 0.0 & 14.7 \\
+\texttt{L1GT} & Landsat L1 (GT) (catalogue) & 90 & 36{,}623 & 0.0 & 0.7 \\
+\texttt{L2SP} & Landsat L2 SR (catalogue) & 270 & 36{,}633 & 1.0 & 9.0 \\
+\texttt{L3} & monthly composite (modeled) & 167 & 17{,}412 & 12.3 & 6.0 \\
+\texttt{L3-LC} & land-cover map (modeled) & 195 & 17{,}356 & 14.0 & 4.3 \\
+\texttt{L4} & delivered map (modeled) & 195 & 53{,}498 & 39.5 & 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}
