@@ -52,19 +52,32 @@ def run_tectonic(exe: str, directory: Path, *names: str) -> None:
         subprocess.run([exe, n], cwd=directory, check=True, env=env, capture_output=True)
 
 
+def _commit_label(commit: str | None) -> str:
+    c = (commit or "unrecorded")[:12]
+    ancestor = subprocess.run(["git", "merge-base", "--is-ancestor", c, "HEAD"], cwd=ROOT,
+                              capture_output=True).returncode == 0
+    return c if ancestor else f"{c}, later squashed"
+
+
 def write_provenance() -> dict:
     env = json.loads((ROOT / "results" / "environment.json").read_text())
-    commit = (env.get("git_head_at_run") or "unrecorded")[:12]
-    ancestor = subprocess.run(
-        ["git", "merge-base", "--is-ancestor", commit, "HEAD"],
-        cwd=ROOT,
-        capture_output=True,
-    ).returncode == 0
-    commit_label = commit if ancestor else "clean run commit, later squashed"
-    tree = "clean" if env.get("code_dirty") is False else "not clean"
+    runs = env.get("runs") or [{"git_head_at_run": env.get("git_head_at_run"), "code_dirty": env.get("code_dirty"),
+                                "experiments": []}]
+    commit_label = _commit_label(runs[-1].get("git_head_at_run"))
+    tree = "clean" if all(r.get("code_dirty") is False for r in runs) else "not clean"
+    last = runs[-1]
+    ls, le = last.get("load_avg_start"), last.get("load_avg_end")
+    load = f"{ls[1]:.0f} at the start and {le[1]:.0f} at the end" if ls and le else "unrecorded"
+    parts = []
+    for r in runs:
+        what = ", ".join(r.get("experiments", [])) if len(r.get("experiments", [])) <= 3 else \
+            f"{len(r['experiments'])} experiments"
+        parts.append(f"{_commit_label(r.get('git_head_at_run'))} ({what})")
     (PAPER / "provenance.tex").write_text(
         "% Written by submission/build_submission.py from results/environment.json.\n"
-        f"\\newcommand{{\\provCommit}}{{{commit_label}}}\n\\newcommand{{\\provTree}}{{{tree}}}\n")
+        f"\\newcommand{{\\provCommit}}{{{commit_label}}}\n\\newcommand{{\\provTree}}{{{tree}}}\n"
+        f"\\newcommand{{\\provRuns}}{{{'; '.join(parts)}}}\n\\newcommand{{\\provNRuns}}{{{len(runs)}}}\n"
+        f"\\newcommand{{\\provLoad}}{{{load}}}\n\\newcommand{{\\provCores}}{{{env.get('cpu_count')}}}\n")
     return env
 
 
@@ -167,7 +180,8 @@ def scan_repo() -> tuple[list[str], bool]:
     n = 0
     for f in filter(None, files):
         p = ROOT / f
-        if f in own or not p.is_file() or p.suffix in {".pdf", ".png", ".zip", ".db"}:
+        if (f in own or f.startswith("submission/readiness_logs/") or not p.is_file()
+                or p.suffix in {".pdf", ".png", ".zip", ".db"}):
             continue
         try:
             if p.suffix == ".gz":

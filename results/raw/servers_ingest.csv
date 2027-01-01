@@ -1,0 +1,16 @@
+dataset,seed,engine,batch,events,seconds,per_event_us,checked,agree
+synthetic,0,graph,1,1000,0.0081,8.1,10,10
+synthetic,0,sql_file,1,1000,0.2172,217.2,10,10
+synthetic,0,ox_embedded,1,1000,0.035,35.0,10,10
+synthetic,0,ox_server,1,1000,1.2553,1255.3,10,10
+synthetic,0,fuseki,1,1000,146.1629,146162.9,10,10
+synthetic,0,graph,100,1000,0.0152,15.2,10,10
+synthetic,0,sql_file,100,1000,0.0287,28.7,10,10
+synthetic,0,ox_embedded,100,1000,0.033,33.0,10,10
+synthetic,0,ox_server,100,1000,0.0739,73.9,10,10
+synthetic,0,fuseki,100,1000,2.2039,2203.9,10,10
+synthetic,0,graph,1000,1000,0.0074,7.4,10,10
+synthetic,0,sql_file,1000,1000,0.0264,26.4,10,10
+synthetic,0,ox_embedded,1000,1000,0.019,19.0,10,10
+synthetic,0,ox_server,1000,1000,0.0385,38.5,10,10
+synthetic,0,fuseki,1000,1000,0.682,682.0,10,10

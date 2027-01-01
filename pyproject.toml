@@ -9,6 +9,8 @@ dependencies = [
     "rdflib>=7.1",
     "prov>=2.0",
     "pyoxigraph>=0.4",
+    "rasterio>=1.4",
+    "psutil>=5.9",
 ]
 license = { text = "Apache-2.0" }
 

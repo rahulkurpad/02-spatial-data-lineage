@@ -9,6 +9,9 @@
 | `venue.md` | Primary and fallback venue with sources and what is not verified |
 | `checklist.md` | What was verified, and what only the author can do |
 | `anonymity_scan.md` | Anonymity, metadata, font and restricted-term scans |
+| `READINESS_CHECKLIST.md` | The owner's 20-row Final Submission Readiness Checklist with evidence, written by `readiness_check.py` |
+| `results_diff.md` | Macro and raw-file differences against the previous committed results, written by `results_diff.py` |
+| `readiness_logs/` | Logs the checklist cites (reproduction, tests, claims, provenance, Tectonic, rendered-page review) |
 | `SHA256SUMS` | Checksums of the generated files |
 | `build_submission.py` | Rebuilds the PDFs, zips, scan report and checksums (`uv run python submission/build_submission.py`) |
 

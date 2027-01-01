@@ -1,0 +1,55 @@
+PASS  provenance: run from a clean tree: code_dirty=False git_head_at_run=d8543fab06ad
+PASS  provenance: code tree hash matches the results: recorded 3e24707695a9ed24
+PASS  provenance: snapshot hash: f20f55226a7c3bd4
+PASS  provenance: raw files match the manifest: 45 files, mismatches []
+PASS  agreement: synthetic scale: 8000 comparisons
+PASS  agreement: synthetic depth: 8000 comparisons
+PASS  agreement: synthetic fanin: 8000 comparisons
+PASS  agreement: synthetic versions: 7600 comparisons
+PASS  agreement: synthetic overlap: 6000 comparisons
+PASS  agreement: synthetic hops: 4000 comparisons
+PASS  agreement: synthetic spatial: 12000 comparisons
+PASS  agreement: synthetic fairness: 5400 comparisons
+PASS  agreement: catalogue queries (graph and SQLite): 422 rows
+PASS  spatial: no disagreement between stores or with the reference implementation: 864 rows from 72 distinct centre/map pairs
+PASS  spatial: rows are not independent (rows exceed pairs): 864 rows, 72 pairs
+PASS  A1: negative control changed no answer: 15 rows
+PASS  A1: violations changed the incomplete flag and no result set: flag changes 136, set changes 0
+PASS  policy: enforced answers equal the reference implementation: 12000 rows
+PASS  reprocessing: stores and reference agree on every case: 20 case rows
+PASS  reprocessing: only keys sharing one datastrip count as reprocessed: 5 keys, 5 L1C assets
+PASS  provenance: eo_regions files match their manifest: 11 files, mismatches []
+PASS  provenance: eo_regions manifest hash recorded: 74258a73cfa6f561
+PASS  provenance: eo_traces files match their manifest: 12 files, mismatches []
+PASS  provenance: eo_traces manifest hash recorded: b55b8bca30a2ba9c
+PASS  regions: four regions and three years: 12 region-years
+PASS  regions: Bavaria 2024 audit equals the single-region audit: five audit counts
+PASS  regions: the stores agree on every spatial answer: 10368 rows, 864 pairs
+PASS  regions: every reference disagreement is a reference over-report that shapely rejects: 10 rows
+PASS  regions: reprocessing cases agree and are linked by supersedes: 44 case rows
+PASS  traces: no L2A trace names an L1C input (the L1C-to-L2A link stays inferred): 0 records
+PASS  traces: every region-year has trace records: 12 of 12
+PASS  stores: every engine returned the graph store's answer: 2088 rows, engines ['graph', 'graph_view', 'oxigraph_disk', 'oxigraph_mem', 'oxigraph_mem_naive', 'rdflib', 'sql_file', 'sql_memory']
+PASS  stores: SPARQL engines were measured: rdflib, Oxigraph memory/disk, naive form
+PASS  provenance: raster input files match their manifest: 12 files, mismatches []
+PASS  provenance: raster manifest hash recorded: 751c27f10fbc1aa7
+PASS  raster: reruns are bit-identical and incremental reprocessing equals a fresh run: R1-R3
+PASS  raster: the lineage-predicted steps are exactly the executed steps after each input change: R2: 15 predicted, 15 executed; R3: 15 predicted, 15 executed; R4: 0 predicted, 0 executed
+PASS  raster: the unchanged rerun executes nothing (negative control): executed 0
+PASS  raster: observed PROV-JSON has no checked violation and round-trips: 1190 instances
+PASS  raster: every executed step has a distinct execution id, timestamps, versions and digests: 55 executions
+PASS  raster: evidence classes are separate (observed and metadata only, no synthetic): 297 observed, 14 metadata
+PASS  raster: stores, oracle and SPARQL agree on the observed graph: 472 queries
+PASS  servers: both servers ran from the pinned binaries: oxigraph d4cca380ea1a, fuseki 6919630be7a2
+PASS  servers: every server listened on loopback only: ['127.0.0.1']
+PASS  servers: every engine returned the reference answer: 5064 rows, engines ['fuseki', 'fuseki_index', 'graph', 'ox_embedded', 'ox_server', 'sql_file']
+PASS  servers: upstream and downstream answers equal the oracle: 2000 rows
+PASS  servers: no answer contained an identifier hidden from its principal: 5064 rows
+PASS  servers: concurrent readers got the reference answers without leaks: 60 runs
+PASS  servers: no torn read under concurrent writes on SQLite, Oxigraph and Fuseki: 6029 reads
+PASS  servers: a client that names no graph reads hidden lineage (the endpoint enforces nothing): 10428 hidden identifiers
+PASS  servers: queries inside the principal's graph expose nothing: 51 probes
+PASS  servers: GeoSPARQL index form misses an inserted geometry that the filter form finds, until rebuilt: 2 probes
+PASS  servers: incremental ingest gives the bulk-load answers: 15 runs
+PASS  paper fragments are regenerated from the committed results: stale: []
+0 failed

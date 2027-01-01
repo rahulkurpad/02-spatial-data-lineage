@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
 # One-command reproduction: install locked dependencies, run tests, run the benchmark,
 # regenerate summaries/figures/LaTeX fragments, and rebuild the paper PDF.
-#   ./reproduce.sh          full profile (about 70 minutes on a laptop-class machine)
-#   ./reproduce.sh quick    smoke profile (about 1-2 minutes), written to results-quick/
+#   ./reproduce.sh          full profile (about 150 minutes on a laptop-class machine)
+#   ./reproduce.sh quick    smoke profile (about 10 minutes), written to results-quick/
 #   REQUIRE_CLEAN=1 ./reproduce.sh   refuse to run when tracked code or data are modified
+#   SKIP_SERVERS=1 ./reproduce.sh    do not download the two pinned SPARQL servers (the servers experiment then
+#                                    records them as unavailable and the claims check fails)
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -15,6 +17,7 @@ case "$PROFILE" in
 esac
 
 uv sync --frozen
+if [ "${SKIP_SERVERS:-0}" != "1" ]; then ./scripts/fetch_servers.sh; fi
 uv run ruff check src tests scripts
 uv run pytest
 EXTRA=""

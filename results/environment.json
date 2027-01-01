@@ -10,8 +10,8 @@
   "sqlite_has_rtree": true,
   "numpy": "2.5.5",
   "matplotlib": "3.11.2",
-  "git_head_at_run": "cee5373f4b362688ab44060fb80747201d63b581",
-  "code_tree_sha256": "3f0305c08ba365834dc15a2312559c14f9771bc0086ce6d8cc70c21e317d34ae",
+  "git_head_at_run": "d8543fab06ad95f5ae665a7eea06e54f5122f544",
+  "code_tree_sha256": "3e24707695a9ed248856cb0bb93dc0cad6be77d8b088c37ec6c2347a078959dd",
   "code_paths": [
     "src",
     "tests",
@@ -22,11 +22,69 @@
     "requirements.lock.txt"
   ],
   "code_dirty": false,
-  "uv_lock_sha256": "f0ad89bda84f2ec602ec057a420461b2e0323fbdf09c90d95e0df171119267b7",
+  "uv_lock_sha256": "228c808e4f5869bd20d763ac5c8fdc937c103781d29dbf92656bd524ee45661f",
   "eo_snapshot_sha256": "f20f55226a7c3bd4fa2bcd71555bb0751a9f46e0c666ffe8bfbea2bac82d73d5",
   "rdflib": "7.6.0",
   "prov": "3.3.1",
   "pyoxigraph": "0.5.14",
   "eo_regions_manifest_sha256": "74258a73cfa6f5613ed04e7ee9c8b9deb1f09fab6de0045c26c91b6a07d524d4",
-  "eo_traces_manifest_sha256": "b55b8bca30a2ba9c317e3bd5c190d6bf3118d3aa77c87056eddb497320fba496"
+  "eo_traces_manifest_sha256": "b55b8bca30a2ba9c317e3bd5c190d6bf3118d3aa77c87056eddb497320fba496",
+  "raster_inputs_manifest_sha256": "751c27f10fbc1aa7eafe4072c127574b61626bf5a96b0bed3c9d7f9ed19c0995",
+  "rasterio": "1.5.2",
+  "gdal": "3.12.2",
+  "psutil": "7.2.2",
+  "servers_available": {
+    "oxigraph": true,
+    "fuseki": true
+  },
+  "java": "openjdk version \"17.0.19\" 2026-04-21 LTS",
+  "runs": [
+    {
+      "experiments": [
+        "a1",
+        "callcost",
+        "declass",
+        "depth",
+        "eo",
+        "eo_regions",
+        "eo_reprocessing",
+        "fairness",
+        "fanin",
+        "faults",
+        "generator",
+        "hops",
+        "ingest",
+        "overlap",
+        "policy",
+        "scale",
+        "spatial",
+        "stores",
+        "versions"
+      ],
+      "git_head_at_run": "cee5373f4b362688ab44060fb80747201d63b581",
+      "code_tree_sha256": "3f0305c08ba365834dc15a2312559c14f9771bc0086ce6d8cc70c21e317d34ae",
+      "code_dirty": false,
+      "seconds": 6377.5
+    },
+    {
+      "experiments": [
+        "raster",
+        "servers"
+      ],
+      "git_head_at_run": "d8543fab06ad95f5ae665a7eea06e54f5122f544",
+      "code_tree_sha256": "3e24707695a9ed248856cb0bb93dc0cad6be77d8b088c37ec6c2347a078959dd",
+      "code_dirty": false,
+      "load_avg_start": [
+        93.4,
+        32.9,
+        17.3
+      ],
+      "load_avg_end": [
+        324.8,
+        181.9,
+        104.3
+      ],
+      "seconds": 690.0
+    }
+  ]
 }

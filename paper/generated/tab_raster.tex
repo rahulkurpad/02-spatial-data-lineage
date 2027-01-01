@@ -1,0 +1,15 @@
+\begin{table}[t]
+\caption{Observed runs of the raster workflow. Executed and reused steps, steps whose output became a new product version, the steps predicted by a downstream query from the changed inputs over the provenance of the previous runs, wall time of the executed steps, and the mean NDVI of the area of interest.}
+\label{tab:raster}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Run & Executed & Reused & New ver. & Predicted & Time (ms) & NDVI \\
+\midrule
+R1 initial (03.01) & 25 & 0 & 25 & -- & 514 & 0.7807 \\
+R2 33UUP to 05.00 & 15 & 10 & 14 & 15 & 156 & 0.7807 \\
+R3 32UQU to 05.00 & 15 & 10 & 15 & 15 & 291 & 0.7804 \\
+R4 no change & 0 & 25 & 0 & 0 & 0 & 0.7804 \\
+\bottomrule
+\end{tabular}
+\end{table}

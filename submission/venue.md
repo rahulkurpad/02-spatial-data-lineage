@@ -11,9 +11,9 @@ Why it fits.
 - Policy match: the 2026 call requires that AI-generated content be disclosed in the acknowledgements with the system named and the affected sections identified. The manuscript does this.
 - Single-blind review means the named manuscript is the one to submit. The anonymous version is kept for any venue that turns out to be double-blind.
 
-What is not verified. I did not find the 2027 call. A third-party listing places the 2027 conference in Anchorage, Alaska, in late September 2027; that is not an official source. The 2026 edition's submission deadline fell in May and June 2026, so a 2027 deadline in the same season is plausible but unconfirmed. Page limit, template, deadlines and AI policy of the 2027 call must be read when it is published.
+What is not verified. The official 2027 site (https://www.escience-conference.org/2027/, read 2026-12-30) gives September 28 to October 1, 2027, Anchorage, Alaska, but links no call for papers, and its registration page shows no 2027 fees.  The 2026 edition's submission deadline fell in May and June 2026, so a 2027 deadline in the same season is plausible but unconfirmed. Page limit, template, deadlines and AI policy of the 2027 call must be read when it is published.
 
-What a reviewer will object to. Levels above L2 are modeled; real reprocessing appears in two of twelve region-years and its downstream impact depends on a modeled rule; the traceability records do not state processing derivations; four regions are few clusters for the nested intervals; the stores differ in runtime and durability and no database server was run. These are stated in the paper's limitations.
+What a reviewer will object to. Levels above L2 are modeled; real reprocessing appears in two of twelve region-years and its downstream impact depends on a modeled rule; the traceability records do not state processing derivations; four regions are few clusters for the nested intervals; the stores differ in runtime and durability; the two SPARQL servers ran on the same laptop with default settings and no server-side access control; the executed raster workflow is small. These are stated in the paper's limitations.
 
 ## Fallback: IEEE Access
 
@@ -25,5 +25,5 @@ Cost to move. The manuscript must be reformatted to the IEEE Access template (th
 
 - **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing.** The journal is for applied remote-sensing papers, requires that experimental data be complete, single-blind, with an APC of USD 1,800 for manuscripts submitted from 2025 ([information for authors](https://www.grss-ieee.org/publications/jstars-information-for-authors/)). The paper observes only L0 to L2 and models the rest, so an applied-EO reviewer is likely to judge the evidence as not application-grade even with four regions and three years. Submit there only after a real processing log is analysed.
 - **IEEE Transactions on Geoscience and Remote Sensing.** Same objection, with a higher bar for new methods than this paper offers.
-- **IEEE Transactions on Knowledge and Data Engineering and other database venues.** They expect a new algorithm or a comparison against graph and spatial database servers. Only embedded stores (SQLite, rdflib, Oxigraph) were run.
+- **IEEE Transactions on Knowledge and Data Engineering and other database venues.** They expect a new algorithm or a comparison against graph and spatial database servers at scale. Two local RDF servers (Oxigraph, GeoSPARQL Fuseki) were run on one machine; no property-graph or relational server was.
 - **IEEE IGARSS.** Not checked for the 2027 call, and the 4-page format cannot carry the method and the limitations.

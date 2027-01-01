@@ -1,0 +1,3630 @@
+{
+ "activity": {
+  "lin:13907390-2d38-4b00-ae82-af93d0794cb9": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.248832Z",
+   "prov:startTime": "2026-12-30T17:21:40.242052Z"
+  },
+  "lin:13f16aa7-46fe-4b73-b84b-2b0d5fca43b8": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"rule\": \"mean of valid\"}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mosaic/B08",
+   "prov:endTime": "2026-12-30T17:21:40.355090Z",
+   "prov:startTime": "2026-12-30T17:21:40.306561Z"
+  },
+  "lin:15032305-a233-4aa4-935d-92410713f0a1": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/33UUP/SCL",
+   "prov:endTime": "2026-12-30T17:21:40.420781Z",
+   "prov:startTime": "2026-12-30T17:21:40.414120Z"
+  },
+  "lin:2011a1be-8398-4143-92e2-8ed430468188": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ndvi",
+   "prov:endTime": "2026-12-30T17:21:40.535159Z",
+   "prov:startTime": "2026-12-30T17:21:40.522584Z"
+  },
+  "lin:212ec59e-e36e-48f5-88e8-c112de57b023": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:40.752403Z",
+   "prov:startTime": "2026-12-30T17:21:40.733112Z"
+  },
+  "lin:22ed5cd2-90bd-4e98-a457-69107f23be83": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"rule\": \"mean of valid\"}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mosaic/B04",
+   "prov:endTime": "2026-12-30T17:21:40.306478Z",
+   "prov:startTime": "2026-12-30T17:21:40.288699Z"
+  },
+  "lin:2b2db22e-4a04-43e1-9a16-dcd2a0f72641": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:40.582750Z",
+   "prov:startTime": "2026-12-30T17:21:40.564706Z"
+  },
+  "lin:2b4bc4ef-ec87-41ed-813e-0a9cd663d76b": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": true, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": -0.1}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.444711Z",
+   "prov:startTime": "2026-12-30T17:21:40.435570Z"
+  },
+  "lin:2b8e7760-5409-41a8-9da4-6367af5697b0": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"invalid_classes\": [0, 1, 3, 8, 9, 10]}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mask/33UUP",
+   "prov:endTime": "2026-12-30T17:21:40.435325Z",
+   "prov:startTime": "2026-12-30T17:21:40.420859Z"
+  },
+  "lin:2e882bfb-5e99-4ae6-a081-ad9236a2709c": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": true, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": -0.1}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.474836Z",
+   "prov:startTime": "2026-12-30T17:21:40.467916Z"
+  },
+  "lin:30632219-d5e6-4cab-93ea-3d3749c73755": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": false, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": 0.0}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.215448Z",
+   "prov:startTime": "2026-12-30T17:21:40.205887Z"
+  },
+  "lin:32a90b58-6f97-4112-903a-71615111d1b3": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/32UQU/SCL",
+   "prov:endTime": "2026-12-30T17:21:39.929674Z",
+   "prov:startTime": "2026-12-30T17:21:39.922039Z"
+  },
+  "lin:39e60491-2c72-43a2-832a-afbd2bdb791f": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:40.091745Z",
+   "prov:startTime": "2026-12-30T17:21:40.069359Z"
+  },
+  "lin:3a8e4e12-0fde-4d46-adab-078387985cb9": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:40.765067Z",
+   "prov:startTime": "2026-12-30T17:21:40.752484Z"
+  },
+  "lin:3ea75166-54cc-4018-bcfe-b236a66438ee": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.398269Z",
+   "prov:startTime": "2026-12-30T17:21:40.385540Z"
+  },
+  "lin:3f681586-8f86-4735-897f-5ac02104552b": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": true, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": -0.1}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:40.733013Z",
+   "prov:startTime": "2026-12-30T17:21:40.693319Z"
+  },
+  "lin:4c3730c1-c848-4689-9c9b-c7980a8768a1": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:39.921946Z",
+   "prov:startTime": "2026-12-30T17:21:39.901941Z"
+  },
+  "lin:50a9c6e7-c054-48a2-b068-0b77e11ef301": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"threshold\": 0.5}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "vegmask",
+   "prov:endTime": "2026-12-30T17:21:40.380668Z",
+   "prov:startTime": "2026-12-30T17:21:40.375433Z"
+  },
+  "lin:50f77ccb-2c25-42b2-8116-cbafae33c1ec": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:40.564623Z",
+   "prov:startTime": "2026-12-30T17:21:40.543287Z"
+  },
+  "lin:5972e4d4-8640-4d8b-a5fd-042b1732713d": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.241961Z",
+   "prov:startTime": "2026-12-30T17:21:40.215618Z"
+  },
+  "lin:5e86454f-ed64-4c3a-a7aa-6e3d220404f3": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/33UUP/SCL",
+   "prov:endTime": "2026-12-30T17:21:40.197155Z",
+   "prov:startTime": "2026-12-30T17:21:40.186932Z"
+  },
+  "lin:6ae64418-7619-4418-b05a-7574ab3c5ab0": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.186857Z",
+   "prov:startTime": "2026-12-30T17:21:40.174102Z"
+  },
+  "lin:6d76bf3e-e212-4c10-bb92-db696a64446a": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"threshold\": 0.5}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "vegmask",
+   "prov:endTime": "2026-12-30T17:21:40.540816Z",
+   "prov:startTime": "2026-12-30T17:21:40.535254Z"
+  },
+  "lin:7046634e-f2e7-413c-8f9b-75da09ee0c1d": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.498069Z",
+   "prov:startTime": "2026-12-30T17:21:40.487857Z"
+  },
+  "lin:77cb655f-f1b0-49b5-91dd-f7c3f6c644de": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "stats",
+   "prov:endTime": "2026-12-30T17:21:40.543133Z",
+   "prov:startTime": "2026-12-30T17:21:40.540916Z"
+  },
+  "lin:877904fc-f3df-4c34-8bbc-d7d218f8cdfa": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": false, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": 0.0}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:39.971222Z",
+   "prov:startTime": "2026-12-30T17:21:39.948825Z"
+  },
+  "lin:90ba19a6-681d-4d00-8766-522523b74ba1": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "stats",
+   "prov:endTime": "2026-12-30T17:21:40.385192Z",
+   "prov:startTime": "2026-12-30T17:21:40.380775Z"
+  },
+  "lin:94b75e92-e0af-4bbd-8b80-061c8a9d2a6f": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:40.680691Z",
+   "prov:startTime": "2026-12-30T17:21:40.659886Z"
+  },
+  "lin:958413ef-4acd-4826-8200-c2c1e155ee06": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"rule\": \"mean of valid\"}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mosaic/B08",
+   "prov:endTime": "2026-12-30T17:21:40.522389Z",
+   "prov:startTime": "2026-12-30T17:21:40.510451Z"
+  },
+  "lin:a06ba72f-8061-4422-b884-9ba7f555f2d7": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:39.898586Z",
+   "prov:startTime": "2026-12-30T17:21:39.864534Z"
+  },
+  "lin:a49469fa-5d89-4666-8bfa-f08bec122a56": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"invalid_classes\": [0, 1, 3, 8, 9, 10]}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mask/33UUP",
+   "prov:endTime": "2026-12-30T17:21:40.205592Z",
+   "prov:startTime": "2026-12-30T17:21:40.197400Z"
+  },
+  "lin:a6613ecd-bcb0-49ed-bce9-61b0f3e56e91": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.288616Z",
+   "prov:startTime": "2026-12-30T17:21:40.278548Z"
+  },
+  "lin:a7f535db-9d0c-4411-992a-e23079729e16": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:40.069269Z",
+   "prov:startTime": "2026-12-30T17:21:39.971306Z"
+  },
+  "lin:a9859b03-e27b-4c2b-b9cf-ce4782d3c045": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:40.158490Z",
+   "prov:startTime": "2026-12-30T17:21:40.148606Z"
+  },
+  "lin:a9a25ab3-c804-437e-80ef-fa1444ead0e7": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"invalid_classes\": [0, 1, 3, 8, 9, 10]}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mask/32UQU",
+   "prov:endTime": "2026-12-30T17:21:40.628673Z",
+   "prov:startTime": "2026-12-30T17:21:40.591874Z"
+  },
+  "lin:adeba777-3267-493c-81b4-32ee6c3fa4c7": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/32UQU/SCL",
+   "prov:endTime": "2026-12-30T17:21:40.591790Z",
+   "prov:startTime": "2026-12-30T17:21:40.582829Z"
+  },
+  "lin:afbb4c4c-0699-47b9-beed-69b61bff8dbc": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.487775Z",
+   "prov:startTime": "2026-12-30T17:21:40.475009Z"
+  },
+  "lin:b13ba53a-fa27-4cb8-a53f-605c1e647931": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": true, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": -0.1}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:40.659707Z",
+   "prov:startTime": "2026-12-30T17:21:40.628761Z"
+  },
+  "lin:b15aaf36-e972-4e9d-8470-27226d0d88e4": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.278460Z",
+   "prov:startTime": "2026-12-30T17:21:40.255908Z"
+  },
+  "lin:c0dde69c-d5be-4d25-9ece-c65de2bba9e4": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": false, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": 0.0}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.255826Z",
+   "prov:startTime": "2026-12-30T17:21:40.249086Z"
+  },
+  "lin:c0f09a14-f7fc-423e-b3a3-c1ef3a040433": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.174023Z",
+   "prov:startTime": "2026-12-30T17:21:40.158573Z"
+  },
+  "lin:c92871e2-9c96-46ac-87d2-21cda618da5a": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"rule\": \"mean of valid\"}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mosaic/B04",
+   "prov:endTime": "2026-12-30T17:21:40.510359Z",
+   "prov:startTime": "2026-12-30T17:21:40.498152Z"
+  },
+  "lin:d3a475a2-9fc2-4a3f-af27-d625924f6de8": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"invalid_classes\": [0, 1, 3, 8, 9, 10]}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mask/32UQU",
+   "prov:endTime": "2026-12-30T17:21:39.948748Z",
+   "prov:startTime": "2026-12-30T17:21:39.929752Z"
+  },
+  "lin:d8673f44-84b9-45b0-bdea-be3adf5ab06c": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/32UQU/B04",
+   "prov:endTime": "2026-12-30T17:21:40.693120Z",
+   "prov:startTime": "2026-12-30T17:21:40.680912Z"
+  },
+  "lin:daccecd4-e550-4f77-80f1-0355eb00b922": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:40.148497Z",
+   "prov:startTime": "2026-12-30T17:21:40.129863Z"
+  },
+  "lin:dae55b5a-21f4-4f06-a460-b966c6137673": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"rule\": \"mean of valid\"}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mosaic/B04",
+   "prov:endTime": "2026-12-30T17:21:40.775643Z",
+   "prov:startTime": "2026-12-30T17:21:40.765352Z"
+  },
+  "lin:dcb75783-4d37-4516-b71e-30fbdbf04e80": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ingest/33UUP/B08",
+   "prov:endTime": "2026-12-30T17:21:40.414040Z",
+   "prov:startTime": "2026-12-30T17:21:40.398513Z"
+  },
+  "lin:e229d15a-19ff-4986-a8d0-b5400da04e12": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"dst_crs\": \"EPSG:3035\", \"res\": 10.0, \"resampling\": \"bilinear\"}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "warp/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.461035Z",
+   "prov:startTime": "2026-12-30T17:21:40.444893Z"
+  },
+  "lin:e86145ec-5b74-4f50-b71e-1867d98c90ca": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"rule\": \"mean of valid\"}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "mosaic/B08",
+   "prov:endTime": "2026-12-30T17:21:40.788316Z",
+   "prov:startTime": "2026-12-30T17:21:40.775739Z"
+  },
+  "lin:e9728d1d-8171-43cc-a6e2-301773b9137e": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"threshold\": 0.5}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "vegmask",
+   "prov:endTime": "2026-12-30T17:21:40.824720Z",
+   "prov:startTime": "2026-12-30T17:21:40.799027Z"
+  },
+  "lin:ed459235-daf0-4de0-9a04-b7788073cce5": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ndvi",
+   "prov:endTime": "2026-12-30T17:21:40.798938Z",
+   "prov:startTime": "2026-12-30T17:21:40.788400Z"
+  },
+  "lin:ed9283eb-36bd-44ca-bef0-43f5c1fae125": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"aoi\": [[12.2725, 48.2015], [12.317, 48.201], [12.3185, 48.216], [12.3, 48.2235], [12.274, 48.2215]]}",
+   "lin:run": "R2",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "clip/33UUP/B04",
+   "prov:endTime": "2026-12-30T17:21:40.467830Z",
+   "prov:startTime": "2026-12-30T17:21:40.461129Z"
+  },
+  "lin:f3ea0d75-8a2c-42db-a1d2-82eb59f2a330": {
+   "lin:evidence": "observed",
+   "lin:params": "{\"boa_offset_applied\": false, \"offset\": 0.0, \"scale\": 0.0001, \"stac_offset\": 0.0}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "refl/32UQU/B08",
+   "prov:endTime": "2026-12-30T17:21:40.129773Z",
+   "prov:startTime": "2026-12-30T17:21:40.091832Z"
+  },
+  "lin:f603fb34-a5ea-4ad3-aee2-037f043d13a4": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R3",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "stats",
+   "prov:endTime": "2026-12-30T17:21:40.835989Z",
+   "prov:startTime": "2026-12-30T17:21:40.824980Z"
+  },
+  "lin:fb36854f-6a9e-4d96-9b85-8d127f9cc1c4": {
+   "lin:evidence": "observed",
+   "lin:params": "{}",
+   "lin:run": "R1",
+   "lin:software": "{\"gdal\": \"3.12.2\", \"numpy\": \"2.5.5\", \"python\": \"3.13.13\", \"rasterio\": \"1.5.2\", \"spatial_lineage\": \"0.1.0\", \"step_version\": \"1\"}",
+   "lin:step": "ndvi",
+   "prov:endTime": "2026-12-30T17:21:40.375010Z",
+   "prov:startTime": "2026-12-30T17:21:40.355175Z"
+  }
+ },
+ "agent": {
+  "lin:raster_workflow": {
+   "lin:evidence": "observed",
+   "prov:type": "prov:SoftwareAgent"
+  }
+ },
+ "alternateOf": {
+  "_:alt144": {
+   "lin:evidence": "observed",
+   "prov:alternate1": "lin:ras_52d1a4a0b723d0cd.2",
+   "prov:alternate2": "lin:ras_52d1a4a0b723d0cd"
+  }
+ },
+ "entity": {
+  "lin:file_081ed5c515fbbaf0": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "081ed5c515fbbaf04bd6cbfeecb5377516af95a7c4cedcce5609028513fc703c",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/UP/2021/7/S2A_33UUP_20210722_1_L2A/SCL.tif",
+   "lin:item": "S2A_33UUP_20210722_1_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_33UUP_20210722_1_L2A_SCL.tif",
+   "lin:sha256": "081ed5c515fbbaf04bd6cbfeecb5377516af95a7c4cedcce5609028513fc703c"
+  },
+  "lin:file_189fe0d4f8a60595": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "189fe0d4f8a6059511bd419d344a9ead563877499c7208f767fbc312354571f9",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2021/7/S2A_32UQU_20210722_0_L2A/B08.tif",
+   "lin:item": "S2A_32UQU_20210722_0_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_32UQU_20210722_0_L2A_B08.tif",
+   "lin:sha256": "189fe0d4f8a6059511bd419d344a9ead563877499c7208f767fbc312354571f9"
+  },
+  "lin:file_236867988f502c1b": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "236867988f502c1b0ff8769b50881ff583d98cd472a7beab994f2670857c671d",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/UP/2021/7/S2A_33UUP_20210722_0_L2A/SCL.tif",
+   "lin:item": "S2A_33UUP_20210722_0_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_33UUP_20210722_0_L2A_SCL.tif",
+   "lin:sha256": "236867988f502c1b0ff8769b50881ff583d98cd472a7beab994f2670857c671d"
+  },
+  "lin:file_5de8383d16936bf2": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "5de8383d16936bf2b3c84ff7e6e2dc73bc13573f349439e2784d2667e45d8963",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2021/7/S2A_32UQU_20210722_1_L2A/SCL.tif",
+   "lin:item": "S2A_32UQU_20210722_1_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_32UQU_20210722_1_L2A_SCL.tif",
+   "lin:sha256": "5de8383d16936bf2b3c84ff7e6e2dc73bc13573f349439e2784d2667e45d8963"
+  },
+  "lin:file_7115c0a890f4351c": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "7115c0a890f4351cb52f347289a2f5718b39ce65c422de0388695df1a44b469d",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2021/7/S2A_32UQU_20210722_0_L2A/SCL.tif",
+   "lin:item": "S2A_32UQU_20210722_0_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_32UQU_20210722_0_L2A_SCL.tif",
+   "lin:sha256": "7115c0a890f4351cb52f347289a2f5718b39ce65c422de0388695df1a44b469d"
+  },
+  "lin:file_8b218b63290d4977": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "8b218b63290d4977e9ebebe29fa39dedd9d6c1b2d69eb1b619dd0c838230d8ae",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2021/7/S2A_32UQU_20210722_1_L2A/B04.tif",
+   "lin:item": "S2A_32UQU_20210722_1_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_32UQU_20210722_1_L2A_B04.tif",
+   "lin:sha256": "8b218b63290d4977e9ebebe29fa39dedd9d6c1b2d69eb1b619dd0c838230d8ae"
+  },
+  "lin:file_8e3556213accc9f6": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "8e3556213accc9f60ed4b96b31f58f03af4e83f088f6196f0564740b5baf18ac",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2021/7/S2A_32UQU_20210722_1_L2A/B08.tif",
+   "lin:item": "S2A_32UQU_20210722_1_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_32UQU_20210722_1_L2A_B08.tif",
+   "lin:sha256": "8e3556213accc9f60ed4b96b31f58f03af4e83f088f6196f0564740b5baf18ac"
+  },
+  "lin:file_c1247f584b24d49f": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "c1247f584b24d49f0dc532c3aaefed130989ffd00598afe8fa0fc79c9c64db09",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/UP/2021/7/S2A_33UUP_20210722_1_L2A/B08.tif",
+   "lin:item": "S2A_33UUP_20210722_1_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_33UUP_20210722_1_L2A_B08.tif",
+   "lin:sha256": "c1247f584b24d49f0dc532c3aaefed130989ffd00598afe8fa0fc79c9c64db09"
+  },
+  "lin:file_c4c7ffa82aee2bc1": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "c4c7ffa82aee2bc120e0c45dda8103a3eb7f6fbd14aeaf31acbcd6f4eba0d94a",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/UP/2021/7/S2A_33UUP_20210722_1_L2A/B04.tif",
+   "lin:item": "S2A_33UUP_20210722_1_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_33UUP_20210722_1_L2A_B04.tif",
+   "lin:sha256": "c4c7ffa82aee2bc120e0c45dda8103a3eb7f6fbd14aeaf31acbcd6f4eba0d94a"
+  },
+  "lin:file_ce87b9555d84425e": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "ce87b9555d84425ec5f9a3bd31b01de36b8591e3a7e10fe7493f1ecc1973a25a",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/QU/2021/7/S2A_32UQU_20210722_0_L2A/B04.tif",
+   "lin:item": "S2A_32UQU_20210722_0_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_32UQU_20210722_0_L2A_B04.tif",
+   "lin:sha256": "ce87b9555d84425ec5f9a3bd31b01de36b8591e3a7e10fe7493f1ecc1973a25a"
+  },
+  "lin:file_d2413485b53c3417": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "d2413485b53c3417b94a0a94ed0867e90f0258c5431ce3c03761c84d4c7823ab",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/UP/2021/7/S2A_33UUP_20210722_0_L2A/B04.tif",
+   "lin:item": "S2A_33UUP_20210722_0_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_33UUP_20210722_0_L2A_B04.tif",
+   "lin:sha256": "d2413485b53c3417b94a0a94ed0867e90f0258c5431ce3c03761c84d4c7823ab"
+  },
+  "lin:file_ea49ff1d4fe67527": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "ea49ff1d4fe67527387586ceafef3cb64e4eae8037ccb4ebcaa5c07ce4ad343d",
+   "lin:href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/33/U/UP/2021/7/S2A_33UUP_20210722_0_L2A/B08.tif",
+   "lin:item": "S2A_33UUP_20210722_0_L2A",
+   "lin:kind": "file",
+   "lin:name": "S2A_33UUP_20210722_0_L2A_B08.tif",
+   "lin:sha256": "ea49ff1d4fe67527387586ceafef3cb64e4eae8037ccb4ebcaa5c07ce4ad343d"
+  },
+  "lin:item_S2A_32UQU_20210722_0_L2A": {
+   "lin:baseline": "03.01",
+   "lin:datastrip": "S2A_OPER_MSI_L2A_DS_VGS4_20210722T120214_S20210722T101419_N03.01",
+   "lin:evidence": "metadata",
+   "lin:generation_time": "2021-07-22T12:02:14.000000Z",
+   "lin:kind": "item",
+   "lin:sha256": "442fa4a21dde268c3f2340c4d910e0672d4c94699939e1ad1790fd8300799d23",
+   "lin:stac_id": "S2A_32UQU_20210722_0_L2A"
+  },
+  "lin:item_S2A_32UQU_20210722_1_L2A": {
+   "lin:baseline": "05.00",
+   "lin:datastrip": "S2A_OPER_MSI_L2A_DS_S2RP_20230123T074238_S20210722T101419_N05.00",
+   "lin:evidence": "metadata",
+   "lin:generation_time": "2023-01-23T07:42:38.000000Z",
+   "lin:kind": "item",
+   "lin:sha256": "bd5658815f108a4e2f23eb5907e69b5f874776c8cbdc22f09a9579839acfc7fe",
+   "lin:stac_id": "S2A_32UQU_20210722_1_L2A"
+  },
+  "lin:item_S2A_33UUP_20210722_0_L2A": {
+   "lin:baseline": "03.01",
+   "lin:datastrip": "S2A_OPER_MSI_L2A_DS_VGS4_20210722T120214_S20210722T101419_N03.01",
+   "lin:evidence": "metadata",
+   "lin:generation_time": "2021-07-22T12:02:14.000000Z",
+   "lin:kind": "item",
+   "lin:sha256": "bcfe51193f64ba1fddb26a82138fddab523b88540ebb03ed79f45d1b3a3722db",
+   "lin:stac_id": "S2A_33UUP_20210722_0_L2A"
+  },
+  "lin:item_S2A_33UUP_20210722_1_L2A": {
+   "lin:baseline": "05.00",
+   "lin:datastrip": "S2A_OPER_MSI_L2A_DS_S2RP_20230123T074238_S20210722T101419_N05.00",
+   "lin:evidence": "metadata",
+   "lin:generation_time": "2023-01-23T07:42:38.000000Z",
+   "lin:kind": "item",
+   "lin:sha256": "1178bf50e740343de88e31d58af64cf7c4eca6c16ca558351ca620ed8b9677d2",
+   "lin:stac_id": "S2A_33UUP_20210722_1_L2A"
+  },
+  "lin:json_960ab284bc18c987": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "960ab284bc18c9877cfb92cfab867d653d618eb69a1116cd491c9d5878edc49c",
+   "lin:kind": "json",
+   "lin:product": "stats",
+   "lin:sha256": "960ab284bc18c9877cfb92cfab867d653d618eb69a1116cd491c9d5878edc49c"
+  },
+  "lin:json_a4bbb216ece6d75c": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "a4bbb216ece6d75c6a7cd312e7de49f8e0644d3b4fdb81c27e5f2ab1094bfc80",
+   "lin:kind": "json",
+   "lin:product": "stats",
+   "lin:sha256": "a4bbb216ece6d75c6a7cd312e7de49f8e0644d3b4fdb81c27e5f2ab1094bfc80"
+  },
+  "lin:json_c525aaa97e4c2266": {
+   "lin:evidence": "observed",
+   "lin:file_sha256": "c525aaa97e4c2266b9a9fcc805d68b03ea1aa51597bb2c6c2758c947c9812418",
+   "lin:kind": "json",
+   "lin:product": "stats",
+   "lin:sha256": "c525aaa97e4c2266b9a9fcc805d68b03ea1aa51597bb2c6c2758c947c9812418"
+  },
+  "lin:product_clip_32UQU_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_clip_32UQU_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_clip_33UUP_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_clip_33UUP_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_in_32UQU_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_in_32UQU_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_in_32UQU_SCL": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_in_33UUP_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_in_33UUP_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_in_33UUP_SCL": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_mask_32UQU": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_mask_33UUP": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_mosaic_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_mosaic_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_ndvi": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_refl_32UQU_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_refl_32UQU_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_refl_33UUP_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_refl_33UUP_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_stats": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_vegmask": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_warp_32UQU_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_warp_32UQU_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_warp_33UUP_B04": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:product_warp_33UUP_B08": {
+   "lin:evidence": "observed",
+   "lin:kind": "product"
+  },
+  "lin:ras_00a4d87286960e1b": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "759f716f2049967d0295b4b407b25e901f5c88ae44af40c9e181ef0263154031",
+   "lin:kind": "raster",
+   "lin:product": "refl/32UQU/B08",
+   "lin:sha256": "00a4d87286960e1b6df47b7c60c9bc317a870d77f9df18cd1af9426724c137d2",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_0115dfc121bc6a29": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "3b228544e12738eee22fec3811e78d1fcf0142e150d2936036d64fa242f12c91",
+   "lin:kind": "raster",
+   "lin:product": "mask/32UQU",
+   "lin:sha256": "0115dfc121bc6a299ef4bf4926727b9029205412638b33aa7ff175042b36101d",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_01b1f0a508113977": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "9e2b3274778f259a6fc0c7d9e8b09968fb771eaabf72fcb49f37f4b7ba5f7d5f",
+   "lin:kind": "raster",
+   "lin:product": "refl/33UUP/B08",
+   "lin:sha256": "01b1f0a508113977f8c81dce8e13673aaa2efb25548f849b8544e5ce5463d75b",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_060786f3ec7a76ba": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "67ffac4a584f699c5222cd17418d3683c22abb303722398e029019ea0ea68f78",
+   "lin:kind": "raster",
+   "lin:product": "warp/32UQU/B08",
+   "lin:sha256": "060786f3ec7a76ba0f2a6f914793b72f1b74ff4b049f675fa5e2f2a63f2c78f3",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_08ce8fbf851b2d41": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "f451c1da514262e9947278b0c70debfdba14a0572321124044e027ce1584c0c0",
+   "lin:kind": "raster",
+   "lin:product": "clip/33UUP/B08",
+   "lin:sha256": "08ce8fbf851b2d4199268d356526aac607c7e6eb62ebee0354c0e18ccd05e243",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_161c205f4cee7545": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "5cc9e9c2701b0a7a606a342b5ab07ae032badbc3caec0340e4b8fbe79aaf8a6f",
+   "lin:kind": "raster",
+   "lin:product": "mask/32UQU",
+   "lin:sha256": "161c205f4cee75458d9fba6274bfa5a3d3349de8c05640b6bb8e3403069e0ffa",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_170e1006f1f4ec84": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "01ce8ed61249cc583cd89adbe2fe5de6a7ed1a0ba403905b18a2d046072dd4a8",
+   "lin:kind": "raster",
+   "lin:product": "in/33UUP/SCL",
+   "lin:sha256": "170e1006f1f4ec84ede398e1c2d31bbbe61f3aa8969ffe4f1ade71a4bd74b539",
+   "lin:shape": "[166, 59]"
+  },
+  "lin:ras_183694cd8ce6dd4f": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "c7f4f7dbdfde0eee87616499565066886c2d2b290809adb3eab10fb7884dcd8d",
+   "lin:kind": "raster",
+   "lin:product": "vegmask",
+   "lin:sha256": "183694cd8ce6dd4ff16d9a573b05ca1eb7e9d781ec3aa22752317c919b7e41f4",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_18c6d5618ce44e88": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "30f0b2997641f3eaabb914d7c6da0930902d0fe0c9ddce279b46029cf747f3e7",
+   "lin:kind": "raster",
+   "lin:product": "clip/32UQU/B04",
+   "lin:sha256": "18c6d5618ce44e8860e2a84a0c559f597f5612e724a4b6f256c3e18c1512ab24",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_1ec9641f55c6f1f8": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "45a5866ab0251c5057219b73f9ed90389a7fb5b92ef73f629278b4f494437eb6",
+   "lin:kind": "raster",
+   "lin:product": "in/33UUP/B08",
+   "lin:sha256": "1ec9641f55c6f1f8da527e6c3c4d04fc018e4d78de823d5ef73a562751421406",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_26b7a4be29cdebaf": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "9ed152abdc8c413cd9c58981858d7d88cc7402e7e953c61bd8fd82941d948bba",
+   "lin:kind": "raster",
+   "lin:product": "vegmask",
+   "lin:sha256": "26b7a4be29cdebaf772bb7cfb4ed9cdd8350717e2f08af8cdac1a937a3ad2005",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_2b5af5e2258d7636": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "4049b9f2592f9ebc32f49b3ce1730e439b0117a7d17ba3e51baf15715ad37070",
+   "lin:kind": "raster",
+   "lin:product": "in/32UQU/SCL",
+   "lin:sha256": "2b5af5e2258d76364621589fb896471faf1cf6d0bd8a7b4f438cc0331323ad37",
+   "lin:shape": "[167, 213]"
+  },
+  "lin:ras_2fc20c145d40386a": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "62a6b0a9146c1e737e17adf35105d56a36d2a339502cdb3b22635de3f6cb0e9c",
+   "lin:kind": "raster",
+   "lin:product": "clip/33UUP/B08",
+   "lin:sha256": "2fc20c145d40386a20e79ab6fc9ddb85a52ad901ce404ebfa7b302c8ffeceb76",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_371918aa9c38daf5": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "38829c7a089b87041ca48f01a577c0cca05c07eedf88ee80cb0dbc34d722ebc9",
+   "lin:kind": "raster",
+   "lin:product": "clip/32UQU/B08",
+   "lin:sha256": "371918aa9c38daf559f2487f52bc737300954cb76f659659e662673d7874e7e3",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_3bfa194aa6b7b4cd": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "c82c812314e80b1360c01056a35dafbb6009315d74bd40979bb5ab3e894b9d7f",
+   "lin:kind": "raster",
+   "lin:product": "warp/33UUP/B08",
+   "lin:sha256": "3bfa194aa6b7b4cd29340602e782c0a0f0eb51e48ff7c9701b23c80169d788e8",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_3dae71e51dbc42d5": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "0a732701ac105e701b50af04718c9f0f7a4498d02110883035ad8be2216a3aab",
+   "lin:kind": "raster",
+   "lin:product": "in/32UQU/B08",
+   "lin:sha256": "3dae71e51dbc42d531c8ec674594ac29cf6c7422650cc1db3a27183dcfffd8de",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_40994df7dede906b": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "ad31258f0ae8766576cb3a2fbbe606eb5ab9a25b401770d1626b8c219719bdb6",
+   "lin:kind": "raster",
+   "lin:product": "clip/33UUP/B04",
+   "lin:sha256": "40994df7dede906b0a120b553de34733e50493b00a03b0852208c2f64b10d944",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_455325a5f7ea00ad": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "2556e8a29d8962ffbcb04403076bd368e5e68dcdbb92ec7de8c77206d785519a",
+   "lin:kind": "raster",
+   "lin:product": "refl/33UUP/B08",
+   "lin:sha256": "455325a5f7ea00ad053f404930d5e2abb5bea48202f907bbfccd1a5f58cf1d39",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_4c7d360a16143236": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "d7cfd0d0d67926d0a0da0af275760aa0f0d43529af2fd427e9093c884cea165d",
+   "lin:kind": "raster",
+   "lin:product": "ndvi",
+   "lin:sha256": "4c7d360a161432367ffe20276d7190e0687cef2ee7334856e416a952dd4ae397",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_50fc2f2490d4cace": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "45cbb180a8eb457470cdbf00ab6f46170224fe635e60ed05f7ef12d493bcdf11",
+   "lin:kind": "raster",
+   "lin:product": "clip/33UUP/B04",
+   "lin:sha256": "50fc2f2490d4cace5dbf2340a5bb742024b0554a040ab46810afc381b46fd849",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_52d1a4a0b723d0cd": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "5fdf8badcd25ad006b311da910ad8b7f960665b652d74f21ca99c3cd31a83e17",
+   "lin:kind": "raster",
+   "lin:product": "mask/33UUP",
+   "lin:sha256": "52d1a4a0b723d0cd65f9b993d082eb673fec869657ed7963493bf4dc4bf9c67e",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_52d1a4a0b723d0cd.2": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "5fdf8badcd25ad006b311da910ad8b7f960665b652d74f21ca99c3cd31a83e17",
+   "lin:kind": "raster",
+   "lin:product": "mask/33UUP",
+   "lin:sha256": "52d1a4a0b723d0cd65f9b993d082eb673fec869657ed7963493bf4dc4bf9c67e",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_56f9c6e30b87553c": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "45dd27fd16b698686a4f1a0ec17423de51e6500895798105720d0321e8d0d95b",
+   "lin:kind": "raster",
+   "lin:product": "in/33UUP/B04",
+   "lin:sha256": "56f9c6e30b87553c3b23d1a370194fbe9818eb66710e79b9a66184a53b7d857a",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_64749d67c9db92b9": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "484af2eebfbd24b4c71cbadb63ad95fa3b805f619a9575f4da84a50626155071",
+   "lin:kind": "raster",
+   "lin:product": "mosaic/B08",
+   "lin:sha256": "64749d67c9db92b93ffb35fc815d1325b7de71abce47f56beaeeb81185e3d2cc",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_64978a38b532dc2b": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "7106f9a1faf89f98946d3343a2b3b472e249083072fbca9876b8f5891cebb13c",
+   "lin:kind": "raster",
+   "lin:product": "in/32UQU/SCL",
+   "lin:sha256": "64978a38b532dc2b1cee791583b436ec6360676979b3a013d43632cfd27eb2cd",
+   "lin:shape": "[167, 213]"
+  },
+  "lin:ras_66a9099920ac2634": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "3180c1cbf9403e122a1daaba6b621c2c3d06c04c67e9871113f0e801f3d5215e",
+   "lin:kind": "raster",
+   "lin:product": "mosaic/B08",
+   "lin:sha256": "66a9099920ac2634d3ba29012ed933cba16ae7b8585a253ed4955f65f315bfab",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_673b55216027b131": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "95d176fa6f1621bfc3a9cc7c5d185e95a658325ddbfa41037d8b1764e5c1d9e6",
+   "lin:kind": "raster",
+   "lin:product": "in/33UUP/B08",
+   "lin:sha256": "673b55216027b1312dcef60bf9850bbbff26914de6ec7d350ee1a5e665dae566",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_6759c56b11d4d829": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "efeb51be052c3b5762bf2f0ecee156a8d23ddea4d358a5d73a34af43700113a7",
+   "lin:kind": "raster",
+   "lin:product": "in/32UQU/B04",
+   "lin:sha256": "6759c56b11d4d829d2d8bb752bf4e40675f706801dbd453ff35589576c79babf",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_6a5a9b416f6e0d48": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "6d01d97a5ffa18871bce319e52c014bdeed63bba459a850b97dbed41a0f56b8c",
+   "lin:kind": "raster",
+   "lin:product": "mosaic/B04",
+   "lin:sha256": "6a5a9b416f6e0d483f47a45a3ac274dedd1ff4f32ee5661f4738b4c45e194e9c",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_6ec6d774fe1211ff": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "0449978fc4ca6d5059f2e9af33f2c807e1ccac646e14a11b1deeacf44f66512f",
+   "lin:kind": "raster",
+   "lin:product": "mosaic/B04",
+   "lin:sha256": "6ec6d774fe1211ff48cd4b00aaf491adfe921cfc9d2e55a99188a3512eefb69e",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_7ce02d7cad8e7557": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "3a3e87885b226734cfe0073b5278a9a8389b301bf965da4d984889aaf4da06ce",
+   "lin:kind": "raster",
+   "lin:product": "ndvi",
+   "lin:sha256": "7ce02d7cad8e75570f7a3fa7c131781ae2e32dd40b2eb5800eefd6b3802c1977",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_880413a3605ea226": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "d198081ff98128796d9b2197081d3893dc72b6940acf2e2b27ede20d433fc953",
+   "lin:kind": "raster",
+   "lin:product": "vegmask",
+   "lin:sha256": "880413a3605ea22684bc423e3a375fde0cec8cdcbfa62820374cd04d3fb8e676",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_8a4c27e85ee2c5ab": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "913a9c1454b6dd13fa791d77b1f7b4d3141e92cb72261980d810131d9cb360aa",
+   "lin:kind": "raster",
+   "lin:product": "warp/33UUP/B04",
+   "lin:sha256": "8a4c27e85ee2c5abcd1beea3261d5b9bbdffda6a2dc2b5d66384c2d513cacfac",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_9438645646037c29": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "3012ec6be3a216819dc97d27dba24ca3524fda2fd8cdf70bbeaf3dbb7372b1f6",
+   "lin:kind": "raster",
+   "lin:product": "in/33UUP/B04",
+   "lin:sha256": "9438645646037c2932323800d385d492ddaf4dc438a076089a4069b49b49c243",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_955daa034640c2ac": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "28f7a64f2b722eb2033983750eea99cf02c1dc288c5b92667d46817ab3e129c7",
+   "lin:kind": "raster",
+   "lin:product": "refl/33UUP/B04",
+   "lin:sha256": "955daa034640c2ac563da52a409dccd898391a6710ae403890c89cf7020efaa8",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_9cced0a708f3cd1b": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "f71ed665212c8cc34adec694305b6b36c78c17b1c63edce61f3622b0e6990a07",
+   "lin:kind": "raster",
+   "lin:product": "refl/33UUP/B04",
+   "lin:sha256": "9cced0a708f3cd1be4f00dba73ce6c120c63dcd2ed6dfb35572fb7b2b09149e6",
+   "lin:shape": "[332, 117]"
+  },
+  "lin:ras_a44bc39dbd5d6cee": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "01a2eba313e76411e064086a6f6b901e89d353d7e172f6ba1ea4306e30350776",
+   "lin:kind": "raster",
+   "lin:product": "in/32UQU/B08",
+   "lin:sha256": "a44bc39dbd5d6ceef9285f3c8238f0c37fa783e86b298c325ed535770e6daa60",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_ad8773dc7a5ac57b": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "4a55216b75d0ee9733f1212c6807aefe2d31b6b14e09fec8594bc6fd3431a7dc",
+   "lin:kind": "raster",
+   "lin:product": "refl/32UQU/B04",
+   "lin:sha256": "ad8773dc7a5ac57b7f5f7293ddf55795c04e5445f1d4edbd113b93887ce5ca7c",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_afa76b401e2a33ef": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "9335732ad69012a1cf8a264a04200a5039983386a6b9ded3f36016cac3245e3d",
+   "lin:kind": "raster",
+   "lin:product": "ndvi",
+   "lin:sha256": "afa76b401e2a33ef8a2107d4e7df072fbd6b05f0ea8de026360b830f292c4705",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_bb3b9297ef20116e": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "ab22f2a488ddba5a71ea422b480ddca88d7f4ccaf52b49d9c7d18a8e74a118c7",
+   "lin:kind": "raster",
+   "lin:product": "warp/33UUP/B04",
+   "lin:sha256": "bb3b9297ef20116e38017a43babf537dcb945456da6957911bf3cf14d0a30567",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_c3b7937f51363162": {
+   "lin:crs": "EPSG:32633",
+   "lin:dtype": "uint8",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "c47e9dd6ec4692a9cf0ea80a2639db5906f9e2bfe95c1318272cd5e0922b34d6",
+   "lin:kind": "raster",
+   "lin:product": "in/33UUP/SCL",
+   "lin:sha256": "c3b7937f51363162e781f2ada922dc43c9175081574d0752355e06da49d18c36",
+   "lin:shape": "[166, 59]"
+  },
+  "lin:ras_c5e868f18d1cdd23": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "765832dd8a2b73a13c7c6764e99fbc1fae8cc156d9b11686d875b26445cbdfa4",
+   "lin:kind": "raster",
+   "lin:product": "refl/32UQU/B04",
+   "lin:sha256": "c5e868f18d1cdd23ebc810bb1e05976ba5dfa6fcc55bd74de202be087ada307d",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_c7c4c2c9d8744bf4": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "22a1baf5b8e43b73a25b500a14103ff3111deeb952517be06ded6b9c5e7c8da7",
+   "lin:kind": "raster",
+   "lin:product": "warp/33UUP/B08",
+   "lin:sha256": "c7c4c2c9d8744bf4eb90e2a662f3056f25dd0a36f058da1c9422e824d827a8e1",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_c8f381a85024a37b": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "7b9bce7f9a7b8e859825aa169133482a9bf5300edfc8a14f489b6374e14dc0ad",
+   "lin:kind": "raster",
+   "lin:product": "warp/32UQU/B04",
+   "lin:sha256": "c8f381a85024a37bdae3be064948f8661b7b437654974e5462eddb91dd423433",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_ca7a896f6f61581b": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "uint16",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "ececd25896c4c66d45cc4b21fbd4dfec7a005dac7d5bd1906fff981aa1a2ce02",
+   "lin:kind": "raster",
+   "lin:product": "in/32UQU/B04",
+   "lin:sha256": "ca7a896f6f61581b0abf7e42575de9f713a6d17ae8f2eff94bdef1571bff8559",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_d87ef513981e3227": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "3e198cd822448abb5059cc0ff54e2cc357c13c6cd57590d89e68d20a088bf84b",
+   "lin:kind": "raster",
+   "lin:product": "clip/32UQU/B04",
+   "lin:sha256": "d87ef513981e322788b2457d9c938a15ef82a18da09cd33c9c824d701d1b1a88",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_e0943dd02133ee14": {
+   "lin:crs": "EPSG:32632",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "7a38cd9e132a6bb7e0edc4cbdaed25f7d7a13309eec79fb6020efdfcf32016a1",
+   "lin:kind": "raster",
+   "lin:product": "refl/32UQU/B08",
+   "lin:sha256": "e0943dd02133ee14c66dc2c1c981956f02831939b903970c4695fd9181fab7a1",
+   "lin:shape": "[334, 424]"
+  },
+  "lin:ras_e2a062a53d978ec0": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "7fbc915cbc5c7bee0711edae9c6e1eea42c9ee4d34cea54e2d0a731337b106fc",
+   "lin:kind": "raster",
+   "lin:product": "warp/32UQU/B08",
+   "lin:sha256": "e2a062a53d978ec095e4f98a9a30166072a76a2e9e27d8158aa2230eca59a8bf",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_e70dff7c7bc0aa78": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "4f06a4bb2563aa980e590e435fa902fab6a3430473664ca9452ac0ef7f1d4080",
+   "lin:kind": "raster",
+   "lin:product": "mosaic/B04",
+   "lin:sha256": "e70dff7c7bc0aa78a977f74af697f744e621d9240133bc3b44310353216983df",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_ea2ce9b8cb202c90": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "9d74f9806289ed10666d19153a3395d709a8eeba2990ec183155aedd3a5df608",
+   "lin:kind": "raster",
+   "lin:product": "clip/32UQU/B08",
+   "lin:sha256": "ea2ce9b8cb202c90e3a80205f7cae5dd170ad20b413c0ebd2e233a32815b0427",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_f62aee3b61491777": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "f12307f4cc37c1aaed6a7103f05b7c193f22ea560e9b12d1c7cbf201e2628c57",
+   "lin:kind": "raster",
+   "lin:product": "warp/32UQU/B04",
+   "lin:sha256": "f62aee3b614917777d4fe1b63b112c74dd4196814e75e4bb7fe5808ff61871de",
+   "lin:shape": "[253, 340]"
+  },
+  "lin:ras_fe96cd94dc43e9a3": {
+   "lin:crs": "EPSG:3035",
+   "lin:dtype": "float32",
+   "lin:evidence": "observed",
+   "lin:file_sha256": "315e050a922d81b48ce71112562d3ad76b2e410bcb24bd126e50c7303478788b",
+   "lin:kind": "raster",
+   "lin:product": "mosaic/B08",
+   "lin:sha256": "fe96cd94dc43e9a32aafe77827c07c48fabe84b475a5d2d462d3f2c2152b724e",
+   "lin:shape": "[253, 340]"
+  }
+ },
+ "prefix": {
+  "lin": "https://example.org/lineage#"
+ },
+ "specializationOf": {
+  "_:spec103": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mosaic_B04",
+   "prov:specificEntity": "lin:ras_6ec6d774fe1211ff"
+  },
+  "_:spec109": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mosaic_B08",
+   "prov:specificEntity": "lin:ras_64749d67c9db92b9"
+  },
+  "_:spec115": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_ndvi",
+   "prov:specificEntity": "lin:ras_7ce02d7cad8e7557"
+  },
+  "_:spec119": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_vegmask",
+   "prov:specificEntity": "lin:ras_26b7a4be29cdebaf"
+  },
+  "_:spec125": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_stats",
+   "prov:specificEntity": "lin:json_a4bbb216ece6d75c"
+  },
+  "_:spec130": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_33UUP_B04",
+   "prov:specificEntity": "lin:ras_56f9c6e30b87553c"
+  },
+  "_:spec136": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_33UUP_B08",
+   "prov:specificEntity": "lin:ras_673b55216027b131"
+  },
+  "_:spec14": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_32UQU_SCL",
+   "prov:specificEntity": "lin:ras_64978a38b532dc2b"
+  },
+  "_:spec142": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_33UUP_SCL",
+   "prov:specificEntity": "lin:ras_c3b7937f51363162"
+  },
+  "_:spec155": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_33UUP_B04",
+   "prov:specificEntity": "lin:ras_9cced0a708f3cd1b"
+  },
+  "_:spec160": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_33UUP_B04",
+   "prov:specificEntity": "lin:ras_8a4c27e85ee2c5ab"
+  },
+  "_:spec165": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_33UUP_B04",
+   "prov:specificEntity": "lin:ras_40994df7dede906b"
+  },
+  "_:spec172": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_33UUP_B08",
+   "prov:specificEntity": "lin:ras_01b1f0a508113977"
+  },
+  "_:spec177": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_33UUP_B08",
+   "prov:specificEntity": "lin:ras_c7c4c2c9d8744bf4"
+  },
+  "_:spec182": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_33UUP_B08",
+   "prov:specificEntity": "lin:ras_2fc20c145d40386a"
+  },
+  "_:spec189": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mosaic_B04",
+   "prov:specificEntity": "lin:ras_e70dff7c7bc0aa78"
+  },
+  "_:spec196": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mosaic_B08",
+   "prov:specificEntity": "lin:ras_fe96cd94dc43e9a3"
+  },
+  "_:spec20": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mask_32UQU",
+   "prov:specificEntity": "lin:ras_0115dfc121bc6a29"
+  },
+  "_:spec203": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_ndvi",
+   "prov:specificEntity": "lin:ras_4c7d360a16143236"
+  },
+  "_:spec208": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_vegmask",
+   "prov:specificEntity": "lin:ras_183694cd8ce6dd4f"
+  },
+  "_:spec215": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_stats",
+   "prov:specificEntity": "lin:json_c525aaa97e4c2266"
+  },
+  "_:spec221": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_32UQU_B04",
+   "prov:specificEntity": "lin:ras_6759c56b11d4d829"
+  },
+  "_:spec227": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_32UQU_B08",
+   "prov:specificEntity": "lin:ras_3dae71e51dbc42d5"
+  },
+  "_:spec233": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_32UQU_SCL",
+   "prov:specificEntity": "lin:ras_2b5af5e2258d7636"
+  },
+  "_:spec240": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mask_32UQU",
+   "prov:specificEntity": "lin:ras_161c205f4cee7545"
+  },
+  "_:spec247": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_32UQU_B04",
+   "prov:specificEntity": "lin:ras_c5e868f18d1cdd23"
+  },
+  "_:spec252": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_32UQU_B04",
+   "prov:specificEntity": "lin:ras_f62aee3b61491777"
+  },
+  "_:spec257": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_32UQU_B04",
+   "prov:specificEntity": "lin:ras_d87ef513981e3227"
+  },
+  "_:spec26": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_32UQU_B04",
+   "prov:specificEntity": "lin:ras_ad8773dc7a5ac57b"
+  },
+  "_:spec264": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_32UQU_B08",
+   "prov:specificEntity": "lin:ras_00a4d87286960e1b"
+  },
+  "_:spec269": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_32UQU_B08",
+   "prov:specificEntity": "lin:ras_e2a062a53d978ec0"
+  },
+  "_:spec274": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_32UQU_B08",
+   "prov:specificEntity": "lin:ras_371918aa9c38daf5"
+  },
+  "_:spec281": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mosaic_B04",
+   "prov:specificEntity": "lin:ras_6a5a9b416f6e0d48"
+  },
+  "_:spec288": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mosaic_B08",
+   "prov:specificEntity": "lin:ras_66a9099920ac2634"
+  },
+  "_:spec295": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_ndvi",
+   "prov:specificEntity": "lin:ras_afa76b401e2a33ef"
+  },
+  "_:spec30": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_32UQU_B04",
+   "prov:specificEntity": "lin:ras_c8f381a85024a37b"
+  },
+  "_:spec300": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_vegmask",
+   "prov:specificEntity": "lin:ras_880413a3605ea226"
+  },
+  "_:spec307": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_stats",
+   "prov:specificEntity": "lin:json_960ab284bc18c987"
+  },
+  "_:spec34": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_32UQU_B04",
+   "prov:specificEntity": "lin:ras_18c6d5618ce44e88"
+  },
+  "_:spec4": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_32UQU_B04",
+   "prov:specificEntity": "lin:ras_ca7a896f6f61581b"
+  },
+  "_:spec40": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_32UQU_B08",
+   "prov:specificEntity": "lin:ras_e0943dd02133ee14"
+  },
+  "_:spec44": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_32UQU_B08",
+   "prov:specificEntity": "lin:ras_060786f3ec7a76ba"
+  },
+  "_:spec48": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_32UQU_B08",
+   "prov:specificEntity": "lin:ras_ea2ce9b8cb202c90"
+  },
+  "_:spec53": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_33UUP_B04",
+   "prov:specificEntity": "lin:ras_9438645646037c29"
+  },
+  "_:spec58": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_33UUP_B08",
+   "prov:specificEntity": "lin:ras_1ec9641f55c6f1f8"
+  },
+  "_:spec63": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_33UUP_SCL",
+   "prov:specificEntity": "lin:ras_170e1006f1f4ec84"
+  },
+  "_:spec69": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_mask_33UUP",
+   "prov:specificEntity": "lin:ras_52d1a4a0b723d0cd"
+  },
+  "_:spec75": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_33UUP_B04",
+   "prov:specificEntity": "lin:ras_955daa034640c2ac"
+  },
+  "_:spec79": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_33UUP_B04",
+   "prov:specificEntity": "lin:ras_bb3b9297ef20116e"
+  },
+  "_:spec83": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_33UUP_B04",
+   "prov:specificEntity": "lin:ras_50fc2f2490d4cace"
+  },
+  "_:spec89": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_refl_33UUP_B08",
+   "prov:specificEntity": "lin:ras_455325a5f7ea00ad"
+  },
+  "_:spec9": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_in_32UQU_B08",
+   "prov:specificEntity": "lin:ras_a44bc39dbd5d6cee"
+  },
+  "_:spec93": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_warp_33UUP_B08",
+   "prov:specificEntity": "lin:ras_3bfa194aa6b7b4cd"
+  },
+  "_:spec97": {
+   "lin:evidence": "observed",
+   "prov:generalEntity": "lin:product_clip_33UUP_B08",
+   "prov:specificEntity": "lin:ras_08ce8fbf851b2d41"
+  }
+ },
+ "used": {
+  "lin:u-13907390-2d38-4b00-ae82-af93d0794cb9-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13907390-2d38-4b00-ae82-af93d0794cb9",
+   "prov:entity": "lin:ras_bb3b9297ef20116e",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.242052Z"
+  },
+  "lin:u-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:entity": "lin:ras_ea2ce9b8cb202c90",
+   "prov:role": "part0",
+   "prov:time": "2026-12-30T17:21:40.306561Z"
+  },
+  "lin:u-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:entity": "lin:ras_08ce8fbf851b2d41",
+   "prov:role": "part1",
+   "prov:time": "2026-12-30T17:21:40.306561Z"
+  },
+  "lin:u-15032305-a233-4aa4-935d-92410713f0a1-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:15032305-a233-4aa4-935d-92410713f0a1",
+   "prov:entity": "lin:file_081ed5c515fbbaf0",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.414120Z"
+  },
+  "lin:u-2011a1be-8398-4143-92e2-8ed430468188-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:entity": "lin:ras_e70dff7c7bc0aa78",
+   "prov:role": "red",
+   "prov:time": "2026-12-30T17:21:40.522584Z"
+  },
+  "lin:u-2011a1be-8398-4143-92e2-8ed430468188-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:entity": "lin:ras_fe96cd94dc43e9a3",
+   "prov:role": "nir",
+   "prov:time": "2026-12-30T17:21:40.522584Z"
+  },
+  "lin:u-212ec59e-e36e-48f5-88e8-c112de57b023-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:212ec59e-e36e-48f5-88e8-c112de57b023",
+   "prov:entity": "lin:ras_00a4d87286960e1b",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.733112Z"
+  },
+  "lin:u-22ed5cd2-90bd-4e98-a457-69107f23be83-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:entity": "lin:ras_18c6d5618ce44e88",
+   "prov:role": "part0",
+   "prov:time": "2026-12-30T17:21:40.288699Z"
+  },
+  "lin:u-22ed5cd2-90bd-4e98-a457-69107f23be83-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:entity": "lin:ras_50fc2f2490d4cace",
+   "prov:role": "part1",
+   "prov:time": "2026-12-30T17:21:40.288699Z"
+  },
+  "lin:u-2b2db22e-4a04-43e1-9a16-dcd2a0f72641-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b2db22e-4a04-43e1-9a16-dcd2a0f72641",
+   "prov:entity": "lin:file_8e3556213accc9f6",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.564706Z"
+  },
+  "lin:u-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:entity": "lin:ras_56f9c6e30b87553c",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:40.435570Z"
+  },
+  "lin:u-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:entity": "lin:ras_52d1a4a0b723d0cd.2",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:40.435570Z"
+  },
+  "lin:u-2b8e7760-5409-41a8-9da4-6367af5697b0-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:entity": "lin:ras_c3b7937f51363162",
+   "prov:role": "scl",
+   "prov:time": "2026-12-30T17:21:40.420859Z"
+  },
+  "lin:u-2b8e7760-5409-41a8-9da4-6367af5697b0-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:entity": "lin:ras_56f9c6e30b87553c",
+   "prov:role": "like",
+   "prov:time": "2026-12-30T17:21:40.420859Z"
+  },
+  "lin:u-2e882bfb-5e99-4ae6-a081-ad9236a2709c-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:entity": "lin:ras_673b55216027b131",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:40.467916Z"
+  },
+  "lin:u-2e882bfb-5e99-4ae6-a081-ad9236a2709c-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:entity": "lin:ras_52d1a4a0b723d0cd.2",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:40.467916Z"
+  },
+  "lin:u-30632219-d5e6-4cab-93ea-3d3749c73755-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:entity": "lin:ras_9438645646037c29",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:40.205887Z"
+  },
+  "lin:u-30632219-d5e6-4cab-93ea-3d3749c73755-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:entity": "lin:ras_52d1a4a0b723d0cd",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:40.205887Z"
+  },
+  "lin:u-32a90b58-6f97-4112-903a-71615111d1b3-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:32a90b58-6f97-4112-903a-71615111d1b3",
+   "prov:entity": "lin:file_7115c0a890f4351c",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:39.922039Z"
+  },
+  "lin:u-39e60491-2c72-43a2-832a-afbd2bdb791f-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:39e60491-2c72-43a2-832a-afbd2bdb791f",
+   "prov:entity": "lin:ras_c8f381a85024a37b",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.069359Z"
+  },
+  "lin:u-3a8e4e12-0fde-4d46-adab-078387985cb9-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3a8e4e12-0fde-4d46-adab-078387985cb9",
+   "prov:entity": "lin:ras_e2a062a53d978ec0",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.752484Z"
+  },
+  "lin:u-3ea75166-54cc-4018-bcfe-b236a66438ee-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3ea75166-54cc-4018-bcfe-b236a66438ee",
+   "prov:entity": "lin:file_c4c7ffa82aee2bc1",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.385540Z"
+  },
+  "lin:u-3f681586-8f86-4735-897f-5ac02104552b-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:entity": "lin:ras_3dae71e51dbc42d5",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:40.693319Z"
+  },
+  "lin:u-3f681586-8f86-4735-897f-5ac02104552b-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:entity": "lin:ras_161c205f4cee7545",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:40.693319Z"
+  },
+  "lin:u-4c3730c1-c848-4689-9c9b-c7980a8768a1-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:4c3730c1-c848-4689-9c9b-c7980a8768a1",
+   "prov:entity": "lin:file_189fe0d4f8a60595",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:39.901941Z"
+  },
+  "lin:u-50a9c6e7-c054-48a2-b068-0b77e11ef301-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50a9c6e7-c054-48a2-b068-0b77e11ef301",
+   "prov:entity": "lin:ras_7ce02d7cad8e7557",
+   "prov:role": "ndvi",
+   "prov:time": "2026-12-30T17:21:40.375433Z"
+  },
+  "lin:u-50f77ccb-2c25-42b2-8116-cbafae33c1ec-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50f77ccb-2c25-42b2-8116-cbafae33c1ec",
+   "prov:entity": "lin:file_8b218b63290d4977",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.543287Z"
+  },
+  "lin:u-5972e4d4-8640-4d8b-a5fd-042b1732713d-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5972e4d4-8640-4d8b-a5fd-042b1732713d",
+   "prov:entity": "lin:ras_955daa034640c2ac",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.215618Z"
+  },
+  "lin:u-5e86454f-ed64-4c3a-a7aa-6e3d220404f3-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5e86454f-ed64-4c3a-a7aa-6e3d220404f3",
+   "prov:entity": "lin:file_236867988f502c1b",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.186932Z"
+  },
+  "lin:u-6ae64418-7619-4418-b05a-7574ab3c5ab0-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6ae64418-7619-4418-b05a-7574ab3c5ab0",
+   "prov:entity": "lin:file_ea49ff1d4fe67527",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.174102Z"
+  },
+  "lin:u-6d76bf3e-e212-4c10-bb92-db696a64446a-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6d76bf3e-e212-4c10-bb92-db696a64446a",
+   "prov:entity": "lin:ras_4c7d360a16143236",
+   "prov:role": "ndvi",
+   "prov:time": "2026-12-30T17:21:40.535254Z"
+  },
+  "lin:u-7046634e-f2e7-413c-8f9b-75da09ee0c1d-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:7046634e-f2e7-413c-8f9b-75da09ee0c1d",
+   "prov:entity": "lin:ras_c7c4c2c9d8744bf4",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.487857Z"
+  },
+  "lin:u-77cb655f-f1b0-49b5-91dd-f7c3f6c644de-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:entity": "lin:ras_4c7d360a16143236",
+   "prov:role": "ndvi",
+   "prov:time": "2026-12-30T17:21:40.540916Z"
+  },
+  "lin:u-77cb655f-f1b0-49b5-91dd-f7c3f6c644de-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:entity": "lin:ras_183694cd8ce6dd4f",
+   "prov:role": "veg",
+   "prov:time": "2026-12-30T17:21:40.540916Z"
+  },
+  "lin:u-877904fc-f3df-4c34-8bbc-d7d218f8cdfa-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:entity": "lin:ras_ca7a896f6f61581b",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:39.948825Z"
+  },
+  "lin:u-877904fc-f3df-4c34-8bbc-d7d218f8cdfa-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:entity": "lin:ras_0115dfc121bc6a29",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:39.948825Z"
+  },
+  "lin:u-90ba19a6-681d-4d00-8766-522523b74ba1-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:entity": "lin:ras_7ce02d7cad8e7557",
+   "prov:role": "ndvi",
+   "prov:time": "2026-12-30T17:21:40.380775Z"
+  },
+  "lin:u-90ba19a6-681d-4d00-8766-522523b74ba1-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:entity": "lin:ras_26b7a4be29cdebaf",
+   "prov:role": "veg",
+   "prov:time": "2026-12-30T17:21:40.380775Z"
+  },
+  "lin:u-94b75e92-e0af-4bbd-8b80-061c8a9d2a6f-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:94b75e92-e0af-4bbd-8b80-061c8a9d2a6f",
+   "prov:entity": "lin:ras_c5e868f18d1cdd23",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.659886Z"
+  },
+  "lin:u-958413ef-4acd-4826-8200-c2c1e155ee06-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:entity": "lin:ras_ea2ce9b8cb202c90",
+   "prov:role": "part0",
+   "prov:time": "2026-12-30T17:21:40.510451Z"
+  },
+  "lin:u-958413ef-4acd-4826-8200-c2c1e155ee06-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:entity": "lin:ras_2fc20c145d40386a",
+   "prov:role": "part1",
+   "prov:time": "2026-12-30T17:21:40.510451Z"
+  },
+  "lin:u-a06ba72f-8061-4422-b884-9ba7f555f2d7-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a06ba72f-8061-4422-b884-9ba7f555f2d7",
+   "prov:entity": "lin:file_ce87b9555d84425e",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:39.864534Z"
+  },
+  "lin:u-a49469fa-5d89-4666-8bfa-f08bec122a56-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:entity": "lin:ras_170e1006f1f4ec84",
+   "prov:role": "scl",
+   "prov:time": "2026-12-30T17:21:40.197400Z"
+  },
+  "lin:u-a49469fa-5d89-4666-8bfa-f08bec122a56-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:entity": "lin:ras_9438645646037c29",
+   "prov:role": "like",
+   "prov:time": "2026-12-30T17:21:40.197400Z"
+  },
+  "lin:u-a6613ecd-bcb0-49ed-bce9-61b0f3e56e91-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a6613ecd-bcb0-49ed-bce9-61b0f3e56e91",
+   "prov:entity": "lin:ras_3bfa194aa6b7b4cd",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.278548Z"
+  },
+  "lin:u-a7f535db-9d0c-4411-992a-e23079729e16-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a7f535db-9d0c-4411-992a-e23079729e16",
+   "prov:entity": "lin:ras_ad8773dc7a5ac57b",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:39.971306Z"
+  },
+  "lin:u-a9859b03-e27b-4c2b-b9cf-ce4782d3c045-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9859b03-e27b-4c2b-b9cf-ce4782d3c045",
+   "prov:entity": "lin:ras_060786f3ec7a76ba",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.148606Z"
+  },
+  "lin:u-a9a25ab3-c804-437e-80ef-fa1444ead0e7-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:entity": "lin:ras_2b5af5e2258d7636",
+   "prov:role": "scl",
+   "prov:time": "2026-12-30T17:21:40.591874Z"
+  },
+  "lin:u-a9a25ab3-c804-437e-80ef-fa1444ead0e7-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:entity": "lin:ras_6759c56b11d4d829",
+   "prov:role": "like",
+   "prov:time": "2026-12-30T17:21:40.591874Z"
+  },
+  "lin:u-adeba777-3267-493c-81b4-32ee6c3fa4c7-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:adeba777-3267-493c-81b4-32ee6c3fa4c7",
+   "prov:entity": "lin:file_5de8383d16936bf2",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.582829Z"
+  },
+  "lin:u-afbb4c4c-0699-47b9-beed-69b61bff8dbc-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:afbb4c4c-0699-47b9-beed-69b61bff8dbc",
+   "prov:entity": "lin:ras_01b1f0a508113977",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.475009Z"
+  },
+  "lin:u-b13ba53a-fa27-4cb8-a53f-605c1e647931-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:entity": "lin:ras_6759c56b11d4d829",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:40.628761Z"
+  },
+  "lin:u-b13ba53a-fa27-4cb8-a53f-605c1e647931-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:entity": "lin:ras_161c205f4cee7545",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:40.628761Z"
+  },
+  "lin:u-b15aaf36-e972-4e9d-8470-27226d0d88e4-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b15aaf36-e972-4e9d-8470-27226d0d88e4",
+   "prov:entity": "lin:ras_455325a5f7ea00ad",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.255908Z"
+  },
+  "lin:u-c0dde69c-d5be-4d25-9ece-c65de2bba9e4-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:entity": "lin:ras_1ec9641f55c6f1f8",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:40.249086Z"
+  },
+  "lin:u-c0dde69c-d5be-4d25-9ece-c65de2bba9e4-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:entity": "lin:ras_52d1a4a0b723d0cd",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:40.249086Z"
+  },
+  "lin:u-c0f09a14-f7fc-423e-b3a3-c1ef3a040433-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0f09a14-f7fc-423e-b3a3-c1ef3a040433",
+   "prov:entity": "lin:file_d2413485b53c3417",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.158573Z"
+  },
+  "lin:u-c92871e2-9c96-46ac-87d2-21cda618da5a-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:entity": "lin:ras_18c6d5618ce44e88",
+   "prov:role": "part0",
+   "prov:time": "2026-12-30T17:21:40.498152Z"
+  },
+  "lin:u-c92871e2-9c96-46ac-87d2-21cda618da5a-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:entity": "lin:ras_40994df7dede906b",
+   "prov:role": "part1",
+   "prov:time": "2026-12-30T17:21:40.498152Z"
+  },
+  "lin:u-d3a475a2-9fc2-4a3f-af27-d625924f6de8-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:entity": "lin:ras_64978a38b532dc2b",
+   "prov:role": "scl",
+   "prov:time": "2026-12-30T17:21:39.929752Z"
+  },
+  "lin:u-d3a475a2-9fc2-4a3f-af27-d625924f6de8-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:entity": "lin:ras_ca7a896f6f61581b",
+   "prov:role": "like",
+   "prov:time": "2026-12-30T17:21:39.929752Z"
+  },
+  "lin:u-d8673f44-84b9-45b0-bdea-be3adf5ab06c-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d8673f44-84b9-45b0-bdea-be3adf5ab06c",
+   "prov:entity": "lin:ras_f62aee3b61491777",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.680912Z"
+  },
+  "lin:u-daccecd4-e550-4f77-80f1-0355eb00b922-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:daccecd4-e550-4f77-80f1-0355eb00b922",
+   "prov:entity": "lin:ras_e0943dd02133ee14",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.129863Z"
+  },
+  "lin:u-dae55b5a-21f4-4f06-a460-b966c6137673-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:entity": "lin:ras_d87ef513981e3227",
+   "prov:role": "part0",
+   "prov:time": "2026-12-30T17:21:40.765352Z"
+  },
+  "lin:u-dae55b5a-21f4-4f06-a460-b966c6137673-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:entity": "lin:ras_40994df7dede906b",
+   "prov:role": "part1",
+   "prov:time": "2026-12-30T17:21:40.765352Z"
+  },
+  "lin:u-dcb75783-4d37-4516-b71e-30fbdbf04e80-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dcb75783-4d37-4516-b71e-30fbdbf04e80",
+   "prov:entity": "lin:file_c1247f584b24d49f",
+   "prov:role": "file",
+   "prov:time": "2026-12-30T17:21:40.398513Z"
+  },
+  "lin:u-e229d15a-19ff-4986-a8d0-b5400da04e12-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e229d15a-19ff-4986-a8d0-b5400da04e12",
+   "prov:entity": "lin:ras_9cced0a708f3cd1b",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.444893Z"
+  },
+  "lin:u-e86145ec-5b74-4f50-b71e-1867d98c90ca-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:entity": "lin:ras_371918aa9c38daf5",
+   "prov:role": "part0",
+   "prov:time": "2026-12-30T17:21:40.775739Z"
+  },
+  "lin:u-e86145ec-5b74-4f50-b71e-1867d98c90ca-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:entity": "lin:ras_2fc20c145d40386a",
+   "prov:role": "part1",
+   "prov:time": "2026-12-30T17:21:40.775739Z"
+  },
+  "lin:u-e9728d1d-8171-43cc-a6e2-301773b9137e-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e9728d1d-8171-43cc-a6e2-301773b9137e",
+   "prov:entity": "lin:ras_afa76b401e2a33ef",
+   "prov:role": "ndvi",
+   "prov:time": "2026-12-30T17:21:40.799027Z"
+  },
+  "lin:u-ed459235-daf0-4de0-9a04-b7788073cce5-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:entity": "lin:ras_6a5a9b416f6e0d48",
+   "prov:role": "red",
+   "prov:time": "2026-12-30T17:21:40.788400Z"
+  },
+  "lin:u-ed459235-daf0-4de0-9a04-b7788073cce5-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:entity": "lin:ras_66a9099920ac2634",
+   "prov:role": "nir",
+   "prov:time": "2026-12-30T17:21:40.788400Z"
+  },
+  "lin:u-ed9283eb-36bd-44ca-bef0-43f5c1fae125-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed9283eb-36bd-44ca-bef0-43f5c1fae125",
+   "prov:entity": "lin:ras_8a4c27e85ee2c5ab",
+   "prov:role": "src",
+   "prov:time": "2026-12-30T17:21:40.461129Z"
+  },
+  "lin:u-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:entity": "lin:ras_a44bc39dbd5d6cee",
+   "prov:role": "band",
+   "prov:time": "2026-12-30T17:21:40.091832Z"
+  },
+  "lin:u-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:entity": "lin:ras_0115dfc121bc6a29",
+   "prov:role": "mask",
+   "prov:time": "2026-12-30T17:21:40.091832Z"
+  },
+  "lin:u-f603fb34-a5ea-4ad3-aee2-037f043d13a4-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:entity": "lin:ras_afa76b401e2a33ef",
+   "prov:role": "ndvi",
+   "prov:time": "2026-12-30T17:21:40.824980Z"
+  },
+  "lin:u-f603fb34-a5ea-4ad3-aee2-037f043d13a4-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:entity": "lin:ras_880413a3605ea226",
+   "prov:role": "veg",
+   "prov:time": "2026-12-30T17:21:40.824980Z"
+  },
+  "lin:u-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4-0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:entity": "lin:ras_6ec6d774fe1211ff",
+   "prov:role": "red",
+   "prov:time": "2026-12-30T17:21:40.355175Z"
+  },
+  "lin:u-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4-1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:entity": "lin:ras_64749d67c9db92b9",
+   "prov:role": "nir",
+   "prov:time": "2026-12-30T17:21:40.355175Z"
+  }
+ },
+ "wasAssociatedWith": {
+  "_:assoc-13907390-2d38-4b00-ae82-af93d0794cb9": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13907390-2d38-4b00-ae82-af93d0794cb9",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-15032305-a233-4aa4-935d-92410713f0a1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:15032305-a233-4aa4-935d-92410713f0a1",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-2011a1be-8398-4143-92e2-8ed430468188": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-212ec59e-e36e-48f5-88e8-c112de57b023": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:212ec59e-e36e-48f5-88e8-c112de57b023",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-22ed5cd2-90bd-4e98-a457-69107f23be83": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-2b2db22e-4a04-43e1-9a16-dcd2a0f72641": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b2db22e-4a04-43e1-9a16-dcd2a0f72641",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-2b8e7760-5409-41a8-9da4-6367af5697b0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-2e882bfb-5e99-4ae6-a081-ad9236a2709c": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-30632219-d5e6-4cab-93ea-3d3749c73755": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-32a90b58-6f97-4112-903a-71615111d1b3": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:32a90b58-6f97-4112-903a-71615111d1b3",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-39e60491-2c72-43a2-832a-afbd2bdb791f": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:39e60491-2c72-43a2-832a-afbd2bdb791f",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-3a8e4e12-0fde-4d46-adab-078387985cb9": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3a8e4e12-0fde-4d46-adab-078387985cb9",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-3ea75166-54cc-4018-bcfe-b236a66438ee": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3ea75166-54cc-4018-bcfe-b236a66438ee",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-3f681586-8f86-4735-897f-5ac02104552b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-4c3730c1-c848-4689-9c9b-c7980a8768a1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:4c3730c1-c848-4689-9c9b-c7980a8768a1",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-50a9c6e7-c054-48a2-b068-0b77e11ef301": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50a9c6e7-c054-48a2-b068-0b77e11ef301",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-50f77ccb-2c25-42b2-8116-cbafae33c1ec": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50f77ccb-2c25-42b2-8116-cbafae33c1ec",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-5972e4d4-8640-4d8b-a5fd-042b1732713d": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5972e4d4-8640-4d8b-a5fd-042b1732713d",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-5e86454f-ed64-4c3a-a7aa-6e3d220404f3": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5e86454f-ed64-4c3a-a7aa-6e3d220404f3",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-6ae64418-7619-4418-b05a-7574ab3c5ab0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6ae64418-7619-4418-b05a-7574ab3c5ab0",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-6d76bf3e-e212-4c10-bb92-db696a64446a": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6d76bf3e-e212-4c10-bb92-db696a64446a",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-7046634e-f2e7-413c-8f9b-75da09ee0c1d": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:7046634e-f2e7-413c-8f9b-75da09ee0c1d",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-77cb655f-f1b0-49b5-91dd-f7c3f6c644de": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-877904fc-f3df-4c34-8bbc-d7d218f8cdfa": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-90ba19a6-681d-4d00-8766-522523b74ba1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-94b75e92-e0af-4bbd-8b80-061c8a9d2a6f": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:94b75e92-e0af-4bbd-8b80-061c8a9d2a6f",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-958413ef-4acd-4826-8200-c2c1e155ee06": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-a06ba72f-8061-4422-b884-9ba7f555f2d7": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a06ba72f-8061-4422-b884-9ba7f555f2d7",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-a49469fa-5d89-4666-8bfa-f08bec122a56": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-a6613ecd-bcb0-49ed-bce9-61b0f3e56e91": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a6613ecd-bcb0-49ed-bce9-61b0f3e56e91",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-a7f535db-9d0c-4411-992a-e23079729e16": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a7f535db-9d0c-4411-992a-e23079729e16",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-a9859b03-e27b-4c2b-b9cf-ce4782d3c045": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9859b03-e27b-4c2b-b9cf-ce4782d3c045",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-a9a25ab3-c804-437e-80ef-fa1444ead0e7": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-adeba777-3267-493c-81b4-32ee6c3fa4c7": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:adeba777-3267-493c-81b4-32ee6c3fa4c7",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-afbb4c4c-0699-47b9-beed-69b61bff8dbc": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:afbb4c4c-0699-47b9-beed-69b61bff8dbc",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-b13ba53a-fa27-4cb8-a53f-605c1e647931": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-b15aaf36-e972-4e9d-8470-27226d0d88e4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b15aaf36-e972-4e9d-8470-27226d0d88e4",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-c0dde69c-d5be-4d25-9ece-c65de2bba9e4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-c0f09a14-f7fc-423e-b3a3-c1ef3a040433": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0f09a14-f7fc-423e-b3a3-c1ef3a040433",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-c92871e2-9c96-46ac-87d2-21cda618da5a": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-d3a475a2-9fc2-4a3f-af27-d625924f6de8": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-d8673f44-84b9-45b0-bdea-be3adf5ab06c": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d8673f44-84b9-45b0-bdea-be3adf5ab06c",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-daccecd4-e550-4f77-80f1-0355eb00b922": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:daccecd4-e550-4f77-80f1-0355eb00b922",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-dae55b5a-21f4-4f06-a460-b966c6137673": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-dcb75783-4d37-4516-b71e-30fbdbf04e80": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dcb75783-4d37-4516-b71e-30fbdbf04e80",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-e229d15a-19ff-4986-a8d0-b5400da04e12": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e229d15a-19ff-4986-a8d0-b5400da04e12",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-e86145ec-5b74-4f50-b71e-1867d98c90ca": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-e9728d1d-8171-43cc-a6e2-301773b9137e": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e9728d1d-8171-43cc-a6e2-301773b9137e",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-ed459235-daf0-4de0-9a04-b7788073cce5": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-ed9283eb-36bd-44ca-bef0-43f5c1fae125": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed9283eb-36bd-44ca-bef0-43f5c1fae125",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-f603fb34-a5ea-4ad3-aee2-037f043d13a4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:agent": "lin:raster_workflow"
+  },
+  "_:assoc-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:agent": "lin:raster_workflow"
+  }
+ },
+ "wasDerivedFrom": {
+  "_:d-13907390-2d38-4b00-ae82-af93d0794cb9-9-0-20116e": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13907390-2d38-4b00-ae82-af93d0794cb9",
+   "prov:generatedEntity": "lin:ras_50fc2f2490d4cace",
+   "prov:generation": "lin:g-13907390-2d38-4b00-ae82-af93d0794cb9",
+   "prov:usage": "lin:u-13907390-2d38-4b00-ae82-af93d0794cb9-0",
+   "prov:usedEntity": "lin:ras_bb3b9297ef20116e"
+  },
+  "_:d-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8-8-0-202c90": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:generatedEntity": "lin:ras_64749d67c9db92b9",
+   "prov:generation": "lin:g-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:usage": "lin:u-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8-0",
+   "prov:usedEntity": "lin:ras_ea2ce9b8cb202c90"
+  },
+  "_:d-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8-8-1-1b2d41": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:generatedEntity": "lin:ras_64749d67c9db92b9",
+   "prov:generation": "lin:g-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:usage": "lin:u-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8-1",
+   "prov:usedEntity": "lin:ras_08ce8fbf851b2d41"
+  },
+  "_:d-15032305-a233-4aa4-935d-92410713f0a1-1-0-fbbaf0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:15032305-a233-4aa4-935d-92410713f0a1",
+   "prov:generatedEntity": "lin:ras_c3b7937f51363162",
+   "prov:generation": "lin:g-15032305-a233-4aa4-935d-92410713f0a1",
+   "prov:usage": "lin:u-15032305-a233-4aa4-935d-92410713f0a1-0",
+   "prov:usedEntity": "lin:file_081ed5c515fbbaf0"
+  },
+  "_:d-2011a1be-8398-4143-92e2-8ed430468188-8-0-c0aa78": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:generatedEntity": "lin:ras_4c7d360a16143236",
+   "prov:generation": "lin:g-2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:usage": "lin:u-2011a1be-8398-4143-92e2-8ed430468188-0",
+   "prov:usedEntity": "lin:ras_e70dff7c7bc0aa78"
+  },
+  "_:d-2011a1be-8398-4143-92e2-8ed430468188-8-1-43e9a3": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:generatedEntity": "lin:ras_4c7d360a16143236",
+   "prov:generation": "lin:g-2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:usage": "lin:u-2011a1be-8398-4143-92e2-8ed430468188-1",
+   "prov:usedEntity": "lin:ras_fe96cd94dc43e9a3"
+  },
+  "_:d-212ec59e-e36e-48f5-88e8-c112de57b023-3-0-960e1b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:212ec59e-e36e-48f5-88e8-c112de57b023",
+   "prov:generatedEntity": "lin:ras_e2a062a53d978ec0",
+   "prov:generation": "lin:g-212ec59e-e36e-48f5-88e8-c112de57b023",
+   "prov:usage": "lin:u-212ec59e-e36e-48f5-88e8-c112de57b023-0",
+   "prov:usedEntity": "lin:ras_00a4d87286960e1b"
+  },
+  "_:d-22ed5cd2-90bd-4e98-a457-69107f23be83-3-0-e44e88": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:generatedEntity": "lin:ras_6ec6d774fe1211ff",
+   "prov:generation": "lin:g-22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:usage": "lin:u-22ed5cd2-90bd-4e98-a457-69107f23be83-0",
+   "prov:usedEntity": "lin:ras_18c6d5618ce44e88"
+  },
+  "_:d-22ed5cd2-90bd-4e98-a457-69107f23be83-3-1-d4cace": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:generatedEntity": "lin:ras_6ec6d774fe1211ff",
+   "prov:generation": "lin:g-22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:usage": "lin:u-22ed5cd2-90bd-4e98-a457-69107f23be83-1",
+   "prov:usedEntity": "lin:ras_50fc2f2490d4cace"
+  },
+  "_:d-2b2db22e-4a04-43e1-9a16-dcd2a0f72641-1-0-ccc9f6": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b2db22e-4a04-43e1-9a16-dcd2a0f72641",
+   "prov:generatedEntity": "lin:ras_3dae71e51dbc42d5",
+   "prov:generation": "lin:g-2b2db22e-4a04-43e1-9a16-dcd2a0f72641",
+   "prov:usage": "lin:u-2b2db22e-4a04-43e1-9a16-dcd2a0f72641-0",
+   "prov:usedEntity": "lin:file_8e3556213accc9f6"
+  },
+  "_:d-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b-b-0-87553c": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:generatedEntity": "lin:ras_9cced0a708f3cd1b",
+   "prov:generation": "lin:g-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:usage": "lin:u-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b-0",
+   "prov:usedEntity": "lin:ras_56f9c6e30b87553c"
+  },
+  "_:d-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b-b-1-d0cd.2": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:generatedEntity": "lin:ras_9cced0a708f3cd1b",
+   "prov:generation": "lin:g-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:usage": "lin:u-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b-1",
+   "prov:usedEntity": "lin:ras_52d1a4a0b723d0cd.2"
+  },
+  "_:d-2b8e7760-5409-41a8-9da4-6367af5697b0-0-0-363162": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:generatedEntity": "lin:ras_52d1a4a0b723d0cd.2",
+   "prov:generation": "lin:g-2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:usage": "lin:u-2b8e7760-5409-41a8-9da4-6367af5697b0-0",
+   "prov:usedEntity": "lin:ras_c3b7937f51363162"
+  },
+  "_:d-2b8e7760-5409-41a8-9da4-6367af5697b0-0-1-87553c": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:generatedEntity": "lin:ras_52d1a4a0b723d0cd.2",
+   "prov:generation": "lin:g-2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:usage": "lin:u-2b8e7760-5409-41a8-9da4-6367af5697b0-1",
+   "prov:usedEntity": "lin:ras_56f9c6e30b87553c"
+  },
+  "_:d-2e882bfb-5e99-4ae6-a081-ad9236a2709c-c-0-27b131": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:generatedEntity": "lin:ras_01b1f0a508113977",
+   "prov:generation": "lin:g-2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:usage": "lin:u-2e882bfb-5e99-4ae6-a081-ad9236a2709c-0",
+   "prov:usedEntity": "lin:ras_673b55216027b131"
+  },
+  "_:d-2e882bfb-5e99-4ae6-a081-ad9236a2709c-c-1-d0cd.2": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:generatedEntity": "lin:ras_01b1f0a508113977",
+   "prov:generation": "lin:g-2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:usage": "lin:u-2e882bfb-5e99-4ae6-a081-ad9236a2709c-1",
+   "prov:usedEntity": "lin:ras_52d1a4a0b723d0cd.2"
+  },
+  "_:d-30632219-d5e6-4cab-93ea-3d3749c73755-5-0-037c29": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:generatedEntity": "lin:ras_955daa034640c2ac",
+   "prov:generation": "lin:g-30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:usage": "lin:u-30632219-d5e6-4cab-93ea-3d3749c73755-0",
+   "prov:usedEntity": "lin:ras_9438645646037c29"
+  },
+  "_:d-30632219-d5e6-4cab-93ea-3d3749c73755-5-1-23d0cd": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:generatedEntity": "lin:ras_955daa034640c2ac",
+   "prov:generation": "lin:g-30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:usage": "lin:u-30632219-d5e6-4cab-93ea-3d3749c73755-1",
+   "prov:usedEntity": "lin:ras_52d1a4a0b723d0cd"
+  },
+  "_:d-32a90b58-6f97-4112-903a-71615111d1b3-3-0-f4351c": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:32a90b58-6f97-4112-903a-71615111d1b3",
+   "prov:generatedEntity": "lin:ras_64978a38b532dc2b",
+   "prov:generation": "lin:g-32a90b58-6f97-4112-903a-71615111d1b3",
+   "prov:usage": "lin:u-32a90b58-6f97-4112-903a-71615111d1b3-0",
+   "prov:usedEntity": "lin:file_7115c0a890f4351c"
+  },
+  "_:d-39e60491-2c72-43a2-832a-afbd2bdb791f-f-0-24a37b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:39e60491-2c72-43a2-832a-afbd2bdb791f",
+   "prov:generatedEntity": "lin:ras_18c6d5618ce44e88",
+   "prov:generation": "lin:g-39e60491-2c72-43a2-832a-afbd2bdb791f",
+   "prov:usage": "lin:u-39e60491-2c72-43a2-832a-afbd2bdb791f-0",
+   "prov:usedEntity": "lin:ras_c8f381a85024a37b"
+  },
+  "_:d-3a8e4e12-0fde-4d46-adab-078387985cb9-9-0-978ec0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3a8e4e12-0fde-4d46-adab-078387985cb9",
+   "prov:generatedEntity": "lin:ras_371918aa9c38daf5",
+   "prov:generation": "lin:g-3a8e4e12-0fde-4d46-adab-078387985cb9",
+   "prov:usage": "lin:u-3a8e4e12-0fde-4d46-adab-078387985cb9-0",
+   "prov:usedEntity": "lin:ras_e2a062a53d978ec0"
+  },
+  "_:d-3ea75166-54cc-4018-bcfe-b236a66438ee-e-0-ee2bc1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3ea75166-54cc-4018-bcfe-b236a66438ee",
+   "prov:generatedEntity": "lin:ras_56f9c6e30b87553c",
+   "prov:generation": "lin:g-3ea75166-54cc-4018-bcfe-b236a66438ee",
+   "prov:usage": "lin:u-3ea75166-54cc-4018-bcfe-b236a66438ee-0",
+   "prov:usedEntity": "lin:file_c4c7ffa82aee2bc1"
+  },
+  "_:d-3f681586-8f86-4735-897f-5ac02104552b-b-0-bc42d5": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:generatedEntity": "lin:ras_00a4d87286960e1b",
+   "prov:generation": "lin:g-3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:usage": "lin:u-3f681586-8f86-4735-897f-5ac02104552b-0",
+   "prov:usedEntity": "lin:ras_3dae71e51dbc42d5"
+  },
+  "_:d-3f681586-8f86-4735-897f-5ac02104552b-b-1-ee7545": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:generatedEntity": "lin:ras_00a4d87286960e1b",
+   "prov:generation": "lin:g-3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:usage": "lin:u-3f681586-8f86-4735-897f-5ac02104552b-1",
+   "prov:usedEntity": "lin:ras_161c205f4cee7545"
+  },
+  "_:d-4c3730c1-c848-4689-9c9b-c7980a8768a1-1-0-a60595": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:4c3730c1-c848-4689-9c9b-c7980a8768a1",
+   "prov:generatedEntity": "lin:ras_a44bc39dbd5d6cee",
+   "prov:generation": "lin:g-4c3730c1-c848-4689-9c9b-c7980a8768a1",
+   "prov:usage": "lin:u-4c3730c1-c848-4689-9c9b-c7980a8768a1-0",
+   "prov:usedEntity": "lin:file_189fe0d4f8a60595"
+  },
+  "_:d-50a9c6e7-c054-48a2-b068-0b77e11ef301-1-0-8e7557": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50a9c6e7-c054-48a2-b068-0b77e11ef301",
+   "prov:generatedEntity": "lin:ras_26b7a4be29cdebaf",
+   "prov:generation": "lin:g-50a9c6e7-c054-48a2-b068-0b77e11ef301",
+   "prov:usage": "lin:u-50a9c6e7-c054-48a2-b068-0b77e11ef301-0",
+   "prov:usedEntity": "lin:ras_7ce02d7cad8e7557"
+  },
+  "_:d-50f77ccb-2c25-42b2-8116-cbafae33c1ec-c-0-0d4977": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50f77ccb-2c25-42b2-8116-cbafae33c1ec",
+   "prov:generatedEntity": "lin:ras_6759c56b11d4d829",
+   "prov:generation": "lin:g-50f77ccb-2c25-42b2-8116-cbafae33c1ec",
+   "prov:usage": "lin:u-50f77ccb-2c25-42b2-8116-cbafae33c1ec-0",
+   "prov:usedEntity": "lin:file_8b218b63290d4977"
+  },
+  "_:d-5972e4d4-8640-4d8b-a5fd-042b1732713d-d-0-40c2ac": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5972e4d4-8640-4d8b-a5fd-042b1732713d",
+   "prov:generatedEntity": "lin:ras_bb3b9297ef20116e",
+   "prov:generation": "lin:g-5972e4d4-8640-4d8b-a5fd-042b1732713d",
+   "prov:usage": "lin:u-5972e4d4-8640-4d8b-a5fd-042b1732713d-0",
+   "prov:usedEntity": "lin:ras_955daa034640c2ac"
+  },
+  "_:d-5e86454f-ed64-4c3a-a7aa-6e3d220404f3-3-0-502c1b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5e86454f-ed64-4c3a-a7aa-6e3d220404f3",
+   "prov:generatedEntity": "lin:ras_170e1006f1f4ec84",
+   "prov:generation": "lin:g-5e86454f-ed64-4c3a-a7aa-6e3d220404f3",
+   "prov:usage": "lin:u-5e86454f-ed64-4c3a-a7aa-6e3d220404f3-0",
+   "prov:usedEntity": "lin:file_236867988f502c1b"
+  },
+  "_:d-6ae64418-7619-4418-b05a-7574ab3c5ab0-0-0-e67527": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6ae64418-7619-4418-b05a-7574ab3c5ab0",
+   "prov:generatedEntity": "lin:ras_1ec9641f55c6f1f8",
+   "prov:generation": "lin:g-6ae64418-7619-4418-b05a-7574ab3c5ab0",
+   "prov:usage": "lin:u-6ae64418-7619-4418-b05a-7574ab3c5ab0-0",
+   "prov:usedEntity": "lin:file_ea49ff1d4fe67527"
+  },
+  "_:d-6d76bf3e-e212-4c10-bb92-db696a64446a-a-0-143236": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6d76bf3e-e212-4c10-bb92-db696a64446a",
+   "prov:generatedEntity": "lin:ras_183694cd8ce6dd4f",
+   "prov:generation": "lin:g-6d76bf3e-e212-4c10-bb92-db696a64446a",
+   "prov:usage": "lin:u-6d76bf3e-e212-4c10-bb92-db696a64446a-0",
+   "prov:usedEntity": "lin:ras_4c7d360a16143236"
+  },
+  "_:d-7046634e-f2e7-413c-8f9b-75da09ee0c1d-d-0-744bf4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:7046634e-f2e7-413c-8f9b-75da09ee0c1d",
+   "prov:generatedEntity": "lin:ras_2fc20c145d40386a",
+   "prov:generation": "lin:g-7046634e-f2e7-413c-8f9b-75da09ee0c1d",
+   "prov:usage": "lin:u-7046634e-f2e7-413c-8f9b-75da09ee0c1d-0",
+   "prov:usedEntity": "lin:ras_c7c4c2c9d8744bf4"
+  },
+  "_:d-77cb655f-f1b0-49b5-91dd-f7c3f6c644de-e-0-143236": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:generatedEntity": "lin:json_c525aaa97e4c2266",
+   "prov:generation": "lin:g-77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:usage": "lin:u-77cb655f-f1b0-49b5-91dd-f7c3f6c644de-0",
+   "prov:usedEntity": "lin:ras_4c7d360a16143236"
+  },
+  "_:d-77cb655f-f1b0-49b5-91dd-f7c3f6c644de-e-1-e6dd4f": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:generatedEntity": "lin:json_c525aaa97e4c2266",
+   "prov:generation": "lin:g-77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:usage": "lin:u-77cb655f-f1b0-49b5-91dd-f7c3f6c644de-1",
+   "prov:usedEntity": "lin:ras_183694cd8ce6dd4f"
+  },
+  "_:d-877904fc-f3df-4c34-8bbc-d7d218f8cdfa-a-0-61581b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:generatedEntity": "lin:ras_ad8773dc7a5ac57b",
+   "prov:generation": "lin:g-877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:usage": "lin:u-877904fc-f3df-4c34-8bbc-d7d218f8cdfa-0",
+   "prov:usedEntity": "lin:ras_ca7a896f6f61581b"
+  },
+  "_:d-877904fc-f3df-4c34-8bbc-d7d218f8cdfa-a-1-bc6a29": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:generatedEntity": "lin:ras_ad8773dc7a5ac57b",
+   "prov:generation": "lin:g-877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:usage": "lin:u-877904fc-f3df-4c34-8bbc-d7d218f8cdfa-1",
+   "prov:usedEntity": "lin:ras_0115dfc121bc6a29"
+  },
+  "_:d-90ba19a6-681d-4d00-8766-522523b74ba1-1-0-8e7557": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:generatedEntity": "lin:json_a4bbb216ece6d75c",
+   "prov:generation": "lin:g-90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:usage": "lin:u-90ba19a6-681d-4d00-8766-522523b74ba1-0",
+   "prov:usedEntity": "lin:ras_7ce02d7cad8e7557"
+  },
+  "_:d-90ba19a6-681d-4d00-8766-522523b74ba1-1-1-cdebaf": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:generatedEntity": "lin:json_a4bbb216ece6d75c",
+   "prov:generation": "lin:g-90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:usage": "lin:u-90ba19a6-681d-4d00-8766-522523b74ba1-1",
+   "prov:usedEntity": "lin:ras_26b7a4be29cdebaf"
+  },
+  "_:d-94b75e92-e0af-4bbd-8b80-061c8a9d2a6f-f-0-1cdd23": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:94b75e92-e0af-4bbd-8b80-061c8a9d2a6f",
+   "prov:generatedEntity": "lin:ras_f62aee3b61491777",
+   "prov:generation": "lin:g-94b75e92-e0af-4bbd-8b80-061c8a9d2a6f",
+   "prov:usage": "lin:u-94b75e92-e0af-4bbd-8b80-061c8a9d2a6f-0",
+   "prov:usedEntity": "lin:ras_c5e868f18d1cdd23"
+  },
+  "_:d-958413ef-4acd-4826-8200-c2c1e155ee06-6-0-202c90": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:generatedEntity": "lin:ras_fe96cd94dc43e9a3",
+   "prov:generation": "lin:g-958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:usage": "lin:u-958413ef-4acd-4826-8200-c2c1e155ee06-0",
+   "prov:usedEntity": "lin:ras_ea2ce9b8cb202c90"
+  },
+  "_:d-958413ef-4acd-4826-8200-c2c1e155ee06-6-1-40386a": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:generatedEntity": "lin:ras_fe96cd94dc43e9a3",
+   "prov:generation": "lin:g-958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:usage": "lin:u-958413ef-4acd-4826-8200-c2c1e155ee06-1",
+   "prov:usedEntity": "lin:ras_2fc20c145d40386a"
+  },
+  "_:d-a06ba72f-8061-4422-b884-9ba7f555f2d7-7-0-84425e": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a06ba72f-8061-4422-b884-9ba7f555f2d7",
+   "prov:generatedEntity": "lin:ras_ca7a896f6f61581b",
+   "prov:generation": "lin:g-a06ba72f-8061-4422-b884-9ba7f555f2d7",
+   "prov:usage": "lin:u-a06ba72f-8061-4422-b884-9ba7f555f2d7-0",
+   "prov:usedEntity": "lin:file_ce87b9555d84425e"
+  },
+  "_:d-a49469fa-5d89-4666-8bfa-f08bec122a56-6-0-f4ec84": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:generatedEntity": "lin:ras_52d1a4a0b723d0cd",
+   "prov:generation": "lin:g-a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:usage": "lin:u-a49469fa-5d89-4666-8bfa-f08bec122a56-0",
+   "prov:usedEntity": "lin:ras_170e1006f1f4ec84"
+  },
+  "_:d-a49469fa-5d89-4666-8bfa-f08bec122a56-6-1-037c29": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:generatedEntity": "lin:ras_52d1a4a0b723d0cd",
+   "prov:generation": "lin:g-a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:usage": "lin:u-a49469fa-5d89-4666-8bfa-f08bec122a56-1",
+   "prov:usedEntity": "lin:ras_9438645646037c29"
+  },
+  "_:d-a6613ecd-bcb0-49ed-bce9-61b0f3e56e91-1-0-b7b4cd": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a6613ecd-bcb0-49ed-bce9-61b0f3e56e91",
+   "prov:generatedEntity": "lin:ras_08ce8fbf851b2d41",
+   "prov:generation": "lin:g-a6613ecd-bcb0-49ed-bce9-61b0f3e56e91",
+   "prov:usage": "lin:u-a6613ecd-bcb0-49ed-bce9-61b0f3e56e91-0",
+   "prov:usedEntity": "lin:ras_3bfa194aa6b7b4cd"
+  },
+  "_:d-a7f535db-9d0c-4411-992a-e23079729e16-6-0-5ac57b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a7f535db-9d0c-4411-992a-e23079729e16",
+   "prov:generatedEntity": "lin:ras_c8f381a85024a37b",
+   "prov:generation": "lin:g-a7f535db-9d0c-4411-992a-e23079729e16",
+   "prov:usage": "lin:u-a7f535db-9d0c-4411-992a-e23079729e16-0",
+   "prov:usedEntity": "lin:ras_ad8773dc7a5ac57b"
+  },
+  "_:d-a9859b03-e27b-4c2b-b9cf-ce4782d3c045-5-0-7a76ba": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9859b03-e27b-4c2b-b9cf-ce4782d3c045",
+   "prov:generatedEntity": "lin:ras_ea2ce9b8cb202c90",
+   "prov:generation": "lin:g-a9859b03-e27b-4c2b-b9cf-ce4782d3c045",
+   "prov:usage": "lin:u-a9859b03-e27b-4c2b-b9cf-ce4782d3c045-0",
+   "prov:usedEntity": "lin:ras_060786f3ec7a76ba"
+  },
+  "_:d-a9a25ab3-c804-437e-80ef-fa1444ead0e7-7-0-8d7636": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:generatedEntity": "lin:ras_161c205f4cee7545",
+   "prov:generation": "lin:g-a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:usage": "lin:u-a9a25ab3-c804-437e-80ef-fa1444ead0e7-0",
+   "prov:usedEntity": "lin:ras_2b5af5e2258d7636"
+  },
+  "_:d-a9a25ab3-c804-437e-80ef-fa1444ead0e7-7-1-d4d829": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:generatedEntity": "lin:ras_161c205f4cee7545",
+   "prov:generation": "lin:g-a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:usage": "lin:u-a9a25ab3-c804-437e-80ef-fa1444ead0e7-1",
+   "prov:usedEntity": "lin:ras_6759c56b11d4d829"
+  },
+  "_:d-adeba777-3267-493c-81b4-32ee6c3fa4c7-7-0-936bf2": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:adeba777-3267-493c-81b4-32ee6c3fa4c7",
+   "prov:generatedEntity": "lin:ras_2b5af5e2258d7636",
+   "prov:generation": "lin:g-adeba777-3267-493c-81b4-32ee6c3fa4c7",
+   "prov:usage": "lin:u-adeba777-3267-493c-81b4-32ee6c3fa4c7-0",
+   "prov:usedEntity": "lin:file_5de8383d16936bf2"
+  },
+  "_:d-afbb4c4c-0699-47b9-beed-69b61bff8dbc-c-0-113977": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:afbb4c4c-0699-47b9-beed-69b61bff8dbc",
+   "prov:generatedEntity": "lin:ras_c7c4c2c9d8744bf4",
+   "prov:generation": "lin:g-afbb4c4c-0699-47b9-beed-69b61bff8dbc",
+   "prov:usage": "lin:u-afbb4c4c-0699-47b9-beed-69b61bff8dbc-0",
+   "prov:usedEntity": "lin:ras_01b1f0a508113977"
+  },
+  "_:d-b13ba53a-fa27-4cb8-a53f-605c1e647931-1-0-d4d829": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:generatedEntity": "lin:ras_c5e868f18d1cdd23",
+   "prov:generation": "lin:g-b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:usage": "lin:u-b13ba53a-fa27-4cb8-a53f-605c1e647931-0",
+   "prov:usedEntity": "lin:ras_6759c56b11d4d829"
+  },
+  "_:d-b13ba53a-fa27-4cb8-a53f-605c1e647931-1-1-ee7545": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:generatedEntity": "lin:ras_c5e868f18d1cdd23",
+   "prov:generation": "lin:g-b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:usage": "lin:u-b13ba53a-fa27-4cb8-a53f-605c1e647931-1",
+   "prov:usedEntity": "lin:ras_161c205f4cee7545"
+  },
+  "_:d-b15aaf36-e972-4e9d-8470-27226d0d88e4-4-0-ea00ad": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b15aaf36-e972-4e9d-8470-27226d0d88e4",
+   "prov:generatedEntity": "lin:ras_3bfa194aa6b7b4cd",
+   "prov:generation": "lin:g-b15aaf36-e972-4e9d-8470-27226d0d88e4",
+   "prov:usage": "lin:u-b15aaf36-e972-4e9d-8470-27226d0d88e4-0",
+   "prov:usedEntity": "lin:ras_455325a5f7ea00ad"
+  },
+  "_:d-c0dde69c-d5be-4d25-9ece-c65de2bba9e4-4-0-c6f1f8": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:generatedEntity": "lin:ras_455325a5f7ea00ad",
+   "prov:generation": "lin:g-c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:usage": "lin:u-c0dde69c-d5be-4d25-9ece-c65de2bba9e4-0",
+   "prov:usedEntity": "lin:ras_1ec9641f55c6f1f8"
+  },
+  "_:d-c0dde69c-d5be-4d25-9ece-c65de2bba9e4-4-1-23d0cd": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:generatedEntity": "lin:ras_455325a5f7ea00ad",
+   "prov:generation": "lin:g-c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:usage": "lin:u-c0dde69c-d5be-4d25-9ece-c65de2bba9e4-1",
+   "prov:usedEntity": "lin:ras_52d1a4a0b723d0cd"
+  },
+  "_:d-c0f09a14-f7fc-423e-b3a3-c1ef3a040433-3-0-3c3417": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0f09a14-f7fc-423e-b3a3-c1ef3a040433",
+   "prov:generatedEntity": "lin:ras_9438645646037c29",
+   "prov:generation": "lin:g-c0f09a14-f7fc-423e-b3a3-c1ef3a040433",
+   "prov:usage": "lin:u-c0f09a14-f7fc-423e-b3a3-c1ef3a040433-0",
+   "prov:usedEntity": "lin:file_d2413485b53c3417"
+  },
+  "_:d-c92871e2-9c96-46ac-87d2-21cda618da5a-a-0-e44e88": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:generatedEntity": "lin:ras_e70dff7c7bc0aa78",
+   "prov:generation": "lin:g-c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:usage": "lin:u-c92871e2-9c96-46ac-87d2-21cda618da5a-0",
+   "prov:usedEntity": "lin:ras_18c6d5618ce44e88"
+  },
+  "_:d-c92871e2-9c96-46ac-87d2-21cda618da5a-a-1-de906b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:generatedEntity": "lin:ras_e70dff7c7bc0aa78",
+   "prov:generation": "lin:g-c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:usage": "lin:u-c92871e2-9c96-46ac-87d2-21cda618da5a-1",
+   "prov:usedEntity": "lin:ras_40994df7dede906b"
+  },
+  "_:d-d3a475a2-9fc2-4a3f-af27-d625924f6de8-8-0-32dc2b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:generatedEntity": "lin:ras_0115dfc121bc6a29",
+   "prov:generation": "lin:g-d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:usage": "lin:u-d3a475a2-9fc2-4a3f-af27-d625924f6de8-0",
+   "prov:usedEntity": "lin:ras_64978a38b532dc2b"
+  },
+  "_:d-d3a475a2-9fc2-4a3f-af27-d625924f6de8-8-1-61581b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:generatedEntity": "lin:ras_0115dfc121bc6a29",
+   "prov:generation": "lin:g-d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:usage": "lin:u-d3a475a2-9fc2-4a3f-af27-d625924f6de8-1",
+   "prov:usedEntity": "lin:ras_ca7a896f6f61581b"
+  },
+  "_:d-d8673f44-84b9-45b0-bdea-be3adf5ab06c-c-0-491777": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d8673f44-84b9-45b0-bdea-be3adf5ab06c",
+   "prov:generatedEntity": "lin:ras_d87ef513981e3227",
+   "prov:generation": "lin:g-d8673f44-84b9-45b0-bdea-be3adf5ab06c",
+   "prov:usage": "lin:u-d8673f44-84b9-45b0-bdea-be3adf5ab06c-0",
+   "prov:usedEntity": "lin:ras_f62aee3b61491777"
+  },
+  "_:d-daccecd4-e550-4f77-80f1-0355eb00b922-2-0-33ee14": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:daccecd4-e550-4f77-80f1-0355eb00b922",
+   "prov:generatedEntity": "lin:ras_060786f3ec7a76ba",
+   "prov:generation": "lin:g-daccecd4-e550-4f77-80f1-0355eb00b922",
+   "prov:usage": "lin:u-daccecd4-e550-4f77-80f1-0355eb00b922-0",
+   "prov:usedEntity": "lin:ras_e0943dd02133ee14"
+  },
+  "_:d-dae55b5a-21f4-4f06-a460-b966c6137673-3-0-1e3227": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:generatedEntity": "lin:ras_6a5a9b416f6e0d48",
+   "prov:generation": "lin:g-dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:usage": "lin:u-dae55b5a-21f4-4f06-a460-b966c6137673-0",
+   "prov:usedEntity": "lin:ras_d87ef513981e3227"
+  },
+  "_:d-dae55b5a-21f4-4f06-a460-b966c6137673-3-1-de906b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:generatedEntity": "lin:ras_6a5a9b416f6e0d48",
+   "prov:generation": "lin:g-dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:usage": "lin:u-dae55b5a-21f4-4f06-a460-b966c6137673-1",
+   "prov:usedEntity": "lin:ras_40994df7dede906b"
+  },
+  "_:d-dcb75783-4d37-4516-b71e-30fbdbf04e80-0-0-24d49f": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dcb75783-4d37-4516-b71e-30fbdbf04e80",
+   "prov:generatedEntity": "lin:ras_673b55216027b131",
+   "prov:generation": "lin:g-dcb75783-4d37-4516-b71e-30fbdbf04e80",
+   "prov:usage": "lin:u-dcb75783-4d37-4516-b71e-30fbdbf04e80-0",
+   "prov:usedEntity": "lin:file_c1247f584b24d49f"
+  },
+  "_:d-e229d15a-19ff-4986-a8d0-b5400da04e12-2-0-f3cd1b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e229d15a-19ff-4986-a8d0-b5400da04e12",
+   "prov:generatedEntity": "lin:ras_8a4c27e85ee2c5ab",
+   "prov:generation": "lin:g-e229d15a-19ff-4986-a8d0-b5400da04e12",
+   "prov:usage": "lin:u-e229d15a-19ff-4986-a8d0-b5400da04e12-0",
+   "prov:usedEntity": "lin:ras_9cced0a708f3cd1b"
+  },
+  "_:d-e86145ec-5b74-4f50-b71e-1867d98c90ca-a-0-38daf5": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:generatedEntity": "lin:ras_66a9099920ac2634",
+   "prov:generation": "lin:g-e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:usage": "lin:u-e86145ec-5b74-4f50-b71e-1867d98c90ca-0",
+   "prov:usedEntity": "lin:ras_371918aa9c38daf5"
+  },
+  "_:d-e86145ec-5b74-4f50-b71e-1867d98c90ca-a-1-40386a": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:generatedEntity": "lin:ras_66a9099920ac2634",
+   "prov:generation": "lin:g-e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:usage": "lin:u-e86145ec-5b74-4f50-b71e-1867d98c90ca-1",
+   "prov:usedEntity": "lin:ras_2fc20c145d40386a"
+  },
+  "_:d-e9728d1d-8171-43cc-a6e2-301773b9137e-e-0-2a33ef": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e9728d1d-8171-43cc-a6e2-301773b9137e",
+   "prov:generatedEntity": "lin:ras_880413a3605ea226",
+   "prov:generation": "lin:g-e9728d1d-8171-43cc-a6e2-301773b9137e",
+   "prov:usage": "lin:u-e9728d1d-8171-43cc-a6e2-301773b9137e-0",
+   "prov:usedEntity": "lin:ras_afa76b401e2a33ef"
+  },
+  "_:d-ed459235-daf0-4de0-9a04-b7788073cce5-5-0-6e0d48": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:generatedEntity": "lin:ras_afa76b401e2a33ef",
+   "prov:generation": "lin:g-ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:usage": "lin:u-ed459235-daf0-4de0-9a04-b7788073cce5-0",
+   "prov:usedEntity": "lin:ras_6a5a9b416f6e0d48"
+  },
+  "_:d-ed459235-daf0-4de0-9a04-b7788073cce5-5-1-ac2634": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:generatedEntity": "lin:ras_afa76b401e2a33ef",
+   "prov:generation": "lin:g-ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:usage": "lin:u-ed459235-daf0-4de0-9a04-b7788073cce5-1",
+   "prov:usedEntity": "lin:ras_66a9099920ac2634"
+  },
+  "_:d-ed9283eb-36bd-44ca-bef0-43f5c1fae125-5-0-e2c5ab": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed9283eb-36bd-44ca-bef0-43f5c1fae125",
+   "prov:generatedEntity": "lin:ras_40994df7dede906b",
+   "prov:generation": "lin:g-ed9283eb-36bd-44ca-bef0-43f5c1fae125",
+   "prov:usage": "lin:u-ed9283eb-36bd-44ca-bef0-43f5c1fae125-0",
+   "prov:usedEntity": "lin:ras_8a4c27e85ee2c5ab"
+  },
+  "_:d-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330-0-0-5d6cee": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:generatedEntity": "lin:ras_e0943dd02133ee14",
+   "prov:generation": "lin:g-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:usage": "lin:u-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330-0",
+   "prov:usedEntity": "lin:ras_a44bc39dbd5d6cee"
+  },
+  "_:d-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330-0-1-bc6a29": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:generatedEntity": "lin:ras_e0943dd02133ee14",
+   "prov:generation": "lin:g-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:usage": "lin:u-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330-1",
+   "prov:usedEntity": "lin:ras_0115dfc121bc6a29"
+  },
+  "_:d-f603fb34-a5ea-4ad3-aee2-037f043d13a4-4-0-2a33ef": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:generatedEntity": "lin:json_960ab284bc18c987",
+   "prov:generation": "lin:g-f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:usage": "lin:u-f603fb34-a5ea-4ad3-aee2-037f043d13a4-0",
+   "prov:usedEntity": "lin:ras_afa76b401e2a33ef"
+  },
+  "_:d-f603fb34-a5ea-4ad3-aee2-037f043d13a4-4-1-5ea226": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:generatedEntity": "lin:json_960ab284bc18c987",
+   "prov:generation": "lin:g-f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:usage": "lin:u-f603fb34-a5ea-4ad3-aee2-037f043d13a4-1",
+   "prov:usedEntity": "lin:ras_880413a3605ea226"
+  },
+  "_:d-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4-4-0-1211ff": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:generatedEntity": "lin:ras_7ce02d7cad8e7557",
+   "prov:generation": "lin:g-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:usage": "lin:u-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4-0",
+   "prov:usedEntity": "lin:ras_6ec6d774fe1211ff"
+  },
+  "_:d-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4-4-1-db92b9": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:generatedEntity": "lin:ras_7ce02d7cad8e7557",
+   "prov:generation": "lin:g-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:usage": "lin:u-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4-1",
+   "prov:usedEntity": "lin:ras_64749d67c9db92b9"
+  },
+  "_:meta0": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_ce87b9555d84425e",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_32UQU_20210722_0_L2A"
+  },
+  "_:meta10": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_7115c0a890f4351c",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_32UQU_20210722_0_L2A"
+  },
+  "_:meta126": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_c4c7ffa82aee2bc1",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_33UUP_20210722_1_L2A"
+  },
+  "_:meta132": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_c1247f584b24d49f",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_33UUP_20210722_1_L2A"
+  },
+  "_:meta138": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_081ed5c515fbbaf0",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_33UUP_20210722_1_L2A"
+  },
+  "_:meta217": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_8b218b63290d4977",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_32UQU_20210722_1_L2A"
+  },
+  "_:meta223": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_8e3556213accc9f6",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_32UQU_20210722_1_L2A"
+  },
+  "_:meta229": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_5de8383d16936bf2",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_32UQU_20210722_1_L2A"
+  },
+  "_:meta49": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_d2413485b53c3417",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_33UUP_20210722_0_L2A"
+  },
+  "_:meta5": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_189fe0d4f8a60595",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_32UQU_20210722_0_L2A"
+  },
+  "_:meta54": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_ea49ff1d4fe67527",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_33UUP_20210722_0_L2A"
+  },
+  "_:meta59": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:file_236867988f502c1b",
+   "prov:type": "lin:CatalogueCopy",
+   "prov:usedEntity": "lin:item_S2A_33UUP_20210722_0_L2A"
+  },
+  "_:rev131": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_56f9c6e30b87553c",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_9438645646037c29"
+  },
+  "_:rev137": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_673b55216027b131",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_1ec9641f55c6f1f8"
+  },
+  "_:rev143": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_c3b7937f51363162",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_170e1006f1f4ec84"
+  },
+  "_:rev156": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_9cced0a708f3cd1b",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_955daa034640c2ac"
+  },
+  "_:rev161": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_8a4c27e85ee2c5ab",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_bb3b9297ef20116e"
+  },
+  "_:rev166": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_40994df7dede906b",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_50fc2f2490d4cace"
+  },
+  "_:rev173": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_01b1f0a508113977",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_455325a5f7ea00ad"
+  },
+  "_:rev178": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_c7c4c2c9d8744bf4",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_3bfa194aa6b7b4cd"
+  },
+  "_:rev183": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_2fc20c145d40386a",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_08ce8fbf851b2d41"
+  },
+  "_:rev190": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_e70dff7c7bc0aa78",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_6ec6d774fe1211ff"
+  },
+  "_:rev197": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_fe96cd94dc43e9a3",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_64749d67c9db92b9"
+  },
+  "_:rev204": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_4c7d360a16143236",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_7ce02d7cad8e7557"
+  },
+  "_:rev209": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_183694cd8ce6dd4f",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_26b7a4be29cdebaf"
+  },
+  "_:rev216": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:json_c525aaa97e4c2266",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:json_a4bbb216ece6d75c"
+  },
+  "_:rev222": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_6759c56b11d4d829",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_ca7a896f6f61581b"
+  },
+  "_:rev228": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_3dae71e51dbc42d5",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_a44bc39dbd5d6cee"
+  },
+  "_:rev234": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_2b5af5e2258d7636",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_64978a38b532dc2b"
+  },
+  "_:rev241": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_161c205f4cee7545",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_0115dfc121bc6a29"
+  },
+  "_:rev248": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_c5e868f18d1cdd23",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_ad8773dc7a5ac57b"
+  },
+  "_:rev253": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_f62aee3b61491777",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_c8f381a85024a37b"
+  },
+  "_:rev258": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_d87ef513981e3227",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_18c6d5618ce44e88"
+  },
+  "_:rev265": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_00a4d87286960e1b",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_e0943dd02133ee14"
+  },
+  "_:rev270": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_e2a062a53d978ec0",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_060786f3ec7a76ba"
+  },
+  "_:rev275": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_371918aa9c38daf5",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_ea2ce9b8cb202c90"
+  },
+  "_:rev282": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_6a5a9b416f6e0d48",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_e70dff7c7bc0aa78"
+  },
+  "_:rev289": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_66a9099920ac2634",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_fe96cd94dc43e9a3"
+  },
+  "_:rev296": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_afa76b401e2a33ef",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_4c7d360a16143236"
+  },
+  "_:rev301": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:ras_880413a3605ea226",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:ras_183694cd8ce6dd4f"
+  },
+  "_:rev308": {
+   "lin:evidence": "observed",
+   "prov:generatedEntity": "lin:json_960ab284bc18c987",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:json_c525aaa97e4c2266"
+  },
+  "_:rev309": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:item_S2A_32UQU_20210722_1_L2A",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:item_S2A_32UQU_20210722_0_L2A"
+  },
+  "_:rev310": {
+   "lin:evidence": "metadata",
+   "prov:generatedEntity": "lin:item_S2A_33UUP_20210722_1_L2A",
+   "prov:type": "prov:Revision",
+   "prov:usedEntity": "lin:item_S2A_33UUP_20210722_0_L2A"
+  }
+ },
+ "wasGeneratedBy": {
+  "lin:g-13907390-2d38-4b00-ae82-af93d0794cb9": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13907390-2d38-4b00-ae82-af93d0794cb9",
+   "prov:entity": "lin:ras_50fc2f2490d4cace",
+   "prov:time": "2026-12-30T17:21:40.248832Z"
+  },
+  "lin:g-13f16aa7-46fe-4b73-b84b-2b0d5fca43b8": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:13f16aa7-46fe-4b73-b84b-2b0d5fca43b8",
+   "prov:entity": "lin:ras_64749d67c9db92b9",
+   "prov:time": "2026-12-30T17:21:40.355090Z"
+  },
+  "lin:g-15032305-a233-4aa4-935d-92410713f0a1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:15032305-a233-4aa4-935d-92410713f0a1",
+   "prov:entity": "lin:ras_c3b7937f51363162",
+   "prov:time": "2026-12-30T17:21:40.420781Z"
+  },
+  "lin:g-2011a1be-8398-4143-92e2-8ed430468188": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2011a1be-8398-4143-92e2-8ed430468188",
+   "prov:entity": "lin:ras_4c7d360a16143236",
+   "prov:time": "2026-12-30T17:21:40.535159Z"
+  },
+  "lin:g-212ec59e-e36e-48f5-88e8-c112de57b023": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:212ec59e-e36e-48f5-88e8-c112de57b023",
+   "prov:entity": "lin:ras_e2a062a53d978ec0",
+   "prov:time": "2026-12-30T17:21:40.752403Z"
+  },
+  "lin:g-22ed5cd2-90bd-4e98-a457-69107f23be83": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:22ed5cd2-90bd-4e98-a457-69107f23be83",
+   "prov:entity": "lin:ras_6ec6d774fe1211ff",
+   "prov:time": "2026-12-30T17:21:40.306478Z"
+  },
+  "lin:g-2b2db22e-4a04-43e1-9a16-dcd2a0f72641": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b2db22e-4a04-43e1-9a16-dcd2a0f72641",
+   "prov:entity": "lin:ras_3dae71e51dbc42d5",
+   "prov:time": "2026-12-30T17:21:40.582750Z"
+  },
+  "lin:g-2b4bc4ef-ec87-41ed-813e-0a9cd663d76b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b4bc4ef-ec87-41ed-813e-0a9cd663d76b",
+   "prov:entity": "lin:ras_9cced0a708f3cd1b",
+   "prov:time": "2026-12-30T17:21:40.444711Z"
+  },
+  "lin:g-2b8e7760-5409-41a8-9da4-6367af5697b0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2b8e7760-5409-41a8-9da4-6367af5697b0",
+   "prov:entity": "lin:ras_52d1a4a0b723d0cd.2",
+   "prov:time": "2026-12-30T17:21:40.435325Z"
+  },
+  "lin:g-2e882bfb-5e99-4ae6-a081-ad9236a2709c": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:2e882bfb-5e99-4ae6-a081-ad9236a2709c",
+   "prov:entity": "lin:ras_01b1f0a508113977",
+   "prov:time": "2026-12-30T17:21:40.474836Z"
+  },
+  "lin:g-30632219-d5e6-4cab-93ea-3d3749c73755": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:30632219-d5e6-4cab-93ea-3d3749c73755",
+   "prov:entity": "lin:ras_955daa034640c2ac",
+   "prov:time": "2026-12-30T17:21:40.215448Z"
+  },
+  "lin:g-32a90b58-6f97-4112-903a-71615111d1b3": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:32a90b58-6f97-4112-903a-71615111d1b3",
+   "prov:entity": "lin:ras_64978a38b532dc2b",
+   "prov:time": "2026-12-30T17:21:39.929674Z"
+  },
+  "lin:g-39e60491-2c72-43a2-832a-afbd2bdb791f": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:39e60491-2c72-43a2-832a-afbd2bdb791f",
+   "prov:entity": "lin:ras_18c6d5618ce44e88",
+   "prov:time": "2026-12-30T17:21:40.091745Z"
+  },
+  "lin:g-3a8e4e12-0fde-4d46-adab-078387985cb9": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3a8e4e12-0fde-4d46-adab-078387985cb9",
+   "prov:entity": "lin:ras_371918aa9c38daf5",
+   "prov:time": "2026-12-30T17:21:40.765067Z"
+  },
+  "lin:g-3ea75166-54cc-4018-bcfe-b236a66438ee": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3ea75166-54cc-4018-bcfe-b236a66438ee",
+   "prov:entity": "lin:ras_56f9c6e30b87553c",
+   "prov:time": "2026-12-30T17:21:40.398269Z"
+  },
+  "lin:g-3f681586-8f86-4735-897f-5ac02104552b": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:3f681586-8f86-4735-897f-5ac02104552b",
+   "prov:entity": "lin:ras_00a4d87286960e1b",
+   "prov:time": "2026-12-30T17:21:40.733013Z"
+  },
+  "lin:g-4c3730c1-c848-4689-9c9b-c7980a8768a1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:4c3730c1-c848-4689-9c9b-c7980a8768a1",
+   "prov:entity": "lin:ras_a44bc39dbd5d6cee",
+   "prov:time": "2026-12-30T17:21:39.921946Z"
+  },
+  "lin:g-50a9c6e7-c054-48a2-b068-0b77e11ef301": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50a9c6e7-c054-48a2-b068-0b77e11ef301",
+   "prov:entity": "lin:ras_26b7a4be29cdebaf",
+   "prov:time": "2026-12-30T17:21:40.380668Z"
+  },
+  "lin:g-50f77ccb-2c25-42b2-8116-cbafae33c1ec": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:50f77ccb-2c25-42b2-8116-cbafae33c1ec",
+   "prov:entity": "lin:ras_6759c56b11d4d829",
+   "prov:time": "2026-12-30T17:21:40.564623Z"
+  },
+  "lin:g-5972e4d4-8640-4d8b-a5fd-042b1732713d": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5972e4d4-8640-4d8b-a5fd-042b1732713d",
+   "prov:entity": "lin:ras_bb3b9297ef20116e",
+   "prov:time": "2026-12-30T17:21:40.241961Z"
+  },
+  "lin:g-5e86454f-ed64-4c3a-a7aa-6e3d220404f3": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:5e86454f-ed64-4c3a-a7aa-6e3d220404f3",
+   "prov:entity": "lin:ras_170e1006f1f4ec84",
+   "prov:time": "2026-12-30T17:21:40.197155Z"
+  },
+  "lin:g-6ae64418-7619-4418-b05a-7574ab3c5ab0": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6ae64418-7619-4418-b05a-7574ab3c5ab0",
+   "prov:entity": "lin:ras_1ec9641f55c6f1f8",
+   "prov:time": "2026-12-30T17:21:40.186857Z"
+  },
+  "lin:g-6d76bf3e-e212-4c10-bb92-db696a64446a": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:6d76bf3e-e212-4c10-bb92-db696a64446a",
+   "prov:entity": "lin:ras_183694cd8ce6dd4f",
+   "prov:time": "2026-12-30T17:21:40.540816Z"
+  },
+  "lin:g-7046634e-f2e7-413c-8f9b-75da09ee0c1d": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:7046634e-f2e7-413c-8f9b-75da09ee0c1d",
+   "prov:entity": "lin:ras_2fc20c145d40386a",
+   "prov:time": "2026-12-30T17:21:40.498069Z"
+  },
+  "lin:g-77cb655f-f1b0-49b5-91dd-f7c3f6c644de": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:77cb655f-f1b0-49b5-91dd-f7c3f6c644de",
+   "prov:entity": "lin:json_c525aaa97e4c2266",
+   "prov:time": "2026-12-30T17:21:40.543133Z"
+  },
+  "lin:g-877904fc-f3df-4c34-8bbc-d7d218f8cdfa": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:877904fc-f3df-4c34-8bbc-d7d218f8cdfa",
+   "prov:entity": "lin:ras_ad8773dc7a5ac57b",
+   "prov:time": "2026-12-30T17:21:39.971222Z"
+  },
+  "lin:g-90ba19a6-681d-4d00-8766-522523b74ba1": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:90ba19a6-681d-4d00-8766-522523b74ba1",
+   "prov:entity": "lin:json_a4bbb216ece6d75c",
+   "prov:time": "2026-12-30T17:21:40.385192Z"
+  },
+  "lin:g-94b75e92-e0af-4bbd-8b80-061c8a9d2a6f": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:94b75e92-e0af-4bbd-8b80-061c8a9d2a6f",
+   "prov:entity": "lin:ras_f62aee3b61491777",
+   "prov:time": "2026-12-30T17:21:40.680691Z"
+  },
+  "lin:g-958413ef-4acd-4826-8200-c2c1e155ee06": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:958413ef-4acd-4826-8200-c2c1e155ee06",
+   "prov:entity": "lin:ras_fe96cd94dc43e9a3",
+   "prov:time": "2026-12-30T17:21:40.522389Z"
+  },
+  "lin:g-a06ba72f-8061-4422-b884-9ba7f555f2d7": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a06ba72f-8061-4422-b884-9ba7f555f2d7",
+   "prov:entity": "lin:ras_ca7a896f6f61581b",
+   "prov:time": "2026-12-30T17:21:39.898586Z"
+  },
+  "lin:g-a49469fa-5d89-4666-8bfa-f08bec122a56": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a49469fa-5d89-4666-8bfa-f08bec122a56",
+   "prov:entity": "lin:ras_52d1a4a0b723d0cd",
+   "prov:time": "2026-12-30T17:21:40.205592Z"
+  },
+  "lin:g-a6613ecd-bcb0-49ed-bce9-61b0f3e56e91": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a6613ecd-bcb0-49ed-bce9-61b0f3e56e91",
+   "prov:entity": "lin:ras_08ce8fbf851b2d41",
+   "prov:time": "2026-12-30T17:21:40.288616Z"
+  },
+  "lin:g-a7f535db-9d0c-4411-992a-e23079729e16": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a7f535db-9d0c-4411-992a-e23079729e16",
+   "prov:entity": "lin:ras_c8f381a85024a37b",
+   "prov:time": "2026-12-30T17:21:40.069269Z"
+  },
+  "lin:g-a9859b03-e27b-4c2b-b9cf-ce4782d3c045": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9859b03-e27b-4c2b-b9cf-ce4782d3c045",
+   "prov:entity": "lin:ras_ea2ce9b8cb202c90",
+   "prov:time": "2026-12-30T17:21:40.158490Z"
+  },
+  "lin:g-a9a25ab3-c804-437e-80ef-fa1444ead0e7": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:a9a25ab3-c804-437e-80ef-fa1444ead0e7",
+   "prov:entity": "lin:ras_161c205f4cee7545",
+   "prov:time": "2026-12-30T17:21:40.628673Z"
+  },
+  "lin:g-adeba777-3267-493c-81b4-32ee6c3fa4c7": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:adeba777-3267-493c-81b4-32ee6c3fa4c7",
+   "prov:entity": "lin:ras_2b5af5e2258d7636",
+   "prov:time": "2026-12-30T17:21:40.591790Z"
+  },
+  "lin:g-afbb4c4c-0699-47b9-beed-69b61bff8dbc": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:afbb4c4c-0699-47b9-beed-69b61bff8dbc",
+   "prov:entity": "lin:ras_c7c4c2c9d8744bf4",
+   "prov:time": "2026-12-30T17:21:40.487775Z"
+  },
+  "lin:g-b13ba53a-fa27-4cb8-a53f-605c1e647931": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b13ba53a-fa27-4cb8-a53f-605c1e647931",
+   "prov:entity": "lin:ras_c5e868f18d1cdd23",
+   "prov:time": "2026-12-30T17:21:40.659707Z"
+  },
+  "lin:g-b15aaf36-e972-4e9d-8470-27226d0d88e4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:b15aaf36-e972-4e9d-8470-27226d0d88e4",
+   "prov:entity": "lin:ras_3bfa194aa6b7b4cd",
+   "prov:time": "2026-12-30T17:21:40.278460Z"
+  },
+  "lin:g-c0dde69c-d5be-4d25-9ece-c65de2bba9e4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0dde69c-d5be-4d25-9ece-c65de2bba9e4",
+   "prov:entity": "lin:ras_455325a5f7ea00ad",
+   "prov:time": "2026-12-30T17:21:40.255826Z"
+  },
+  "lin:g-c0f09a14-f7fc-423e-b3a3-c1ef3a040433": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c0f09a14-f7fc-423e-b3a3-c1ef3a040433",
+   "prov:entity": "lin:ras_9438645646037c29",
+   "prov:time": "2026-12-30T17:21:40.174023Z"
+  },
+  "lin:g-c92871e2-9c96-46ac-87d2-21cda618da5a": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:c92871e2-9c96-46ac-87d2-21cda618da5a",
+   "prov:entity": "lin:ras_e70dff7c7bc0aa78",
+   "prov:time": "2026-12-30T17:21:40.510359Z"
+  },
+  "lin:g-d3a475a2-9fc2-4a3f-af27-d625924f6de8": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d3a475a2-9fc2-4a3f-af27-d625924f6de8",
+   "prov:entity": "lin:ras_0115dfc121bc6a29",
+   "prov:time": "2026-12-30T17:21:39.948748Z"
+  },
+  "lin:g-d8673f44-84b9-45b0-bdea-be3adf5ab06c": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:d8673f44-84b9-45b0-bdea-be3adf5ab06c",
+   "prov:entity": "lin:ras_d87ef513981e3227",
+   "prov:time": "2026-12-30T17:21:40.693120Z"
+  },
+  "lin:g-daccecd4-e550-4f77-80f1-0355eb00b922": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:daccecd4-e550-4f77-80f1-0355eb00b922",
+   "prov:entity": "lin:ras_060786f3ec7a76ba",
+   "prov:time": "2026-12-30T17:21:40.148497Z"
+  },
+  "lin:g-dae55b5a-21f4-4f06-a460-b966c6137673": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dae55b5a-21f4-4f06-a460-b966c6137673",
+   "prov:entity": "lin:ras_6a5a9b416f6e0d48",
+   "prov:time": "2026-12-30T17:21:40.775643Z"
+  },
+  "lin:g-dcb75783-4d37-4516-b71e-30fbdbf04e80": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:dcb75783-4d37-4516-b71e-30fbdbf04e80",
+   "prov:entity": "lin:ras_673b55216027b131",
+   "prov:time": "2026-12-30T17:21:40.414040Z"
+  },
+  "lin:g-e229d15a-19ff-4986-a8d0-b5400da04e12": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e229d15a-19ff-4986-a8d0-b5400da04e12",
+   "prov:entity": "lin:ras_8a4c27e85ee2c5ab",
+   "prov:time": "2026-12-30T17:21:40.461035Z"
+  },
+  "lin:g-e86145ec-5b74-4f50-b71e-1867d98c90ca": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e86145ec-5b74-4f50-b71e-1867d98c90ca",
+   "prov:entity": "lin:ras_66a9099920ac2634",
+   "prov:time": "2026-12-30T17:21:40.788316Z"
+  },
+  "lin:g-e9728d1d-8171-43cc-a6e2-301773b9137e": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:e9728d1d-8171-43cc-a6e2-301773b9137e",
+   "prov:entity": "lin:ras_880413a3605ea226",
+   "prov:time": "2026-12-30T17:21:40.824720Z"
+  },
+  "lin:g-ed459235-daf0-4de0-9a04-b7788073cce5": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed459235-daf0-4de0-9a04-b7788073cce5",
+   "prov:entity": "lin:ras_afa76b401e2a33ef",
+   "prov:time": "2026-12-30T17:21:40.798938Z"
+  },
+  "lin:g-ed9283eb-36bd-44ca-bef0-43f5c1fae125": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:ed9283eb-36bd-44ca-bef0-43f5c1fae125",
+   "prov:entity": "lin:ras_40994df7dede906b",
+   "prov:time": "2026-12-30T17:21:40.467830Z"
+  },
+  "lin:g-f3ea0d75-8a2c-42db-a1d2-82eb59f2a330": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f3ea0d75-8a2c-42db-a1d2-82eb59f2a330",
+   "prov:entity": "lin:ras_e0943dd02133ee14",
+   "prov:time": "2026-12-30T17:21:40.129773Z"
+  },
+  "lin:g-f603fb34-a5ea-4ad3-aee2-037f043d13a4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:f603fb34-a5ea-4ad3-aee2-037f043d13a4",
+   "prov:entity": "lin:json_960ab284bc18c987",
+   "prov:time": "2026-12-30T17:21:40.835989Z"
+  },
+  "lin:g-fb36854f-6a9e-4d96-9b85-8d127f9cc1c4": {
+   "lin:evidence": "observed",
+   "prov:activity": "lin:fb36854f-6a9e-4d96-9b85-8d127f9cc1c4",
+   "prov:entity": "lin:ras_7ce02d7cad8e7557",
+   "prov:time": "2026-12-30T17:21:40.375010Z"
+  }
+ }
+}

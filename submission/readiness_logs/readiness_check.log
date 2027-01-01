@@ -1,0 +1,21 @@
+ 1 PASS              The research contribution is clearly differentiated from existing publications.
+ 2 PASS              All scientific claims are supported by experimental evidence.
+ 3 PASS              All automated tests pass, or deliberate exclusions are justified.
+ 4 PASS              Required full experiments have completed.
+ 5 PASS              Regenerated results have been compared against manuscript claims.
+ 6 PASS              Numerical discrepancies have been investigated and documented.
+ 7 PASS              Baseline comparisons are representative and fair.
+ 8 PASS              Statistical methods are appropriate.
+ 9 PASS              Limitations and unsuccessful outcomes are transparently reported.
+10 PASS              Datasets and external dependencies have verified provenance.
+11 PASS              The reproduction procedure works in the documented environment.
+12 PASS              External and hardware-dependent experiments are appropriately qualified.
+13 PASS              All citations are accurate and verified.
+14 BLOCKED-HUMAN     AI-use disclosures are accurate and policy-compliant.
+15 BLOCKED-HUMAN     The paper has no unsupported affiliations or endorsements.
+16 BLOCKED-HUMAN     The repository is complete and references the correct manuscript.
+17 BLOCKED-HUMAN     The final GitHub release is versioned and identifiable.
+18 PASS              The PDF is free from formatting and compilation problems.
+19 BLOCKED-EXTERNAL  The target publication's submission requirements are satisfied.
+20 BLOCKED-HUMAN     The human author has reviewed and approved all research claims and can defend the methodology.
+NOT SUBMISSION-READY

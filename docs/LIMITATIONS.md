@@ -6,14 +6,25 @@ These limits apply to the code, the measurements and the paper.
    shape (layered, acyclic, uniform fan-in, bounded depth) and arrival behaviour are modeled, not
    observed. Result sizes of lineage queries are small (tens to hundreds of versions) except in the
    deep and high-fan-in sweeps, and absolute latencies depend on that.
-2. **Embedded stores in one runtime.** The "graph" store is a pure-Python adjacency-list structure; the
+2. **Stores and runtimes.** The "graph" store is a pure-Python adjacency-list structure; the
    baselines are SQLite, rdflib and Oxigraph called from Python. Differences mix data model, storage engine, language runtime
    and durability: the graph store and rdflib are memory-only, the SQLite file and Oxigraph disk variants are durable and
    were read warm. SPARQL property paths cannot check labels per step, so the SPARQL engines run over materialized
-   per-principal views, and their latency depends strongly on how the query is written. The study
-   does not include a database server, a property-graph store or a document store.
-3. **Single machine, single process, no concurrency.** Timings come from one laptop-class machine, with
-   no concurrent writers or readers, and no network.
+   per-principal views, and their latency depends strongly on how the query is written. Two SPARQL servers
+   (Oxigraph server and Apache Jena GeoSPARQL Fuseki on TDB2) were run as local processes on the same machine, over
+   loopback HTTP, with the same N-Quads data and the same query text. No property-graph server, relational server
+   (for example PostGIS) or document store was run, and no server was tuned beyond defaults (Fuseki heap 2 GiB).
+   Oxigraph has no GeoSPARQL functions, so its spatial answers are refined in the client. Neither server enforced
+   access control in the configuration used: per-principal isolation is the client choosing its named graph, and a
+   client that names no graph reads every view. Fuseki's own per-graph access control needs user credentials, which
+   this study does not use, and was not evaluated.
+3. **Single machine; limited concurrency; no cold cache.** Timings come from one laptop-class machine and no
+   network beyond loopback. Concurrency is up to eight client threads in one Python process (the graph store,
+   SQLite and embedded Oxigraph share its interpreter lock) and one writer with four readers; it is a correctness test
+   and a small throughput sweep, not a load test. "First" latencies are the first query after restarting a server or
+   reopening a store; the operating-system page cache was not dropped, so no result is a cold-cache result. Latency of
+   every engine also depends on client idle time between requests (measured separately), which the warm protocol does
+   not control, and the server run shared the machine with other workloads (load averages in `results/manifest.json`).
 4. **Relational baseline is one design.** One schema (typed edge table, two covering indexes, R-tree
    for extents) and recursive common table expressions. Other relational designs (closure tables,
    materialized derivation edges, path enumeration) may behave differently.
@@ -41,4 +52,8 @@ These limits apply to the code, the measurements and the paper.
 12. **Timing.** Queries are timed with shuffled engine order and repeated runs, on a shared laptop without CPU pinning.
 13. **Call cost and the SQL ratio.** The graph-over-SQLite latency ratio mixes data model, language runtime and durability. A call-cost study with in-memory and file-backed SQLite and two trivial statements shows that the fixed cost of a sqlite3 call (about 2 microseconds) does not explain the one-hop gap, but does not remove the confounding or decompose the rest; no server-based graph database was run.
 14. **A1 violations.** When edge labels do not dominate endpoint labels, deleting hidden events changes the incomplete flag but no result set in the measured runs; the leak is an existence signal.
-15. **Provenance of the numbers.** The code tree hash covers code and data, not the paper; the full run started from a clean committed tree.
+15. **Observed workflow is small.** The executed raster workflow is 25 steps over 12 windows of about 1 MB from one
+    sensing in two processing baselines, four runs, and a 3.7 by 2.8 km area. It shows that observed provenance can
+    drive exact reprocessing and be queried, not how a production processing system behaves. The policy labels on
+    its graph are modeled. Execution times are single observations, not benchmarks.
+16. **Provenance of the numbers.** The code tree hash covers code and data, not the paper; the full run started from a clean committed tree.

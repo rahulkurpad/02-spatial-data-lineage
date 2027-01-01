@@ -7,6 +7,7 @@ import sqlite3
 
 from . import geo
 from .model import (
+    SUPERSEDES,
     T_VERSION,
     USED,
     WAS_GENERATED_BY,
@@ -77,6 +78,16 @@ class SqlStore:
         if indexes:
             self.db.execute("CREATE INDEX idx_dst ON edges(dst,etype,src,level,conf)")
         self.db.execute("CREATE VIRTUAL TABLE nodes_rt USING rtree(id,minx,maxx,miny,maxy)")
+
+    @classmethod
+    def open_existing(cls, path: str, dedup: bool = True) -> "SqlStore":
+        """A second connection to an existing file database (no schema is created), e.g. one per reader thread."""
+        check_sqlite()
+        self = cls.__new__(cls)
+        self.dedup = dedup
+        self.db_path = path
+        self.db = sqlite3.connect(path, isolation_level=None, check_same_thread=False)
+        return self
 
     # ---------------------------------------------------------------- ingestion
     def ingest(self, ev: dict) -> bool:
@@ -206,6 +217,19 @@ class SqlStore:
         sql = (f"WITH RECURSIVE {cte} SELECT r.id FROM reach r JOIN nodes n ON n.id=r.id "
                "WHERE n.type=0 AND r.id<>:s")
         return {r[0] for r in self.db.execute(sql, self._args(vid, p, max_hops, min_conf))}
+
+    def versions(self, vid, p: Principal) -> set[int]:
+        """Versions linked to vid by visible supersedes edges in either direction, vid included."""
+        self._check_start(vid, p)
+        cc = self._comp_clause(p)
+        lab = (f"e.level<=:c AND (e.cm & :nm)=0 AND n.resolved=1 AND n.level<=:c{cc}" if p.enforce
+               else "n.resolved=1")
+        sql = (f"WITH RECURSIVE r(id) AS (SELECT :s "
+               f"UNION SELECT e.dst FROM r JOIN edges e ON e.src=r.id AND e.etype={SUPERSEDES} "
+               f"JOIN nodes n ON n.id=e.dst WHERE {lab} "
+               f"UNION SELECT e.src FROM r JOIN edges e ON e.dst=r.id AND e.etype={SUPERSEDES} "
+               f"JOIN nodes n ON n.id=e.src WHERE {lab}) SELECT id FROM r")
+        return {r[0] for r in self.db.execute(sql, self._args(vid, p, None, 0.0))}
 
     def path(self, src, dst, p: Principal, min_conf=0.0, cap: int = 400, early_stop: bool = True) -> list[int] | None:
         """Shortest dependency chain. early_stop=True reads the recursive queue lazily and stops at the target

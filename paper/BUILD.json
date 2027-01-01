@@ -2,12 +2,12 @@
   "engine": "tectonic 0.17.0",
   "pdfs": {
     "paper.pdf": {
-      "pages": 9,
-      "sha256": "e3fe77a27849109a94aa15bdf6747caf989453909fd2a509dda04f5bfaee85ba"
+      "pages": 10,
+      "sha256": "43da169f342064182d48e6ddd984ee76d3e054b0243cc7d4a5c00e5ebe62d970"
     },
     "supplement.pdf": {
-      "pages": 6,
-      "sha256": "ab6866ba2c89b70f3ca370d5f762a3894c238eb8b8649ce6a6d81249726f6466"
+      "pages": 9,
+      "sha256": "eaf6ea878693b301af42c2519257cd174b7462d0f665a89fd2ac88bcb4c62e5f"
     }
   }
 }

@@ -118,4 +118,27 @@ def environment() -> dict:
         "pyoxigraph": pyoxigraph.__version__,
         "eo_regions_manifest_sha256": _file_sha("data/eo_regions/MANIFEST.json"),
         "eo_traces_manifest_sha256": _file_sha("data/eo_traces/MANIFEST.json"),
+        "raster_inputs_manifest_sha256": _file_sha("data/raster_inputs/MANIFEST.json"),
+        **_optional_versions(),
     }
+
+
+def _optional_versions() -> dict:
+    out = {}
+    try:
+        import rasterio
+
+        out.update(rasterio=rasterio.__version__, gdal=rasterio.__gdal_version__)
+    except ImportError:
+        pass
+    try:
+        import psutil
+
+        out["psutil"] = psutil.__version__
+    except ImportError:
+        pass
+    from .. import servers
+
+    out["servers_available"] = {k: (v is None) for k, v in servers.available().items()}
+    out["java"] = servers.java_version()
+    return out

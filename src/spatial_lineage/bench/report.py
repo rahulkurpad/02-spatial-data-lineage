@@ -577,6 +577,11 @@ def build_report(out: Path, paper_dir: Path) -> None:
     regions = rr.summarize_regions(raw)
     stores = rr.summarize_stores(raw)
     rr.write_summaries(summ, regions, stores, wcsv)
+    from . import report_servers as rs
+
+    ras = rs.summarize_raster(raw)
+    srv = rs.summarize_servers(raw)
+    rs.write_summaries(summ, ras, srv, wcsv)
     pol, pol_total = summarize_policy(raw)
     wcsv(summ / "policy_summary.csv", pol)
     pred = summarize_predicate(raw)
@@ -619,6 +624,7 @@ def build_report(out: Path, paper_dir: Path) -> None:
         eo_wl = build_eo_workload()
         rx.fig_eo(eo_wl, eo_sum, figdir)
     rr.fig_regions(regions, figdir)
+    rs.fig_servers(srv, figdir)
     fig_faults(fa, ck, figdir)
     fig_ingest(ing, sto, figdir)
     fig_model(figdir)
@@ -629,4 +635,4 @@ def build_report(out: Path, paper_dir: Path) -> None:
     write_fragments(out, paper_dir, dict(lat=lat, spd=spd, sp=sp, sp_ratio=sp_ratio, pol=pol, pol_total=pol_total,
                                          pred=pred, fa=fa, ck=ck, ing=ing, sto=sto, gen=gen, agree=agree, fair=fair, callcost=cc,
                                          fair_ratio=fair_ratio, declass=declass, a1=a1, eo=eo_sum, regions=regions,
-                                         stores=stores))
+                                         stores=stores, raster=ras, servers=srv))

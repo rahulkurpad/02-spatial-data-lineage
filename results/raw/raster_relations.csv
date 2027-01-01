@@ -1,0 +1,312 @@
+run,relation,subject,object,evidence,note
+,wasDerivedFrom,file:ce87b9555d84425e,item:S2A_32UQU_20210722_0_L2A,metadata,file copied from the STAC item's asset window
+R1,used,a06ba72f-8061-4422-b884-9ba7f555f2d7,file:ce87b9555d84425e,observed,file
+R1,wasGeneratedBy,ras:ca7a896f6f61581b,a06ba72f-8061-4422-b884-9ba7f555f2d7,observed,
+R1,wasDerivedFrom,ras:ca7a896f6f61581b,file:ce87b9555d84425e,observed,
+R1,specializationOf,ras:ca7a896f6f61581b,in/32UQU/B04,observed,version 1
+,wasDerivedFrom,file:189fe0d4f8a60595,item:S2A_32UQU_20210722_0_L2A,metadata,file copied from the STAC item's asset window
+R1,used,4c3730c1-c848-4689-9c9b-c7980a8768a1,file:189fe0d4f8a60595,observed,file
+R1,wasGeneratedBy,ras:a44bc39dbd5d6cee,4c3730c1-c848-4689-9c9b-c7980a8768a1,observed,
+R1,wasDerivedFrom,ras:a44bc39dbd5d6cee,file:189fe0d4f8a60595,observed,
+R1,specializationOf,ras:a44bc39dbd5d6cee,in/32UQU/B08,observed,version 1
+,wasDerivedFrom,file:7115c0a890f4351c,item:S2A_32UQU_20210722_0_L2A,metadata,file copied from the STAC item's asset window
+R1,used,32a90b58-6f97-4112-903a-71615111d1b3,file:7115c0a890f4351c,observed,file
+R1,wasGeneratedBy,ras:64978a38b532dc2b,32a90b58-6f97-4112-903a-71615111d1b3,observed,
+R1,wasDerivedFrom,ras:64978a38b532dc2b,file:7115c0a890f4351c,observed,
+R1,specializationOf,ras:64978a38b532dc2b,in/32UQU/SCL,observed,version 1
+R1,used,d3a475a2-9fc2-4a3f-af27-d625924f6de8,ras:64978a38b532dc2b,observed,scl
+R1,used,d3a475a2-9fc2-4a3f-af27-d625924f6de8,ras:ca7a896f6f61581b,observed,like
+R1,wasGeneratedBy,ras:0115dfc121bc6a29,d3a475a2-9fc2-4a3f-af27-d625924f6de8,observed,
+R1,wasDerivedFrom,ras:0115dfc121bc6a29,ras:64978a38b532dc2b,observed,
+R1,wasDerivedFrom,ras:0115dfc121bc6a29,ras:ca7a896f6f61581b,observed,
+R1,specializationOf,ras:0115dfc121bc6a29,mask/32UQU,observed,version 1
+R1,used,877904fc-f3df-4c34-8bbc-d7d218f8cdfa,ras:ca7a896f6f61581b,observed,band
+R1,used,877904fc-f3df-4c34-8bbc-d7d218f8cdfa,ras:0115dfc121bc6a29,observed,mask
+R1,wasGeneratedBy,ras:ad8773dc7a5ac57b,877904fc-f3df-4c34-8bbc-d7d218f8cdfa,observed,
+R1,wasDerivedFrom,ras:ad8773dc7a5ac57b,ras:ca7a896f6f61581b,observed,
+R1,wasDerivedFrom,ras:ad8773dc7a5ac57b,ras:0115dfc121bc6a29,observed,
+R1,specializationOf,ras:ad8773dc7a5ac57b,refl/32UQU/B04,observed,version 1
+R1,used,a7f535db-9d0c-4411-992a-e23079729e16,ras:ad8773dc7a5ac57b,observed,src
+R1,wasGeneratedBy,ras:c8f381a85024a37b,a7f535db-9d0c-4411-992a-e23079729e16,observed,
+R1,wasDerivedFrom,ras:c8f381a85024a37b,ras:ad8773dc7a5ac57b,observed,
+R1,specializationOf,ras:c8f381a85024a37b,warp/32UQU/B04,observed,version 1
+R1,used,39e60491-2c72-43a2-832a-afbd2bdb791f,ras:c8f381a85024a37b,observed,src
+R1,wasGeneratedBy,ras:18c6d5618ce44e88,39e60491-2c72-43a2-832a-afbd2bdb791f,observed,
+R1,wasDerivedFrom,ras:18c6d5618ce44e88,ras:c8f381a85024a37b,observed,
+R1,specializationOf,ras:18c6d5618ce44e88,clip/32UQU/B04,observed,version 1
+R1,used,f3ea0d75-8a2c-42db-a1d2-82eb59f2a330,ras:a44bc39dbd5d6cee,observed,band
+R1,used,f3ea0d75-8a2c-42db-a1d2-82eb59f2a330,ras:0115dfc121bc6a29,observed,mask
+R1,wasGeneratedBy,ras:e0943dd02133ee14,f3ea0d75-8a2c-42db-a1d2-82eb59f2a330,observed,
+R1,wasDerivedFrom,ras:e0943dd02133ee14,ras:a44bc39dbd5d6cee,observed,
+R1,wasDerivedFrom,ras:e0943dd02133ee14,ras:0115dfc121bc6a29,observed,
+R1,specializationOf,ras:e0943dd02133ee14,refl/32UQU/B08,observed,version 1
+R1,used,daccecd4-e550-4f77-80f1-0355eb00b922,ras:e0943dd02133ee14,observed,src
+R1,wasGeneratedBy,ras:060786f3ec7a76ba,daccecd4-e550-4f77-80f1-0355eb00b922,observed,
+R1,wasDerivedFrom,ras:060786f3ec7a76ba,ras:e0943dd02133ee14,observed,
+R1,specializationOf,ras:060786f3ec7a76ba,warp/32UQU/B08,observed,version 1
+R1,used,a9859b03-e27b-4c2b-b9cf-ce4782d3c045,ras:060786f3ec7a76ba,observed,src
+R1,wasGeneratedBy,ras:ea2ce9b8cb202c90,a9859b03-e27b-4c2b-b9cf-ce4782d3c045,observed,
+R1,wasDerivedFrom,ras:ea2ce9b8cb202c90,ras:060786f3ec7a76ba,observed,
+R1,specializationOf,ras:ea2ce9b8cb202c90,clip/32UQU/B08,observed,version 1
+,wasDerivedFrom,file:d2413485b53c3417,item:S2A_33UUP_20210722_0_L2A,metadata,file copied from the STAC item's asset window
+R1,used,c0f09a14-f7fc-423e-b3a3-c1ef3a040433,file:d2413485b53c3417,observed,file
+R1,wasGeneratedBy,ras:9438645646037c29,c0f09a14-f7fc-423e-b3a3-c1ef3a040433,observed,
+R1,wasDerivedFrom,ras:9438645646037c29,file:d2413485b53c3417,observed,
+R1,specializationOf,ras:9438645646037c29,in/33UUP/B04,observed,version 1
+,wasDerivedFrom,file:ea49ff1d4fe67527,item:S2A_33UUP_20210722_0_L2A,metadata,file copied from the STAC item's asset window
+R1,used,6ae64418-7619-4418-b05a-7574ab3c5ab0,file:ea49ff1d4fe67527,observed,file
+R1,wasGeneratedBy,ras:1ec9641f55c6f1f8,6ae64418-7619-4418-b05a-7574ab3c5ab0,observed,
+R1,wasDerivedFrom,ras:1ec9641f55c6f1f8,file:ea49ff1d4fe67527,observed,
+R1,specializationOf,ras:1ec9641f55c6f1f8,in/33UUP/B08,observed,version 1
+,wasDerivedFrom,file:236867988f502c1b,item:S2A_33UUP_20210722_0_L2A,metadata,file copied from the STAC item's asset window
+R1,used,5e86454f-ed64-4c3a-a7aa-6e3d220404f3,file:236867988f502c1b,observed,file
+R1,wasGeneratedBy,ras:170e1006f1f4ec84,5e86454f-ed64-4c3a-a7aa-6e3d220404f3,observed,
+R1,wasDerivedFrom,ras:170e1006f1f4ec84,file:236867988f502c1b,observed,
+R1,specializationOf,ras:170e1006f1f4ec84,in/33UUP/SCL,observed,version 1
+R1,used,a49469fa-5d89-4666-8bfa-f08bec122a56,ras:170e1006f1f4ec84,observed,scl
+R1,used,a49469fa-5d89-4666-8bfa-f08bec122a56,ras:9438645646037c29,observed,like
+R1,wasGeneratedBy,ras:52d1a4a0b723d0cd,a49469fa-5d89-4666-8bfa-f08bec122a56,observed,
+R1,wasDerivedFrom,ras:52d1a4a0b723d0cd,ras:170e1006f1f4ec84,observed,
+R1,wasDerivedFrom,ras:52d1a4a0b723d0cd,ras:9438645646037c29,observed,
+R1,specializationOf,ras:52d1a4a0b723d0cd,mask/33UUP,observed,version 1
+R1,used,30632219-d5e6-4cab-93ea-3d3749c73755,ras:9438645646037c29,observed,band
+R1,used,30632219-d5e6-4cab-93ea-3d3749c73755,ras:52d1a4a0b723d0cd,observed,mask
+R1,wasGeneratedBy,ras:955daa034640c2ac,30632219-d5e6-4cab-93ea-3d3749c73755,observed,
+R1,wasDerivedFrom,ras:955daa034640c2ac,ras:9438645646037c29,observed,
+R1,wasDerivedFrom,ras:955daa034640c2ac,ras:52d1a4a0b723d0cd,observed,
+R1,specializationOf,ras:955daa034640c2ac,refl/33UUP/B04,observed,version 1
+R1,used,5972e4d4-8640-4d8b-a5fd-042b1732713d,ras:955daa034640c2ac,observed,src
+R1,wasGeneratedBy,ras:bb3b9297ef20116e,5972e4d4-8640-4d8b-a5fd-042b1732713d,observed,
+R1,wasDerivedFrom,ras:bb3b9297ef20116e,ras:955daa034640c2ac,observed,
+R1,specializationOf,ras:bb3b9297ef20116e,warp/33UUP/B04,observed,version 1
+R1,used,13907390-2d38-4b00-ae82-af93d0794cb9,ras:bb3b9297ef20116e,observed,src
+R1,wasGeneratedBy,ras:50fc2f2490d4cace,13907390-2d38-4b00-ae82-af93d0794cb9,observed,
+R1,wasDerivedFrom,ras:50fc2f2490d4cace,ras:bb3b9297ef20116e,observed,
+R1,specializationOf,ras:50fc2f2490d4cace,clip/33UUP/B04,observed,version 1
+R1,used,c0dde69c-d5be-4d25-9ece-c65de2bba9e4,ras:1ec9641f55c6f1f8,observed,band
+R1,used,c0dde69c-d5be-4d25-9ece-c65de2bba9e4,ras:52d1a4a0b723d0cd,observed,mask
+R1,wasGeneratedBy,ras:455325a5f7ea00ad,c0dde69c-d5be-4d25-9ece-c65de2bba9e4,observed,
+R1,wasDerivedFrom,ras:455325a5f7ea00ad,ras:1ec9641f55c6f1f8,observed,
+R1,wasDerivedFrom,ras:455325a5f7ea00ad,ras:52d1a4a0b723d0cd,observed,
+R1,specializationOf,ras:455325a5f7ea00ad,refl/33UUP/B08,observed,version 1
+R1,used,b15aaf36-e972-4e9d-8470-27226d0d88e4,ras:455325a5f7ea00ad,observed,src
+R1,wasGeneratedBy,ras:3bfa194aa6b7b4cd,b15aaf36-e972-4e9d-8470-27226d0d88e4,observed,
+R1,wasDerivedFrom,ras:3bfa194aa6b7b4cd,ras:455325a5f7ea00ad,observed,
+R1,specializationOf,ras:3bfa194aa6b7b4cd,warp/33UUP/B08,observed,version 1
+R1,used,a6613ecd-bcb0-49ed-bce9-61b0f3e56e91,ras:3bfa194aa6b7b4cd,observed,src
+R1,wasGeneratedBy,ras:08ce8fbf851b2d41,a6613ecd-bcb0-49ed-bce9-61b0f3e56e91,observed,
+R1,wasDerivedFrom,ras:08ce8fbf851b2d41,ras:3bfa194aa6b7b4cd,observed,
+R1,specializationOf,ras:08ce8fbf851b2d41,clip/33UUP/B08,observed,version 1
+R1,used,22ed5cd2-90bd-4e98-a457-69107f23be83,ras:18c6d5618ce44e88,observed,part0
+R1,used,22ed5cd2-90bd-4e98-a457-69107f23be83,ras:50fc2f2490d4cace,observed,part1
+R1,wasGeneratedBy,ras:6ec6d774fe1211ff,22ed5cd2-90bd-4e98-a457-69107f23be83,observed,
+R1,wasDerivedFrom,ras:6ec6d774fe1211ff,ras:18c6d5618ce44e88,observed,
+R1,wasDerivedFrom,ras:6ec6d774fe1211ff,ras:50fc2f2490d4cace,observed,
+R1,specializationOf,ras:6ec6d774fe1211ff,mosaic/B04,observed,version 1
+R1,used,13f16aa7-46fe-4b73-b84b-2b0d5fca43b8,ras:ea2ce9b8cb202c90,observed,part0
+R1,used,13f16aa7-46fe-4b73-b84b-2b0d5fca43b8,ras:08ce8fbf851b2d41,observed,part1
+R1,wasGeneratedBy,ras:64749d67c9db92b9,13f16aa7-46fe-4b73-b84b-2b0d5fca43b8,observed,
+R1,wasDerivedFrom,ras:64749d67c9db92b9,ras:ea2ce9b8cb202c90,observed,
+R1,wasDerivedFrom,ras:64749d67c9db92b9,ras:08ce8fbf851b2d41,observed,
+R1,specializationOf,ras:64749d67c9db92b9,mosaic/B08,observed,version 1
+R1,used,fb36854f-6a9e-4d96-9b85-8d127f9cc1c4,ras:6ec6d774fe1211ff,observed,red
+R1,used,fb36854f-6a9e-4d96-9b85-8d127f9cc1c4,ras:64749d67c9db92b9,observed,nir
+R1,wasGeneratedBy,ras:7ce02d7cad8e7557,fb36854f-6a9e-4d96-9b85-8d127f9cc1c4,observed,
+R1,wasDerivedFrom,ras:7ce02d7cad8e7557,ras:6ec6d774fe1211ff,observed,
+R1,wasDerivedFrom,ras:7ce02d7cad8e7557,ras:64749d67c9db92b9,observed,
+R1,specializationOf,ras:7ce02d7cad8e7557,ndvi,observed,version 1
+R1,used,50a9c6e7-c054-48a2-b068-0b77e11ef301,ras:7ce02d7cad8e7557,observed,ndvi
+R1,wasGeneratedBy,ras:26b7a4be29cdebaf,50a9c6e7-c054-48a2-b068-0b77e11ef301,observed,
+R1,wasDerivedFrom,ras:26b7a4be29cdebaf,ras:7ce02d7cad8e7557,observed,
+R1,specializationOf,ras:26b7a4be29cdebaf,vegmask,observed,version 1
+R1,used,90ba19a6-681d-4d00-8766-522523b74ba1,ras:7ce02d7cad8e7557,observed,ndvi
+R1,used,90ba19a6-681d-4d00-8766-522523b74ba1,ras:26b7a4be29cdebaf,observed,veg
+R1,wasGeneratedBy,json:a4bbb216ece6d75c,90ba19a6-681d-4d00-8766-522523b74ba1,observed,
+R1,wasDerivedFrom,json:a4bbb216ece6d75c,ras:7ce02d7cad8e7557,observed,
+R1,wasDerivedFrom,json:a4bbb216ece6d75c,ras:26b7a4be29cdebaf,observed,
+R1,specializationOf,json:a4bbb216ece6d75c,stats,observed,version 1
+,wasDerivedFrom,file:c4c7ffa82aee2bc1,item:S2A_33UUP_20210722_1_L2A,metadata,file copied from the STAC item's asset window
+R2,used,3ea75166-54cc-4018-bcfe-b236a66438ee,file:c4c7ffa82aee2bc1,observed,file
+R2,wasGeneratedBy,ras:56f9c6e30b87553c,3ea75166-54cc-4018-bcfe-b236a66438ee,observed,
+R2,wasDerivedFrom,ras:56f9c6e30b87553c,file:c4c7ffa82aee2bc1,observed,
+R2,specializationOf,ras:56f9c6e30b87553c,in/33UUP/B04,observed,version 2
+R2,wasRevisionOf,ras:56f9c6e30b87553c,ras:9438645646037c29,observed,version 2 of in/33UUP/B04
+,wasDerivedFrom,file:c1247f584b24d49f,item:S2A_33UUP_20210722_1_L2A,metadata,file copied from the STAC item's asset window
+R2,used,dcb75783-4d37-4516-b71e-30fbdbf04e80,file:c1247f584b24d49f,observed,file
+R2,wasGeneratedBy,ras:673b55216027b131,dcb75783-4d37-4516-b71e-30fbdbf04e80,observed,
+R2,wasDerivedFrom,ras:673b55216027b131,file:c1247f584b24d49f,observed,
+R2,specializationOf,ras:673b55216027b131,in/33UUP/B08,observed,version 2
+R2,wasRevisionOf,ras:673b55216027b131,ras:1ec9641f55c6f1f8,observed,version 2 of in/33UUP/B08
+,wasDerivedFrom,file:081ed5c515fbbaf0,item:S2A_33UUP_20210722_1_L2A,metadata,file copied from the STAC item's asset window
+R2,used,15032305-a233-4aa4-935d-92410713f0a1,file:081ed5c515fbbaf0,observed,file
+R2,wasGeneratedBy,ras:c3b7937f51363162,15032305-a233-4aa4-935d-92410713f0a1,observed,
+R2,wasDerivedFrom,ras:c3b7937f51363162,file:081ed5c515fbbaf0,observed,
+R2,specializationOf,ras:c3b7937f51363162,in/33UUP/SCL,observed,version 2
+R2,wasRevisionOf,ras:c3b7937f51363162,ras:170e1006f1f4ec84,observed,version 2 of in/33UUP/SCL
+,alternateOf,ras:52d1a4a0b723d0cd.2,ras:52d1a4a0b723d0cd,observed,same content digest
+R2,used,2b8e7760-5409-41a8-9da4-6367af5697b0,ras:c3b7937f51363162,observed,scl
+R2,used,2b8e7760-5409-41a8-9da4-6367af5697b0,ras:56f9c6e30b87553c,observed,like
+R2,wasGeneratedBy,ras:52d1a4a0b723d0cd.2,2b8e7760-5409-41a8-9da4-6367af5697b0,observed,
+R2,wasDerivedFrom,ras:52d1a4a0b723d0cd.2,ras:c3b7937f51363162,observed,
+R2,wasDerivedFrom,ras:52d1a4a0b723d0cd.2,ras:56f9c6e30b87553c,observed,
+R2,used,2b4bc4ef-ec87-41ed-813e-0a9cd663d76b,ras:56f9c6e30b87553c,observed,band
+R2,used,2b4bc4ef-ec87-41ed-813e-0a9cd663d76b,ras:52d1a4a0b723d0cd.2,observed,mask
+R2,wasGeneratedBy,ras:9cced0a708f3cd1b,2b4bc4ef-ec87-41ed-813e-0a9cd663d76b,observed,
+R2,wasDerivedFrom,ras:9cced0a708f3cd1b,ras:56f9c6e30b87553c,observed,
+R2,wasDerivedFrom,ras:9cced0a708f3cd1b,ras:52d1a4a0b723d0cd.2,observed,
+R2,specializationOf,ras:9cced0a708f3cd1b,refl/33UUP/B04,observed,version 2
+R2,wasRevisionOf,ras:9cced0a708f3cd1b,ras:955daa034640c2ac,observed,version 2 of refl/33UUP/B04
+R2,used,e229d15a-19ff-4986-a8d0-b5400da04e12,ras:9cced0a708f3cd1b,observed,src
+R2,wasGeneratedBy,ras:8a4c27e85ee2c5ab,e229d15a-19ff-4986-a8d0-b5400da04e12,observed,
+R2,wasDerivedFrom,ras:8a4c27e85ee2c5ab,ras:9cced0a708f3cd1b,observed,
+R2,specializationOf,ras:8a4c27e85ee2c5ab,warp/33UUP/B04,observed,version 2
+R2,wasRevisionOf,ras:8a4c27e85ee2c5ab,ras:bb3b9297ef20116e,observed,version 2 of warp/33UUP/B04
+R2,used,ed9283eb-36bd-44ca-bef0-43f5c1fae125,ras:8a4c27e85ee2c5ab,observed,src
+R2,wasGeneratedBy,ras:40994df7dede906b,ed9283eb-36bd-44ca-bef0-43f5c1fae125,observed,
+R2,wasDerivedFrom,ras:40994df7dede906b,ras:8a4c27e85ee2c5ab,observed,
+R2,specializationOf,ras:40994df7dede906b,clip/33UUP/B04,observed,version 2
+R2,wasRevisionOf,ras:40994df7dede906b,ras:50fc2f2490d4cace,observed,version 2 of clip/33UUP/B04
+R2,used,2e882bfb-5e99-4ae6-a081-ad9236a2709c,ras:673b55216027b131,observed,band
+R2,used,2e882bfb-5e99-4ae6-a081-ad9236a2709c,ras:52d1a4a0b723d0cd.2,observed,mask
+R2,wasGeneratedBy,ras:01b1f0a508113977,2e882bfb-5e99-4ae6-a081-ad9236a2709c,observed,
+R2,wasDerivedFrom,ras:01b1f0a508113977,ras:673b55216027b131,observed,
+R2,wasDerivedFrom,ras:01b1f0a508113977,ras:52d1a4a0b723d0cd.2,observed,
+R2,specializationOf,ras:01b1f0a508113977,refl/33UUP/B08,observed,version 2
+R2,wasRevisionOf,ras:01b1f0a508113977,ras:455325a5f7ea00ad,observed,version 2 of refl/33UUP/B08
+R2,used,afbb4c4c-0699-47b9-beed-69b61bff8dbc,ras:01b1f0a508113977,observed,src
+R2,wasGeneratedBy,ras:c7c4c2c9d8744bf4,afbb4c4c-0699-47b9-beed-69b61bff8dbc,observed,
+R2,wasDerivedFrom,ras:c7c4c2c9d8744bf4,ras:01b1f0a508113977,observed,
+R2,specializationOf,ras:c7c4c2c9d8744bf4,warp/33UUP/B08,observed,version 2
+R2,wasRevisionOf,ras:c7c4c2c9d8744bf4,ras:3bfa194aa6b7b4cd,observed,version 2 of warp/33UUP/B08
+R2,used,7046634e-f2e7-413c-8f9b-75da09ee0c1d,ras:c7c4c2c9d8744bf4,observed,src
+R2,wasGeneratedBy,ras:2fc20c145d40386a,7046634e-f2e7-413c-8f9b-75da09ee0c1d,observed,
+R2,wasDerivedFrom,ras:2fc20c145d40386a,ras:c7c4c2c9d8744bf4,observed,
+R2,specializationOf,ras:2fc20c145d40386a,clip/33UUP/B08,observed,version 2
+R2,wasRevisionOf,ras:2fc20c145d40386a,ras:08ce8fbf851b2d41,observed,version 2 of clip/33UUP/B08
+R2,used,c92871e2-9c96-46ac-87d2-21cda618da5a,ras:18c6d5618ce44e88,observed,part0
+R2,used,c92871e2-9c96-46ac-87d2-21cda618da5a,ras:40994df7dede906b,observed,part1
+R2,wasGeneratedBy,ras:e70dff7c7bc0aa78,c92871e2-9c96-46ac-87d2-21cda618da5a,observed,
+R2,wasDerivedFrom,ras:e70dff7c7bc0aa78,ras:18c6d5618ce44e88,observed,
+R2,wasDerivedFrom,ras:e70dff7c7bc0aa78,ras:40994df7dede906b,observed,
+R2,specializationOf,ras:e70dff7c7bc0aa78,mosaic/B04,observed,version 2
+R2,wasRevisionOf,ras:e70dff7c7bc0aa78,ras:6ec6d774fe1211ff,observed,version 2 of mosaic/B04
+R2,used,958413ef-4acd-4826-8200-c2c1e155ee06,ras:ea2ce9b8cb202c90,observed,part0
+R2,used,958413ef-4acd-4826-8200-c2c1e155ee06,ras:2fc20c145d40386a,observed,part1
+R2,wasGeneratedBy,ras:fe96cd94dc43e9a3,958413ef-4acd-4826-8200-c2c1e155ee06,observed,
+R2,wasDerivedFrom,ras:fe96cd94dc43e9a3,ras:ea2ce9b8cb202c90,observed,
+R2,wasDerivedFrom,ras:fe96cd94dc43e9a3,ras:2fc20c145d40386a,observed,
+R2,specializationOf,ras:fe96cd94dc43e9a3,mosaic/B08,observed,version 2
+R2,wasRevisionOf,ras:fe96cd94dc43e9a3,ras:64749d67c9db92b9,observed,version 2 of mosaic/B08
+R2,used,2011a1be-8398-4143-92e2-8ed430468188,ras:e70dff7c7bc0aa78,observed,red
+R2,used,2011a1be-8398-4143-92e2-8ed430468188,ras:fe96cd94dc43e9a3,observed,nir
+R2,wasGeneratedBy,ras:4c7d360a16143236,2011a1be-8398-4143-92e2-8ed430468188,observed,
+R2,wasDerivedFrom,ras:4c7d360a16143236,ras:e70dff7c7bc0aa78,observed,
+R2,wasDerivedFrom,ras:4c7d360a16143236,ras:fe96cd94dc43e9a3,observed,
+R2,specializationOf,ras:4c7d360a16143236,ndvi,observed,version 2
+R2,wasRevisionOf,ras:4c7d360a16143236,ras:7ce02d7cad8e7557,observed,version 2 of ndvi
+R2,used,6d76bf3e-e212-4c10-bb92-db696a64446a,ras:4c7d360a16143236,observed,ndvi
+R2,wasGeneratedBy,ras:183694cd8ce6dd4f,6d76bf3e-e212-4c10-bb92-db696a64446a,observed,
+R2,wasDerivedFrom,ras:183694cd8ce6dd4f,ras:4c7d360a16143236,observed,
+R2,specializationOf,ras:183694cd8ce6dd4f,vegmask,observed,version 2
+R2,wasRevisionOf,ras:183694cd8ce6dd4f,ras:26b7a4be29cdebaf,observed,version 2 of vegmask
+R2,used,77cb655f-f1b0-49b5-91dd-f7c3f6c644de,ras:4c7d360a16143236,observed,ndvi
+R2,used,77cb655f-f1b0-49b5-91dd-f7c3f6c644de,ras:183694cd8ce6dd4f,observed,veg
+R2,wasGeneratedBy,json:c525aaa97e4c2266,77cb655f-f1b0-49b5-91dd-f7c3f6c644de,observed,
+R2,wasDerivedFrom,json:c525aaa97e4c2266,ras:4c7d360a16143236,observed,
+R2,wasDerivedFrom,json:c525aaa97e4c2266,ras:183694cd8ce6dd4f,observed,
+R2,specializationOf,json:c525aaa97e4c2266,stats,observed,version 2
+R2,wasRevisionOf,json:c525aaa97e4c2266,json:a4bbb216ece6d75c,observed,version 2 of stats
+,wasDerivedFrom,file:8b218b63290d4977,item:S2A_32UQU_20210722_1_L2A,metadata,file copied from the STAC item's asset window
+R3,used,50f77ccb-2c25-42b2-8116-cbafae33c1ec,file:8b218b63290d4977,observed,file
+R3,wasGeneratedBy,ras:6759c56b11d4d829,50f77ccb-2c25-42b2-8116-cbafae33c1ec,observed,
+R3,wasDerivedFrom,ras:6759c56b11d4d829,file:8b218b63290d4977,observed,
+R3,specializationOf,ras:6759c56b11d4d829,in/32UQU/B04,observed,version 2
+R3,wasRevisionOf,ras:6759c56b11d4d829,ras:ca7a896f6f61581b,observed,version 2 of in/32UQU/B04
+,wasDerivedFrom,file:8e3556213accc9f6,item:S2A_32UQU_20210722_1_L2A,metadata,file copied from the STAC item's asset window
+R3,used,2b2db22e-4a04-43e1-9a16-dcd2a0f72641,file:8e3556213accc9f6,observed,file
+R3,wasGeneratedBy,ras:3dae71e51dbc42d5,2b2db22e-4a04-43e1-9a16-dcd2a0f72641,observed,
+R3,wasDerivedFrom,ras:3dae71e51dbc42d5,file:8e3556213accc9f6,observed,
+R3,specializationOf,ras:3dae71e51dbc42d5,in/32UQU/B08,observed,version 2
+R3,wasRevisionOf,ras:3dae71e51dbc42d5,ras:a44bc39dbd5d6cee,observed,version 2 of in/32UQU/B08
+,wasDerivedFrom,file:5de8383d16936bf2,item:S2A_32UQU_20210722_1_L2A,metadata,file copied from the STAC item's asset window
+R3,used,adeba777-3267-493c-81b4-32ee6c3fa4c7,file:5de8383d16936bf2,observed,file
+R3,wasGeneratedBy,ras:2b5af5e2258d7636,adeba777-3267-493c-81b4-32ee6c3fa4c7,observed,
+R3,wasDerivedFrom,ras:2b5af5e2258d7636,file:5de8383d16936bf2,observed,
+R3,specializationOf,ras:2b5af5e2258d7636,in/32UQU/SCL,observed,version 2
+R3,wasRevisionOf,ras:2b5af5e2258d7636,ras:64978a38b532dc2b,observed,version 2 of in/32UQU/SCL
+R3,used,a9a25ab3-c804-437e-80ef-fa1444ead0e7,ras:2b5af5e2258d7636,observed,scl
+R3,used,a9a25ab3-c804-437e-80ef-fa1444ead0e7,ras:6759c56b11d4d829,observed,like
+R3,wasGeneratedBy,ras:161c205f4cee7545,a9a25ab3-c804-437e-80ef-fa1444ead0e7,observed,
+R3,wasDerivedFrom,ras:161c205f4cee7545,ras:2b5af5e2258d7636,observed,
+R3,wasDerivedFrom,ras:161c205f4cee7545,ras:6759c56b11d4d829,observed,
+R3,specializationOf,ras:161c205f4cee7545,mask/32UQU,observed,version 2
+R3,wasRevisionOf,ras:161c205f4cee7545,ras:0115dfc121bc6a29,observed,version 2 of mask/32UQU
+R3,used,b13ba53a-fa27-4cb8-a53f-605c1e647931,ras:6759c56b11d4d829,observed,band
+R3,used,b13ba53a-fa27-4cb8-a53f-605c1e647931,ras:161c205f4cee7545,observed,mask
+R3,wasGeneratedBy,ras:c5e868f18d1cdd23,b13ba53a-fa27-4cb8-a53f-605c1e647931,observed,
+R3,wasDerivedFrom,ras:c5e868f18d1cdd23,ras:6759c56b11d4d829,observed,
+R3,wasDerivedFrom,ras:c5e868f18d1cdd23,ras:161c205f4cee7545,observed,
+R3,specializationOf,ras:c5e868f18d1cdd23,refl/32UQU/B04,observed,version 2
+R3,wasRevisionOf,ras:c5e868f18d1cdd23,ras:ad8773dc7a5ac57b,observed,version 2 of refl/32UQU/B04
+R3,used,94b75e92-e0af-4bbd-8b80-061c8a9d2a6f,ras:c5e868f18d1cdd23,observed,src
+R3,wasGeneratedBy,ras:f62aee3b61491777,94b75e92-e0af-4bbd-8b80-061c8a9d2a6f,observed,
+R3,wasDerivedFrom,ras:f62aee3b61491777,ras:c5e868f18d1cdd23,observed,
+R3,specializationOf,ras:f62aee3b61491777,warp/32UQU/B04,observed,version 2
+R3,wasRevisionOf,ras:f62aee3b61491777,ras:c8f381a85024a37b,observed,version 2 of warp/32UQU/B04
+R3,used,d8673f44-84b9-45b0-bdea-be3adf5ab06c,ras:f62aee3b61491777,observed,src
+R3,wasGeneratedBy,ras:d87ef513981e3227,d8673f44-84b9-45b0-bdea-be3adf5ab06c,observed,
+R3,wasDerivedFrom,ras:d87ef513981e3227,ras:f62aee3b61491777,observed,
+R3,specializationOf,ras:d87ef513981e3227,clip/32UQU/B04,observed,version 2
+R3,wasRevisionOf,ras:d87ef513981e3227,ras:18c6d5618ce44e88,observed,version 2 of clip/32UQU/B04
+R3,used,3f681586-8f86-4735-897f-5ac02104552b,ras:3dae71e51dbc42d5,observed,band
+R3,used,3f681586-8f86-4735-897f-5ac02104552b,ras:161c205f4cee7545,observed,mask
+R3,wasGeneratedBy,ras:00a4d87286960e1b,3f681586-8f86-4735-897f-5ac02104552b,observed,
+R3,wasDerivedFrom,ras:00a4d87286960e1b,ras:3dae71e51dbc42d5,observed,
+R3,wasDerivedFrom,ras:00a4d87286960e1b,ras:161c205f4cee7545,observed,
+R3,specializationOf,ras:00a4d87286960e1b,refl/32UQU/B08,observed,version 2
+R3,wasRevisionOf,ras:00a4d87286960e1b,ras:e0943dd02133ee14,observed,version 2 of refl/32UQU/B08
+R3,used,212ec59e-e36e-48f5-88e8-c112de57b023,ras:00a4d87286960e1b,observed,src
+R3,wasGeneratedBy,ras:e2a062a53d978ec0,212ec59e-e36e-48f5-88e8-c112de57b023,observed,
+R3,wasDerivedFrom,ras:e2a062a53d978ec0,ras:00a4d87286960e1b,observed,
+R3,specializationOf,ras:e2a062a53d978ec0,warp/32UQU/B08,observed,version 2
+R3,wasRevisionOf,ras:e2a062a53d978ec0,ras:060786f3ec7a76ba,observed,version 2 of warp/32UQU/B08
+R3,used,3a8e4e12-0fde-4d46-adab-078387985cb9,ras:e2a062a53d978ec0,observed,src
+R3,wasGeneratedBy,ras:371918aa9c38daf5,3a8e4e12-0fde-4d46-adab-078387985cb9,observed,
+R3,wasDerivedFrom,ras:371918aa9c38daf5,ras:e2a062a53d978ec0,observed,
+R3,specializationOf,ras:371918aa9c38daf5,clip/32UQU/B08,observed,version 2
+R3,wasRevisionOf,ras:371918aa9c38daf5,ras:ea2ce9b8cb202c90,observed,version 2 of clip/32UQU/B08
+R3,used,dae55b5a-21f4-4f06-a460-b966c6137673,ras:d87ef513981e3227,observed,part0
+R3,used,dae55b5a-21f4-4f06-a460-b966c6137673,ras:40994df7dede906b,observed,part1
+R3,wasGeneratedBy,ras:6a5a9b416f6e0d48,dae55b5a-21f4-4f06-a460-b966c6137673,observed,
+R3,wasDerivedFrom,ras:6a5a9b416f6e0d48,ras:d87ef513981e3227,observed,
+R3,wasDerivedFrom,ras:6a5a9b416f6e0d48,ras:40994df7dede906b,observed,
+R3,specializationOf,ras:6a5a9b416f6e0d48,mosaic/B04,observed,version 3
+R3,wasRevisionOf,ras:6a5a9b416f6e0d48,ras:e70dff7c7bc0aa78,observed,version 3 of mosaic/B04
+R3,used,e86145ec-5b74-4f50-b71e-1867d98c90ca,ras:371918aa9c38daf5,observed,part0
+R3,used,e86145ec-5b74-4f50-b71e-1867d98c90ca,ras:2fc20c145d40386a,observed,part1
+R3,wasGeneratedBy,ras:66a9099920ac2634,e86145ec-5b74-4f50-b71e-1867d98c90ca,observed,
+R3,wasDerivedFrom,ras:66a9099920ac2634,ras:371918aa9c38daf5,observed,
+R3,wasDerivedFrom,ras:66a9099920ac2634,ras:2fc20c145d40386a,observed,
+R3,specializationOf,ras:66a9099920ac2634,mosaic/B08,observed,version 3
+R3,wasRevisionOf,ras:66a9099920ac2634,ras:fe96cd94dc43e9a3,observed,version 3 of mosaic/B08
+R3,used,ed459235-daf0-4de0-9a04-b7788073cce5,ras:6a5a9b416f6e0d48,observed,red
+R3,used,ed459235-daf0-4de0-9a04-b7788073cce5,ras:66a9099920ac2634,observed,nir
+R3,wasGeneratedBy,ras:afa76b401e2a33ef,ed459235-daf0-4de0-9a04-b7788073cce5,observed,
+R3,wasDerivedFrom,ras:afa76b401e2a33ef,ras:6a5a9b416f6e0d48,observed,
+R3,wasDerivedFrom,ras:afa76b401e2a33ef,ras:66a9099920ac2634,observed,
+R3,specializationOf,ras:afa76b401e2a33ef,ndvi,observed,version 3
+R3,wasRevisionOf,ras:afa76b401e2a33ef,ras:4c7d360a16143236,observed,version 3 of ndvi
+R3,used,e9728d1d-8171-43cc-a6e2-301773b9137e,ras:afa76b401e2a33ef,observed,ndvi
+R3,wasGeneratedBy,ras:880413a3605ea226,e9728d1d-8171-43cc-a6e2-301773b9137e,observed,
+R3,wasDerivedFrom,ras:880413a3605ea226,ras:afa76b401e2a33ef,observed,
+R3,specializationOf,ras:880413a3605ea226,vegmask,observed,version 3
+R3,wasRevisionOf,ras:880413a3605ea226,ras:183694cd8ce6dd4f,observed,version 3 of vegmask
+R3,used,f603fb34-a5ea-4ad3-aee2-037f043d13a4,ras:afa76b401e2a33ef,observed,ndvi
+R3,used,f603fb34-a5ea-4ad3-aee2-037f043d13a4,ras:880413a3605ea226,observed,veg
+R3,wasGeneratedBy,json:960ab284bc18c987,f603fb34-a5ea-4ad3-aee2-037f043d13a4,observed,
+R3,wasDerivedFrom,json:960ab284bc18c987,ras:afa76b401e2a33ef,observed,
+R3,wasDerivedFrom,json:960ab284bc18c987,ras:880413a3605ea226,observed,
+R3,specializationOf,json:960ab284bc18c987,stats,observed,version 3
+R3,wasRevisionOf,json:960ab284bc18c987,json:c525aaa97e4c2266,observed,version 3 of stats
+,wasRevisionOf,item:S2A_32UQU_20210722_1_L2A,item:S2A_32UQU_20210722_0_L2A,metadata,"same tile and sensing start, later baseline"
+,wasRevisionOf,item:S2A_33UUP_20210722_1_L2A,item:S2A_33UUP_20210722_0_L2A,metadata,"same tile and sensing start, later baseline"

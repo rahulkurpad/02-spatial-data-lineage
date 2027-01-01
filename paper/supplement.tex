@@ -8,6 +8,9 @@
 \input{generated/macros.tex}
 \makeatletter\newlabel{sec:eo}{{V}{}}\makeatother
 
+\usepackage{adjustbox}
+\setcounter{topnumber}{4}\setcounter{totalnumber}{6}\setcounter{dbltopnumber}{3}\renewcommand{\topfraction}{0.92}\renewcommand{\dbltopfraction}{0.92}\renewcommand{\textfraction}{0.06}\renewcommand{\floatpagefraction}{0.8}\renewcommand{\dblfloatpagefraction}{0.8}
+\newcommand{\fittab}[1]{{\let\oldtabular\tabular\let\endoldtabular\endtabular\renewenvironment{tabular}{\begin{adjustbox}{max width=\columnwidth}\oldtabular}{\endoldtabular\end{adjustbox}}\input{#1}}}
 \begin{document}
 \providecommand{\anonmode}{0}
 \title{Supplement: Version-Aware, CRS-Aware and Policy-Filtered Lineage for Earth-Observation Products}
@@ -44,8 +47,36 @@ This supplement holds material moved out of the main text: model figures, genera
 Table~\ref{tab:regions} gives the identifier audit, the reprocessing count, the box excess for 50~km windows and the traceability coverage per region-year. Each area spans 1.6$^\circ$ by 0.8$^\circ$ across a UTM zone boundary. Window centres sit at the same relative positions in every area, and the restricted zone at the relative position it has in Bavaria. One footprint per 2019 snapshot, a tile split at the antimeridian that the catalogue search returned for every area, is dropped. Landsat items are restricted to OLI/TIRS, as in the first snapshot. Identifiers whose sensing time the two Sentinel-2 collections write at different precisions (\texttt{.024Z} and \texttt{.024000Z}) are compared at millisecond precision; without that, no 2019 L2A item would have been linked to its L1C item. The pooled interval resamples regions, then region-years in a region, then (centre, map) pairs in a region-year; the per-region-year interval resamples pairs only.
 {\setlength{\tabcolsep}{2.5pt}\renewcommand{\footnotesize}{\scriptsize}\input{generated/tab_regions.tex}}
 
-\section{Embedded RDF stores}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_regions.pdf}
+\caption{Box excess over the exact predicate by window side, region and year (markers, 95\% interval resampling pairs within the region-year) and pooled (line and band, nested interval over regions, region-years and pairs).}
+\label{fig:regions}
+\end{figure}
+
+\section{SQL against graph latency}
+The original path query was \fairPathOrigLo--\fairPathOrigHi{} times slower than the graph over the three workflow shapes and the early-stopping query \fairPathFairLo--\fairPathFairHi{} times (Table~\ref{tab:fair}); up to \ratioPathMax{} times on paths across the sweeps. The ratio mixes data model, language runtime and durability. In the call-cost study (\ccSeeds{} seeds) a one-hop upstream query took \ccGraph{} on the graph, \ccSqlMem{} on in-memory SQLite (ratio \ccSqlMemRatio) and \ccSqlFile{} on a file-backed store (ratio \ccSqlFileRatio; reads timed, writes not).
+{\setlength{\tabcolsep}{2pt}\renewcommand{\footnotesize}{\scriptsize}\input{generated/tab_fair.tex}}
+
+\section{Embedded RDF stores}\label{sec:stores}
+Table~\ref{tab:stores} compares seven embedded engines. The graph store over the view took \stViewRatioLone{} the time of per-step enforcement. Oxigraph in memory took \stOxMemRatioLone{} the graph's time for principal L1, comparable with SQLite in memory (\stSqlMemRatioLone), and the durable stores (\stSqlFileRatioLone{} for SQLite, \stOxDiskRatioLone{} for Oxigraph) read from warm caches; rdflib took \stRdflibRatioLone. Loading and flushing the on-disk Oxigraph store of both views took \stLoadOxDisk{} (\stBytesOxDisk), against \stLoadSqlFile{} to ingest and commit the file-backed SQLite database (\stBytesSqlFile).
+\input{generated/tab_stores.tex}
+
 The SPARQL engines answer upstream queries in two statements: a DISTINCT subquery evaluates the property path \texttt{(prov:wasGeneratedBy/prov:used)+} inside the principal's named graph and placeholders are removed with FILTER NOT EXISTS, and an ASK joins the same subquery with the placeholder class for the incomplete flag. The naive form puts the class test inside the path pattern; it returns the same answers. Neither form can express hop limits or shortest paths, so those queries are not compared. Durable stores were queried after loading and a flush or commit, so their reads come from the page or block cache. Root-principal latencies, the downstream queries and the catalogue workload are in \texttt{results/summary/stores\_summary.csv}; loading times are in \texttt{results/raw/stores\_load.csv}. Building both views took \stLoadView{} and serializing their triples \stLoadTriples{}; loading took \stLoadRdflib{} for rdflib and \stLoadOxMem{} for Oxigraph in memory.
+
+\section{Local SPARQL servers}
+Table~\ref{tab:srvcost} lists loading, disk and memory, and Table~\ref{tab:conc} the concurrency runs; Fig.~\ref{fig:servers} shows warm latency per query kind on the catalogue workload and read throughput by client threads. The server experiment writes \texttt{results/raw/servers\_*.csv}: per-query latencies in the first and warm phases with agreement, oracle and leak columns (\texttt{servers\_lat}), loading, disk and resident memory (\texttt{servers\_load}), concurrency and read/write runs (\texttt{servers\_conc}), exposure and index probes (\texttt{servers\_leak}), incremental ingest (\texttt{servers\_ingest}), request spacing (\texttt{servers\_spacing}) and the pinned digests, Java version and listening addresses (\texttt{servers\_env}). GeoSPARQL Fuseki's \texttt{--rdf\_file} option did not load named graphs from N-Quads in a pilot, so the TDB2 store is built with the bundled \texttt{tdb2.tdbloader} before the server starts. The spatial index is persisted as \texttt{spatial.index} in the TDB2 directory and reloaded on restart; deleting the file forces a rebuild.
+{\setlength{\tabcolsep}{2pt}\renewcommand{\footnotesize}{\scriptsize}\input{generated/tab_srvcost.tex}}
+\fittab{generated/tab_conc.tex}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_servers.pdf}
+\caption{(a) Warm median latency per query kind on the catalogue workload. (b) Mixed read throughput by client threads on the synthetic workload (seed 0).}
+\label{fig:servers}
+\end{figure}
+
+\section{Executed raster workflow}
+The step plan, the content-addressed cache and the provenance capture are in \texttt{src/spatial\_lineage/raster\_workflow.py}. \texttt{results/raw/raster\_executions.csv} has one row per step and run (execution id, status, UTC start and end, duration, cache key, input and output digests, product version, software versions), \texttt{raster\_relations.csv} one row per PROV relation with its evidence class, \texttt{raster\_prov.json} the PROV-JSON document of all runs, \texttt{raster\_impact.csv} predicted against executed steps per input change and \texttt{raster\_checks.csv} the determinism, offset and PROV checks. The first step of R1 is timed after one untimed read that initialises GDAL. Software: \rwSoftware.
 
 \section{Hypothetical baseline change}
 This scenario is defined by the author and is not an observed reprocessing: all \baseChangedTiles{} L2A tiles of baseline 05.11 are treated as needing reprocessing.

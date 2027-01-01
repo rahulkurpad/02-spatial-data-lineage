@@ -32,7 +32,9 @@ from .common import (
     warmup,
 )
 from .eo_experiments import exp_eo, exp_eo_reprocessing
+from .raster_experiments import exp_raster
 from .region_experiments import exp_eo_regions
+from .server_experiments import exp_servers
 from .store_experiments import exp_stores
 
 BASE = WorkflowConfig(n_versions=8000, depth=12, fan_in=3, versions_per_asset=3, overlap=0.25,
@@ -50,6 +52,8 @@ PROFILES = {
         reps=5, declass=[0.0, 0.15, 0.3, 0.6, 0.9], declass_restricted=[0.03, 0.1], a1=[0.0, 0.01, 0.05, 0.2],
         a1_seeds=5, a1_queries=40, eo_queries=24, eo_windows_km=[5, 25, 100], spatial_deep=dict(depth=32, fan_in=8),
         fairness_cfgs=["base", "deep", "wide"], store_queries=12,
+        server_seeds=3, server_queries=10, server_reps=5, server_restarts=3, conc_threads=[1, 2, 4, 8],
+        conc_queries=240, rw_batches=20, ingest_events=1000, ingest_batches=[1, 100, 1000], spacing_reps=10,
     ),
     "quick": dict(
         seeds=2, queries=4, base_n=1500,
@@ -61,6 +65,8 @@ PROFILES = {
         reps=2, declass=[0.0, 0.6], declass_restricted=[0.1], a1=[0.0, 0.2], a1_seeds=2, a1_queries=10,
         eo_queries=6, eo_windows_km=[25], spatial_deep=dict(depth=16, fan_in=6), fairness_cfgs=["base"],
         store_queries=3,
+        server_seeds=1, server_queries=3, server_reps=2, server_restarts=1, conc_threads=[1, 4],
+        conc_queries=24, rw_batches=5, ingest_events=300, ingest_batches=[1, 100], spacing_reps=3,
     ),
 }
 
@@ -716,5 +722,6 @@ EXPERIMENTS = {
     "spatial": exp_spatial, "policy": exp_policy, "declass": exp_declass, "a1": exp_a1, "eo": exp_eo,
     "faults": exp_faults, "ingest": exp_ingest, "callcost": exp_callcost,
     "eo_reprocessing": exp_eo_reprocessing, "eo_regions": exp_eo_regions, "stores": exp_stores,
+    "raster": exp_raster, "servers": exp_servers,
 }
 _ = (T_VERSION,)

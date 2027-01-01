@@ -1,0 +1,26 @@
+\begin{table}[t]
+\caption{Loading, disk and memory per engine. Load: bulk load of the shared N-Quads file (SQLite: ingest and commit of the events). Start: process start until the first query answers (Fuseki builds its spatial index here). Disk: apparent bytes of the data directory. RSS: resident set size of the server process after the query phase; for the graph store, Python heap of the loaded store (tracemalloc). Synthetic: seed 0.}
+\label{tab:srvcost}
+\centering\footnotesize
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Data & Engine & Load & Start & Disk & RSS \\
+\midrule
+Catalogue & Graph store & -- & -- & -- & 9.1\,MiB \\
+ & SQLite file & 0.13\,s & -- & 2.0\,MiB & -- \\
+ & Oxigraph embedded & 0.49\,s & -- & 16.9\,MiB & -- \\
+ & Oxigraph server & 0.70\,s & 0.1\,s & 17.1\,MiB & 26.9\,MiB \\
+ & GeoSPARQL Fuseki & 3.85\,s & 3.1\,s & 192.7\,MiB & 720.6\,MiB \\
+Synthetic & Graph store & -- & -- & -- & 23.2\,MiB \\
+ & SQLite file & 0.55\,s & -- & 4.2\,MiB & -- \\
+ & Oxigraph embedded & 0.79\,s & -- & 22.6\,MiB & -- \\
+ & Oxigraph server & 0.73\,s & 0.3\,s & 22.8\,MiB & 28.1\,MiB \\
+ & GeoSPARQL Fuseki & 3.61\,s & 2.4\,s & 192.6\,MiB & 1{,}123.3\,MiB \\
+Raster & Graph store & -- & -- & -- & 0.2\,MiB \\
+ & SQLite file & 0.02\,s & -- & 0.1\,MiB & -- \\
+ & Oxigraph embedded & 0.21\,s & -- & 0.6\,MiB & -- \\
+ & Oxigraph server & 0.26\,s & 0.1\,s & 0.7\,MiB & 14.5\,MiB \\
+ & GeoSPARQL Fuseki & 2.03\,s & 2.6\,s & 192.0\,MiB & 2{,}178.6\,MiB \\
+\bottomrule
+\end{tabular}
+\end{table}

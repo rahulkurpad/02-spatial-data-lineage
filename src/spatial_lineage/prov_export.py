@@ -219,8 +219,8 @@ def validate_prov_json(doc: dict) -> dict:
         if a in act and not (start[a] <= t <= end[a]):
             fail("generation-within-activity", rid)
     for rid, r in der.items():
-        if r.get("prov:type") == "prov:Revision":
-            continue
+        if r.get("prov:type") == "prov:Revision" or "prov:usage" not in r:
+            continue  # revisions and unqualified (catalogue-derived) derivations carry no usage or generation
         u, g = used[r["prov:usage"]], gen[r["prov:generation"]]
         checked["derivation-usage-generation-ordering"] += 1
         if _parse(u["prov:time"]) > _parse(g["prov:time"]):

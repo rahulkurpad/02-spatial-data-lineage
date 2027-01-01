@@ -1,0 +1,25 @@
+dataset,seed,engine,key,value
+,,ox_server,available,yes
+,,ox_server,sha256,d4cca380ea1ad39dbd57ab9de5b6a394efc17440b522f7c4030ec12ec907bde6
+,,ox_server,pinned,1
+,,fuseki,available,yes
+,,fuseki,sha256,6919630be7a2c60c1a60b237e4bcbfb499c6642da461d4de7d7a0739cd1fe83d
+,,fuseki,pinned,1
+,,fuseki,java,"openjdk version ""17.0.19"" 2026-04-21 LTS"
+,,fuseki,heap,2g
+,,ox_embedded,pyoxigraph,0.5.14
+raster_observed,0,ox_server,listen,127.0.0.1
+raster_observed,0,fuseki,listen,127.0.0.1
+raster_observed,0,servers,transient_retries,0
+eo_bavaria_2024,0,ox_server,listen,127.0.0.1
+eo_bavaria_2024,0,fuseki,listen,127.0.0.1
+eo_bavaria_2024,0,servers,transient_retries,0
+synthetic,0,ox_server,listen,127.0.0.1
+synthetic,0,fuseki,listen,127.0.0.1
+synthetic,0,servers,transient_retries,0
+synthetic,1,ox_server,listen,127.0.0.1
+synthetic,1,fuseki,listen,127.0.0.1
+synthetic,1,servers,transient_retries,0
+synthetic,2,ox_server,listen,127.0.0.1
+synthetic,2,fuseki,listen,127.0.0.1
+synthetic,2,servers,transient_retries,0

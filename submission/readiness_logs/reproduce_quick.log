@@ -1,0 +1,106 @@
+Audited 29 packages in 39ms
+servers ready in ~/.local/tools
+All checks passed!
+........................................................................ [ 63%]
+.........................................                                [100%]
+=============================== warnings summary ===============================
+tests/test_bench_smoke.py: 108 warnings
+tests/test_rdf_store.py: 270 warnings
+  <study root>/.venv/lib/python3.13/site-packages/rdflib/graph.py:1721: DeprecationWarning: Dataset.default_context is deprecated, use Dataset.default_graph instead.
+    query_graph = self.default_context.identifier
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+113 passed, 378 warnings in 379.34s (0:06:19)
+[09:45:27] == experiment generator
+[09:45:28] == experiment scale
+[09:45:28] scale: n_versions=500 done
+[09:45:29] scale: n_versions=1500 done
+[09:45:29] == experiment depth
+[09:45:29] depth: depth=4 done
+[09:45:30] depth: depth=8 done
+[09:45:30] == experiment fanin
+[09:45:30] fanin: fan_in=1 done
+[09:45:31] fanin: fan_in=3 done
+[09:45:31] == experiment versions
+[09:45:31] versions: versions_per_asset=1 done
+[09:45:32] versions: versions_per_asset=3 done
+[09:45:32] == experiment overlap
+[09:45:33] overlap: overlap=0.0 done
+[09:45:33] overlap: overlap=0.5 done
+[09:45:33] == experiment hops
+[09:45:33] hops: seed 0 done
+[09:45:34] hops: seed 1 done
+[09:45:34] == experiment fairness
+[09:45:34] fairness: base seed 0 done
+[09:45:34] fairness: base seed 1 done
+[09:45:34] == experiment spatial
+[09:45:34] spatial: base seed 0 done
+[09:45:35] spatial: base seed 1 done
+[09:45:35] spatial: deep seed 0 done
+[09:45:36] spatial: deep seed 1 done
+[09:45:36] == experiment policy
+[09:45:37] policy: p_restricted=0.0 seed 0 done
+[09:45:38] policy: p_restricted=0.0 seed 1 done
+[09:45:39] policy: p_restricted=0.1 seed 0 done
+[09:45:40] policy: p_restricted=0.1 seed 1 done
+[09:45:41] == experiment declass
+[09:45:41] declass: p_restricted=0.1 p_declass=0.0 done
+[09:45:41] declass: p_restricted=0.1 p_declass=0.6 done
+[09:45:41] == experiment a1
+[09:45:41] a1: p_violate=0.0 done
+[09:45:42] a1: p_violate=0.2 done
+[09:45:42] == experiment eo
+[09:45:42] eo: workload described
+[09:45:44] eo: upstream from L4 done
+[09:45:44] eo: upstream from L3-LC done
+[09:45:44] eo: upstream from L2A done
+[09:45:45] eo: upstream from L1C done
+[09:45:45] eo: downstream from L0 done
+[09:45:46] eo: downstream from L1C done
+[09:45:46] eo: downstream from L2A done
+[09:45:53] eo: spatial windows 25 km done
+[09:45:53] eo: baseline-change impact done
+[09:45:54] eo: policy done
+[09:45:55] eo: prov done
+[09:45:55] == experiment faults
+[09:45:56] faults: miss=0.0 done
+[09:45:56] faults: miss=0.1 done
+[09:45:57] faults: partial=0.0 done
+[09:45:57] faults: partial=0.1 done
+[09:45:58] faults: dup=0.0 done
+[09:45:58] faults: dup=0.3 done
+[09:45:59] faults: delay=0.0 done
+[09:45:59] faults: delay=0.5 done
+[09:46:00] faults: mixed=1.0 done
+[09:46:00] == experiment ingest
+[09:46:01] ingest: n=500 done
+[09:46:04] ingest: n=1500 done
+[09:46:04] == experiment callcost
+[09:46:05] == experiment eo_reprocessing
+[09:46:05] eo: reprocessing case study done
+[09:46:06] == experiment eo_regions
+[09:46:10] regions: bavaria 2019 done (1873 items)
+[09:46:12] regions: bavaria 2022 done (2124 items)
+[09:46:14] regions: bavaria 2024 done (2251 items)
+[09:46:23] regions: central_valley 2019 done (2339 items)
+[09:46:31] regions: central_valley 2022 done (2450 items)
+[09:46:33] regions: central_valley 2024 done (2570 items)
+[09:46:43] regions: kenya_equator 2019 done (1607 items)
+[09:46:45] regions: kenya_equator 2022 done (1835 items)
+[09:46:46] regions: kenya_equator 2024 done (1966 items)
+[09:46:53] regions: victoria 2019 done (2270 items)
+[09:46:57] regions: victoria 2022 done (2555 items)
+[09:46:58] regions: victoria 2024 done (2564 items)
+[09:46:58] == experiment stores
+[09:47:00] stores: synthetic seed 0 done
+[09:47:02] stores: synthetic seed 1 done
+[09:47:05] stores: catalogue workload done
+[09:47:05] == experiment raster
+[09:47:10] raster: observed workflow done
+[09:47:10] == experiment servers
+[09:47:53] servers: observed raster workflow done
+[09:49:02] servers: catalogue workload done
+[09:50:27] servers: synthetic seed 0 done
+[09:50:29] run complete in 299.5s
+done: results in results-quick/
+EXIT 0

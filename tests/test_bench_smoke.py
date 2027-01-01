@@ -15,7 +15,7 @@ def test_quick_profile_runs_and_generates_paper_fragments(tmp_path):
     assert checks["eo_provenance_violations"] == 0 and checks["eo_oracle_ok_rate"] == 1.0
     assert checks["rtree_window_first_plan"] and "INDEX 2:" in checks["rtree_window_first_plan"][0]
     for name in ("scale", "sweeps", "ingest", "storage", "faults", "policy", "params", "realized", "fair", "eo",
-                 "eoq", "eospatial", "baseline", "mapping", "checks"):
+                 "eoq", "eospatial", "baseline", "mapping", "checks", "raster", "servers"):
         assert (paper / "generated" / f"tab_{name}.tex").stat().st_size > 0
     manifest = json.loads((out / "manifest.json").read_text())
     assert manifest["raw_files"] and all(len(h) == 64 for h in manifest["raw_files"].values())

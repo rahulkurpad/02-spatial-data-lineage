@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{Mixed read throughput (queries per second) by client threads, and readers racing a writer (four readers, one writer committing batches of five new versions): reads, torn reads (an answer that is not the closure after a whole number of batches) and distinct states seen. Synthetic workload, seed 0. Every read returned the reference answer.}
+\label{tab:conc}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Engine & 1 thr. & 2 thr. & 4 thr. & 8 thr. & Reads & Torn & States \\
+\midrule
+Graph store & 24{,}663 & 29{,}787 & 8{,}667 & 7{,}773 & 17{,}136 & 0 & 21 \\
+SQLite file & 5{,}942 & 3{,}005 & 2{,}675 & 2{,}702 & 320 & 0 & 21 \\
+Oxigraph embedded & 3{,}396 & 1{,}607 & 1{,}620 & 1{,}845 & 534 & 0 & 21 \\
+Oxigraph server & 375 & 827 & 974 & 1{,}774 & 414 & 0 & 21 \\
+GeoSPARQL Fuseki & 133 & 308 & 760 & 1{,}396 & 898 & 0 & 21 \\
+\bottomrule
+\end{tabular}
+\end{table}

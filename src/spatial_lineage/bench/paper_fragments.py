@@ -95,6 +95,10 @@ def write_fragments(out: Path, paper_dir: Path, data: dict) -> None:
     M.set("nIngestSeeds", str(P.get("ingest_seeds", "")))
     M.set("nQueriesPerKind", str(P.get("queries", "")))
     M.set("nReps", str(P.get("reps", "")))
+    M.set("srvReps", str(P.get("server_reps", "")))
+    M.set("srvRestarts", str(P.get("server_restarts", "")))
+    M.set("srvSeeds", str(P.get("server_seeds", "")))
+    M.set("srvQueries", str(P.get("server_queries", "")))
     M.set("nEoQueries", str(P.get("eo_queries", "")))
     M.set("nPolicyQueries", str(P.get("policy_queries", "")))
     M.set("nBaseVersions", n0(P.get("base_n", NAN)))
@@ -400,10 +404,14 @@ def write_fragments(out: Path, paper_dir: Path, data: dict) -> None:
     from .report_regions import tables as region_tables
 
     region_macros(M, data.get("regions") or {}, data.get("stores") or {})
+    from . import report_servers as rs
+
+    rs.macros(M, data.get("raster") or {}, data.get("servers") or {})
     M.write(gen_dir / "macros.tex")
     _tables(gen_dir, data, lat, spd, None, pol, fa, ing, sto, gen, P)
     ext_tables(gen_dir, data)
     region_tables(gen_dir, data.get("regions") or {}, data.get("stores") or {})
+    rs.tables(gen_dir, data.get("raster") or {}, data.get("servers") or {})
 
 
 # ------------------------------------------------------------------------------------ tables

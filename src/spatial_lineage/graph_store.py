@@ -7,6 +7,7 @@ from collections import deque
 from . import geo
 from .model import (
     LINEAGE_EDGES,
+    SUPERSEDES,
     T_VERSION,
     USED,
     WAS_GENERATED_BY,
@@ -184,6 +185,25 @@ class GraphStore:
                     return [x for x in chain if self.nodes[x].type == T_VERSION]
                 q.append(w)
         return None
+
+    def versions(self, vid, p: Principal) -> set[int]:
+        """Versions linked to vid by visible supersedes edges in either direction, vid included."""
+        self._check_start(vid, p)
+        nm = p.deny_mask()
+        seen = {vid}
+        stack = [vid]
+        while stack:
+            u = stack.pop()
+            for e, w in [(e, e.dst) for e in self.out.get(u, ())] + [(e, e.src) for e in self.inc.get(u, ())]:
+                if e.etype != SUPERSEDES or w in seen:
+                    continue
+                if p.enforce and (e.level > p.clearance or e.cm & nm):
+                    continue
+                if not self._visible(w, p):
+                    continue
+                seen.add(w)
+                stack.append(w)
+        return seen
 
     def compare(self, v1, v2, p: Principal, min_conf=0.0) -> tuple[set[int], set[int], int]:
         a, _ = self.upstream(v1, p, None, min_conf)

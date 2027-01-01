@@ -16,15 +16,15 @@ Result: PASS. Identity terms checked: author name parts, e-mail provider, ORCID,
 
 | PDF | Pages | References start | Fonts | Unembedded fonts | Metadata keys |
 |---|---|---|---|---|---|
-| `manuscript_named.pdf` | 9 | 8 | 14 | none | /Creator, /Producer, /CreationDate |
-| `supplement_named.pdf` | 6 | None | 13 | none | /Creator, /Producer, /CreationDate |
-| `manuscript_anonymous.pdf` | 9 | 8 | 14 | none | /Creator, /Producer, /CreationDate |
-| `supplement_anonymous.pdf` | 6 | None | 13 | none | /Creator, /Producer, /CreationDate |
+| `manuscript_named.pdf` | 10 | 9 | 14 | none | /Creator, /Producer, /CreationDate |
+| `supplement_named.pdf` | 9 | None | 13 | none | /Creator, /Producer, /CreationDate |
+| `manuscript_anonymous.pdf` | 10 | 8 | 14 | none | /Creator, /Producer, /CreationDate |
+| `supplement_anonymous.pdf` | 9 | None | 13 | none | /Creator, /Producer, /CreationDate |
 
 ## Repository restricted-term scan (tracked text files)
 
-Scanned 168 tracked text files for 12 restricted employer, customer and internal terms.
+Scanned 214 tracked text files for 12 restricted employer, customer and internal terms.
 
 Result: PASS.
 
-Code tree hash of the results: `3f0305c08ba365834dc15a2312559c14f9771bc0086ce6d8cc70c21e317d34ae`; run commit `cee5373f4b362688ab44060fb80747201d63b581`; code_dirty=False.
+Code tree hash of the results: `3e24707695a9ed248856cb0bb93dc0cad6be77d8b088c37ec6c2347a078959dd`; run commit `d8543fab06ad95f5ae665a7eea06e54f5122f544`; code_dirty=False.

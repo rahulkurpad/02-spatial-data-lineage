@@ -135,3 +135,13 @@ Author lists with more than six names are truncated to six followed by 'and othe
 | `oxigraph` | https://github.com/oxigraph/oxigraph (README, Cargo.toml) and https://pyoxigraph.readthedocs.io/en/stable/ | Repository title "SPARQL graph database"; author field names Thomas Pellissier Tanon; dual Apache-2.0/MIT licence; documentation page for pyoxigraph 0.5.14, the version used | VERIFIED (software, no DOI in the README) |
 | `cdse_trace` | https://dataspace.copernicus.eu/analyse/traceability and https://trace.dataspace.copernicus.eu/api/v1/openapi.json | Page title "Traceability"; service tracks products "from creation, to archival, to obsolescence"; event enumeration CREATE, COPY, DELETE, OBSOLETE in the OpenAPI schema | VERIFIED |
 | `eu1159_2013` (re-read) | https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013R1159 | Art. 2(c) and 2(d): dedicated data include "their metadata"; Art. 3: free, full and open access | VERIFIED, supports the metadata claim in the paper |
+
+## Added on 2026-12-30
+
+| Key | Source fetched | Confirmed | Outcome |
+|---|---|---|---|
+| `jena_geosparql` | https://jena.apache.org/documentation/geosparql/geosparql-fuseki.html | Page title "Apache Jena - GeoSPARQL Fuseki"; `--loopback` "The server only accepts local host loopback requests. Default: true"; updates "will not be applied to inferencing and spatial indexes until the server restarts (any default or specified spatial index file must not exists to trigger building)"; jar version used read from Maven Central (5.6.0) | VERIFIED |
+| `earthsearch` | https://element84.com/earth-search/ | Page title "Earth Search • Element 84"; the item JSON files read by `scripts/fetch_raster_inputs.py` name the collection `sentinel-2-l2a` | VERIFIED |
+| `s2_processing` | https://sentiwiki.copernicus.eu/web/s2-processing | Page title "S2 Processing"; Table 1: processing baseline 05.00 (Collection-1) covers acquisitions 4 July 2015 to 31 December 2021 and generalises the baseline 04.00 improvements, including the product format "with radiometric offset", to the historical archive | VERIFIED |
+| `gdal` | https://zenodo.org/api/records/5884351 | Concept DOI 10.5281/zenodo.5884351 resolves to the latest GDAL record; title "GDAL"; first creators Rouault and Warmerdam; the version used (3.12.2) read from the installed rasterio wheel | VERIFIED |
+| `rasterio` | https://github.com/rasterio/rasterio and its `pyproject.toml` | Page title "Rasterio reads and writes geospatial raster datasets"; `authors` lists Sean Gillies; the version used (1.5.2) read from the installed package | VERIFIED (software, no DOI used) |

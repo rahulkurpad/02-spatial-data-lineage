@@ -128,7 +128,26 @@
       "deep",
       "wide"
     ],
-    "store_queries": 12
+    "store_queries": 12,
+    "server_seeds": 3,
+    "server_queries": 10,
+    "server_reps": 5,
+    "server_restarts": 3,
+    "conc_threads": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "conc_queries": 240,
+    "rw_batches": 20,
+    "ingest_events": 1000,
+    "ingest_batches": [
+      1,
+      100,
+      1000
+    ],
+    "spacing_reps": 10
   },
   "experiment_seconds": {
     "generator": 45.8,
@@ -149,9 +168,60 @@
     "callcost": 10.1,
     "eo_reprocessing": 0.6,
     "eo_regions": 485.2,
-    "stores": 79.2
+    "stores": 79.2,
+    "raster": 5.5,
+    "servers": 681.4
   },
-  "total_seconds": 6377.5,
+  "total_seconds": 7063.8,
+  "runs": [
+    {
+      "experiments": [
+        "a1",
+        "callcost",
+        "declass",
+        "depth",
+        "eo",
+        "eo_regions",
+        "eo_reprocessing",
+        "fairness",
+        "fanin",
+        "faults",
+        "generator",
+        "hops",
+        "ingest",
+        "overlap",
+        "policy",
+        "scale",
+        "spatial",
+        "stores",
+        "versions"
+      ],
+      "git_head_at_run": "cee5373f4b362688ab44060fb80747201d63b581",
+      "code_tree_sha256": "3f0305c08ba365834dc15a2312559c14f9771bc0086ce6d8cc70c21e317d34ae",
+      "code_dirty": false,
+      "seconds": 6377.5
+    },
+    {
+      "experiments": [
+        "raster",
+        "servers"
+      ],
+      "git_head_at_run": "d8543fab06ad95f5ae665a7eea06e54f5122f544",
+      "code_tree_sha256": "3e24707695a9ed248856cb0bb93dc0cad6be77d8b088c37ec6c2347a078959dd",
+      "code_dirty": false,
+      "load_avg_start": [
+        93.4,
+        32.9,
+        17.3
+      ],
+      "load_avg_end": [
+        324.8,
+        181.9,
+        104.3
+      ],
+      "seconds": 690.0
+    }
+  ],
   "raw_files": {
     "a1.csv": "474f94ba306ddcbc313bf3470e04b2a64f9409c09ac4841ca65f079c08d81e1f",
     "callcost.csv": "8228523408863560cff81116ae4252168b4ac9487b57eaac14aeb2d12f84746d",
@@ -179,7 +249,20 @@
     "overlap.csv": "0e590200f52c909dabcd21b6125b7028b349af23d35525daf1524824962da5d3",
     "policy.csv": "ccd85849df883ac5189231f85edf10c9eaaef08ff6f5cec6cce6cb95677ac7ce",
     "policy_predicate_cost.csv": "0af3ec7ceffbf5ddb76bc7a8a1cccaa2dcb1d3d47db94b10af9251c5f87276c1",
+    "raster_checks.csv": "4a89283a0f8baa774145badd6e4624b66a613c2304660a70c818b2711fa8422a",
+    "raster_executions.csv": "6a69be1f51a424be1eed04daac6fd924ac1dc627bb4ff366d7b71bb4dab1aaaa",
+    "raster_impact.csv": "63d8c41ed3a501675be2e7c2d4d0bc6814efa381ddb880aadc6d7e2039e50cc0",
+    "raster_prov.json": "9fe68056f4d5f6e639a3f2f9fc3f79c233e91738f455ca027e0e45369ed052af",
+    "raster_queries.csv": "90236583444527d048fc69441731347d9b8f181c8b08eb19c3461e90618d5f0a",
+    "raster_relations.csv": "35c7ca5f0b43d3deb1414a57db30f5f0a7ec9dc310256111ad21ad7a1dacff01",
     "scale.csv": "687a7a4981bc8452faedee564e8f46b26c617df03ee3812785e365bf6e74caa5",
+    "servers_conc.csv": "eb082e760ccd730ce183d07d1704155d0324c8ae9eb4b6176eb482135d8136be",
+    "servers_env.csv": "1225373a63faa79d0a408e1e502f91036d1e2a39afb938942c452ac1c98b4359",
+    "servers_ingest.csv": "0676459362a47c6b8aded9c0953c875ed7b36ebfbd6f668f19f9279a42a9fad3",
+    "servers_lat.csv": "c9b31c23026b095acd9ddf009006f923e1f21f62deab2823051e878aadd158e9",
+    "servers_leak.csv": "ac0674fa76aa2c6c11f75249d6a9367154d71c9946102ed2f06e048c5fe04087",
+    "servers_load.csv": "0f6f93d19d3d0959474524291a54e95a15a2633831af68c78fae230c9c6f50bb",
+    "servers_spacing.csv": "0b7df95e8300308ee704f7063b86ffe26f7636d2393e61c1432c98b2e802f66b",
     "spatial.csv": "33ad17574d5d5856d9a41f10c892a658cdb7dea013b56eeb01ed2b1673d115e1",
     "storage.csv": "a3b07b210f90d920e13ea57e9b5f1e8f34a30625f561cb258184ec79edbdc0d8",
     "stores.csv": "a0a5c73a759f312906be259b2608178ca4ffcb190665ba5077d0755eca17ae8e",

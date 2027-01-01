@@ -1,7 +1,8 @@
 # Earth-observation inputs
 
-All files hold public metadata only: identifiers, footprints, acquisition and processing attributes, and
-traceability events. There is no imagery, no asset link, no credential and no personal data.
+Sections 1 to 3 hold public metadata only: identifiers, footprints, acquisition and processing attributes, and
+traceability events. Section 4 holds small public image windows (about 1 MB in total) used by the executed raster
+workflow. There is no credential and no personal data.
 
 ## 1. Original snapshot: Bavaria, 2024
 
@@ -60,6 +61,32 @@ Terms: the records describe Copernicus Sentinel products, and Regulation (EU) No
 metadata as part of the data given free, full and open access (Art. 2(c), 2(d) and 3). The portal terms
 (https://dataspace.copernicus.eu/terms-and-conditions) govern other web content. `eo_traces/MANIFEST.json` lists the
 SHA-256 digest, retrieval time and request count of every file.
+
+## 4. Raster windows for the executed workflow: `raster_inputs/`
+
+Twelve GeoTIFF windows copied, without resampling, from the public Earth Search (Element 84) Sentinel-2 Level-2A
+Cloud-Optimized GeoTIFF archive (https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/, collection
+`sentinel-2-l2a`; each STAC item JSON is stored beside its images), written by `../scripts/fetch_raster_inputs.py` with
+anonymous read-only HTTPS requests on 2026-12-30 (UTC).
+
+| Tile (UTM zone) | Sensing | Baselines (item suffix, processed) | Bands |
+|---|---|---|---|
+| 32UQU (32 N) | 2021-07-22 | 03.01 (`_0`, 2021-07-22), 05.00 (`_1`, 2023-01-23) | B04, B08 (10 m), SCL (20 m) |
+| 33UUP (33 N) | 2021-07-22 | 03.01 (`_0`, 2021-07-22), 05.00 (`_1`, 2023-01-23) | B04, B08 (10 m), SCL (20 m) |
+
+Area of interest 12.270-12.320 E, 48.200-48.225 N plus a 200 m margin, in each tile's native grid and CRS. The 05.00
+items are the provider's 2023 reprocessing of the same sensing, so the pair is a real input change. The 05.00 items
+list a reflectance offset of -0.1 and also mark `earthsearch:boa_offset_applied` as true; the pixel values agree with
+the 03.01 values (median difference 3 DN in B04), so the offset is already in the data and the workflow does not apply
+it again (`raster_workflow.py`; applying it is measured as a sensitivity).
+
+`raster_inputs/MANIFEST.json` lists, per file, the source item and asset URL, the pixel window, shape, data type,
+scale and offset, the pixel and file SHA-256 digests, and per item the processing baseline, generation time,
+datastrip and datatake identifiers. The workflow refuses an input whose digest differs from the manifest.
+
+Terms: Copernicus Sentinel data are free, full and open under Regulation (EU) No 1159/2013 (section 1). Source
+statement: contains modified Copernicus Sentinel data (2021), processed by ESA, retrieved through the Earth Search
+catalogue.
 
 ## Point-in-time inputs
 

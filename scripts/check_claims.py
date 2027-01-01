@@ -1,6 +1,6 @@
 """Check that the committed results support the claims the paper makes, and that the paper fragments are current.
 
-Usage: python scripts/check_claims.py [--allow-dirty]
+Usage: python scripts/check_claims.py [--allow-dirty] [--results DIR]
 Exit status 0 when every check passes. Each line prints PASS or FAIL with the evidence.
 """
 
@@ -39,7 +39,11 @@ def sha(path: Path) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--allow-dirty", action="store_true")
+    ap.add_argument("--results", help="results directory (default: results/); fragment checks need the paper's")
     args = ap.parse_args()
+    global RES
+    if args.results:
+        RES = Path(args.results).resolve()
     env = json.loads((RES / "environment.json").read_text())
     man = json.loads((RES / "manifest.json").read_text())
 
@@ -128,6 +132,87 @@ def main() -> int:
           f"{len(st)} rows, engines {engines}")
     check("stores: SPARQL engines were measured", {"rdflib", "oxigraph_mem", "oxigraph_disk", "oxigraph_mem_naive"}
           <= set(engines), "rdflib, Oxigraph memory/disk, naive form")
+
+    # ------------------------------------------------------------------ observed raster workflow
+    mpath = ROOT / "data" / "raster_inputs" / "MANIFEST.json"
+    m = json.loads(mpath.read_text())
+    bad = [n for n, i in m["files"].items() if sha(ROOT / "data" / "raster_inputs" / n) != i["sha256"]]
+    check("provenance: raster input files match their manifest", not bad, f"{len(m['files'])} files, mismatches {bad}")
+    check("provenance: raster manifest hash recorded", env.get("raster_inputs_manifest_sha256") == sha(mpath),
+          sha(mpath)[:16])
+    rk = {(x["group"], x["key"]): x["value"] for x in rows("raster_checks")}
+    det = all(rk[(f"determinism:{r}", k)] == "1" for r in ("R1", "R2", "R3")
+              for k in ("pixel_digests_equal", "file_digests_equal", "incremental_equals_scratch"))
+    check("raster: reruns are bit-identical and incremental reprocessing equals a fresh run", det, "R1-R3")
+    imp = rows("raster_impact")
+    check("raster: the lineage-predicted steps are exactly the executed steps after each input change",
+          all(x["predicted_not_executed"] == x["executed_not_predicted"] == "0" and x["engines_agree"] == "1"
+              for x in imp), "; ".join(f"{x['change']}: {x['predicted_steps']} predicted, {x['executed_steps']} executed"
+                                         for x in imp))
+    check("raster: the unchanged rerun executes nothing (negative control)",
+          rk[("run:R4", "executed")] == "0", f"executed {rk[('run:R4', 'executed')]}")
+    check("raster: observed PROV-JSON has no checked violation and round-trips",
+          rk[("prov", "violations")] == "0" and rk[("prov", "roundtrip_match")] == "1",
+          f"{rk[('prov', 'instances')]} instances")
+    ex = rows("raster_executions")
+    done = [x for x in ex if x["status"] == "executed"]
+    check("raster: every executed step has a distinct execution id, timestamps, versions and digests",
+          len({x["exec_id"] for x in done}) == len(done) and all(x["started"] <= x["ended"] and x["gdal"]
+                                                                  and x["output_sha256"] for x in done),
+          f"{len(done)} executions")
+    rel = rows("raster_relations")
+    check("raster: evidence classes are separate (observed and metadata only, no synthetic)",
+          {x["evidence"] for x in rel} == {"observed", "metadata"}
+          and all(x["subject"].startswith(("file:", "item:")) for x in rel if x["evidence"] == "metadata"),
+          f"{sum(x['evidence'] == 'observed' for x in rel)} observed, {sum(x['evidence'] == 'metadata' for x in rel)} metadata")
+    rq = rows("raster_queries")
+    check("raster: stores, oracle and SPARQL agree on the observed graph",
+          all(x["graph_sql"] == x["graph_oracle"] == x["graph_rdf"] == "1" for x in rq), f"{len(rq)} queries")
+
+    # ------------------------------------------------------------------ servers
+    se = rows("servers_env")
+    sk = {(x["engine"], x["key"]): x["value"] for x in se if not x["dataset"]}
+    check("servers: both servers ran from the pinned binaries",
+          sk.get(("ox_server", "available")) == "yes" and sk.get(("fuseki", "available")) == "yes"
+          and sk.get(("ox_server", "pinned")) == "1" and sk.get(("fuseki", "pinned")) == "1",
+          f"oxigraph {sk.get(('ox_server', 'sha256'), '')[:12]}, fuseki {sk.get(('fuseki', 'sha256'), '')[:12]}")
+    listen = {x["value"] for x in se if x["key"] == "listen"}
+    check("servers: every server listened on loopback only", bool(listen) and listen <= {"127.0.0.1", "[::1]"},
+          f"{sorted(listen)}")
+    sl = rows("servers_lat")
+    engines = {x["engine"] for x in sl}
+    check("servers: every engine returned the reference answer",
+          all(x["agree"] == "1" for x in sl) and {"ox_server", "fuseki", "fuseki_index"} <= engines,
+          f"{len(sl)} rows, engines {sorted(engines)}")
+    check("servers: upstream and downstream answers equal the oracle",
+          all(x["oracle_ok"] == "1" for x in sl if x["oracle_ok"] != ""), f"{sum(x['oracle_ok'] != '' for x in sl)} rows")
+    check("servers: no answer contained an identifier hidden from its principal", all(x["leak"] == "0" for x in sl),
+          f"{len(sl)} rows")
+    sc = rows("servers_conc")
+    rd_ = [x for x in sc if x["mode"] == "read"]
+    check("servers: concurrent readers got the reference answers without leaks",
+          all(x["mismatches"] == x["leaks"] == x["errors"] == "0" for x in rd_), f"{len(rd_)} runs")
+    rw_ = [x for x in sc if x["mode"] == "read+write" and x["engine"] != "graph"]
+    check("servers: no torn read under concurrent writes on SQLite, Oxigraph and Fuseki",
+          bool(rw_) and all(x["torn"] == x["mismatches"] == x["errors"] == "0" for x in rw_),
+          f"{sum(int(x['queries']) for x in rw_)} reads")
+    lk = rows("servers_leak")
+    anyg = [x for x in lk if x["probe"] == "upstream_any_graph"]
+    own = [x for x in lk if x["probe"] in ("upstream_own_graph", "spatial_index_own_graph")]
+    check("servers: a client that names no graph reads hidden lineage (the endpoint enforces nothing)",
+          sum(int(x["exposing"]) for x in anyg) > 0, f"{sum(int(x['hidden_ids']) for x in anyg)} hidden identifiers")
+    check("servers: queries inside the principal's graph expose nothing", all(x["hidden_ids"] == "0" for x in own),
+          f"{len(own)} probes")
+    idx = {}
+    for x in lk:
+        idx.setdefault(x["probe"], []).append(x["hidden_ids"])
+    check("servers: GeoSPARQL index form misses an inserted geometry that the filter form finds, until rebuilt",
+          set(idx.get("inserted_found_filter", ["0"])) == {"1"} and set(idx.get("inserted_found_index", ["1"])) == {"0"}
+          and set(idx.get("inserted_found_index_after_rebuild", ["0"])) == {"1"},
+          f"{len(idx.get('inserted_found_index', []))} probes")
+    ig = rows("servers_ingest")
+    check("servers: incremental ingest gives the bulk-load answers", bool(ig) and all(x["agree"] == x["checked"] for x in ig),
+          f"{len(ig)} runs")
 
     tmp = Path(tempfile.mkdtemp(prefix="claims-"))
     try:

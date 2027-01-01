@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\caption{Warm median latency per query kind on the catalogue workload (Bavaria 2024), with upstream on the synthetic workload (three seeds pooled), and the paired ratio of the first query after (re)opening to the warm latency of the same query. All engines answer the same queries over the same data; the SPARQL engines receive identical query text. Spatial on Oxigraph: closure in SPARQL, footprint test in the client. Window on Oxigraph: all geometries of the view fetched and tested in the client. First/warm does not control the operating-system page cache.}
+\label{tab:servers}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Engine & Up & Down & Versions & Stale & Spatial & Window & Up (synth.) & First/warm \\
+\midrule
+Graph store & 28\,$\mu$s & 28\,$\mu$s & 40\,$\mu$s & 50\,$\mu$s & 428\,$\mu$s & 105.6\,ms & 49\,$\mu$s & -- \\
+SQLite file & 310\,$\mu$s & 314\,$\mu$s & 298\,$\mu$s & 439\,$\mu$s & 719\,$\mu$s & 108.6\,ms & 335\,$\mu$s & 11.9 \\
+Oxigraph embedded & 573\,$\mu$s & 367\,$\mu$s & 464\,$\mu$s & 452\,$\mu$s & 794\,$\mu$s & 151.5\,ms & 620\,$\mu$s & 1.2 \\
+Oxigraph server & 2.2\,ms & 1.3\,ms & 1.4\,ms & 1.4\,ms & 1.9\,ms & 151.6\,ms & 2.9\,ms & 1.9 \\
+GeoSPARQL Fuseki & 10.7\,ms & 5.2\,ms & 5.3\,ms & 4.9\,ms & 6.6\,ms & 23.6\,ms & 10.4\,ms & 13.2 \\
+Fuseki, index form & -- & -- & -- & -- & -- & 38.5\,ms & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}
